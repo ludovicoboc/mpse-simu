@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Scrum - Engenharia de Software",
+  "description": "Simulado sobre a metodologia ágil Scrum para desenvolvimento de software",
+  "subject": "Engenharia de Software - Metodologias Ágeis",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Qual é a duração típica de um Sprint no Scrum?",
+      "options": [
+        "A) 1 dia",
+        "B) 1 semana",
+        "C) 2-4 semanas",
+        "D) 1 mês",
+        "E) 3 meses"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Os Sprints no Scrum geralmente duram de 2 a 4 semanas, permitindo entregas frequentes e feedback contínuo.",
+      "difficulty": "easy",
+      "topic": "Sprint",
+      "source": "Duração do Sprint"
+    },
+    {
+      "question": "Quais são os três papéis principais no Scrum?",
+      "options": [
+        "A) Desenvolvedor, Testador, Analista",
+        "B) Product Owner, Scrum Master, Time de Desenvolvimento",
+        "C) Gerente, Arquiteto, Programador",
+        "D) Cliente, Fornecedor, Consultor",
+        "E) Designer, DBA, DevOps"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os três papéis principais no Scrum são: Product Owner, Scrum Master e Time de Desenvolvimento.",
+      "difficulty": "easy",
+      "topic": "Papéis no Scrum",
+      "source": "Papéis Principais"
+    },
+    {
+      "question": "O que é o Product Backlog no Scrum?",
+      "options": [
+        "A) Lista de bugs a serem corrigidos",
+        "B) Lista priorizada de funcionalidades desejadas",
+        "C) Documento de arquitetura do sistema",
+        "D) Plano de testes do projeto",
+        "E) Relatório de progresso da equipe"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Product Backlog é uma lista priorizada e dinâmica de funcionalidades, melhorias e correções desejadas para o produto.",
+      "difficulty": "medium",
+      "topic": "Artefatos Scrum",
+      "source": "Product Backlog"
+    },
+    {
+      "question": "Qual é a função do Scrum Master?",
+      "options": [
+        "A) Definir os requisitos do produto",
+        "B) Gerenciar o projeto financeiramente",
+        "C) Facilitar o processo e remover impedimentos",
+        "D) Desenvolver o código do produto",
+        "E) Testar a aplicação"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Scrum Master atua como facilitador do processo Scrum, removendo impedimentos e ajudando a equipe a seguir as práticas.",
+      "difficulty": "medium",
+      "topic": "Papéis no Scrum",
+      "source": "Função do Scrum Master"
+    },
+    {
+      "question": "O que acontece na reunião de Sprint Planning?",
+      "options": [
+        "A) Revisão do trabalho concluído",
+        "B) Planejamento do próximo Sprint",
+        "C) Retrospectiva do Sprint anterior",
+        "D) Demonstração para stakeholders",
+        "E) Definição da arquitetura do sistema"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Sprint Planning é onde a equipe planeja o trabalho que será realizado no próximo Sprint.",
+      "difficulty": "medium",
+      "topic": "Eventos Scrum",
+      "source": "Sprint Planning"
+    },
+    {
+      "question": "Qual é o princípio do Scrum que enfatiza a adaptação?",
+      "options": [
+        "A) Transparência",
+        "B) Inspeção",
+        "C) Adaptação",
+        "D) Auto-organização",
+        "E) Foco no cliente"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O princípio da adaptação no Scrum permite ajustes baseados no aprendizado e feedback obtidos durante o processo.",
+      "difficulty": "medium",
+      "topic": "Princípios Scrum",
+      "source": "Inspeção e Adaptação"
+    },
+    {
+      "question": "O que é o Incremento no Scrum?",
+      "options": [
+        "A) Aumento do orçamento do projeto",
+        "B) Produto funcional ao final de cada Sprint",
+        "C) Número de pessoas na equipe",
+        "D) Quantidade de bugs encontrados",
+        "E) Tempo de desenvolvimento"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Incremento é um produto funcional e potencialmente liberável ao final de cada Sprint.",
+      "difficulty": "medium",
+      "topic": "Artefatos Scrum",
+      "source": "Incremento"
+    },
+    {
+      "question": "Qual é a duração típica do Daily Scrum?",
+      "options": [
+        "A) 15 minutos",
+        "B) 30 minutos",
+        "C) 1 hora",
+        "D) 2 horas",
+        "E) 4 horas"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O Daily Scrum é uma reunião diária de no máximo 15 minutos para sincronização da equipe.",
+      "difficulty": "easy",
+      "topic": "Eventos Scrum",
+      "source": "Daily Scrum"
+    },
+    {
+      "question": "O que o Product Owner gerencia no Scrum?",
+      "options": [
+        "A) O processo de desenvolvimento",
+        "B) O Product Backlog",
+        "C) A arquitetura técnica",
+        "D) Os testes de qualidade",
+        "E) A infraestrutura"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Product Owner é responsável por gerenciar e priorizar o Product Backlog, maximizando o valor do produto.",
+      "difficulty": "medium",
+      "topic": "Papéis no Scrum",
+      "source": "Product Owner"
+    },
+    {
+      "question": "O que é inspecionado na Sprint Review?",
+      "options": [
+        "A) O desempenho individual da equipe",
+        "B) O processo Scrum",
+        "C) O Incremento criado",
+        "D) Os requisitos do projeto",
+        "E) O orçamento do Sprint"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Na Sprint Review, o Incremento criado durante o Sprint é inspecionado e apresentado aos stakeholders.",
+      "difficulty": "medium",
+      "topic": "Eventos Scrum",
+      "source": "Sprint Review"
+    },
+    {
+      "question": "Qual princípio do Scrum enfatiza a auto-organização da equipe?",
+      "options": [
+        "A) Transparência",
+        "B) Inspeção",
+        "C) Adaptação",
+        "D) Auto-organização",
+        "E) Foco no cliente"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A auto-organização permite que a equipe de desenvolvimento organize seu trabalho e tome decisões sobre como realizar as tarefas.",
+      "difficulty": "medium",
+      "topic": "Princípios Scrum",
+      "source": "Auto-organização"
+    },
+    {
+      "question": "O que é discutido na Sprint Retrospective?",
+      "options": [
+        "A) Planejamento do próximo Sprint",
+        "B) Análise do que funcionou e o que pode ser melhorado",
+        "C) Revisão dos requisitos do produto",
+        "D) Demonstração do Incremento",
+        "E) Definição de papéis da equipe"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Sprint Retrospective foca na análise do que funcionou bem e o que pode ser melhorado no processo e nas pessoas.",
+      "difficulty": "medium",
+      "topic": "Eventos Scrum",
+      "source": "Sprint Retrospective"
+    },
+    {
+      "question": "Qual é o foco principal do princípio de transparência no Scrum?",
+      "options": [
+        "A) Manter informações ocultas",
+        "B) Visibilidade de todo o processo",
+        "C) Controle centralizado",
+        "D) Documentação mínima",
+        "E) Comunicação unilateral"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A transparência no Scrum significa que aspectos importantes do processo devem ser visíveis para todos os envolvidos.",
+      "difficulty": "medium",
+      "topic": "Princípios Scrum",
+      "source": "Transparência"
+    },
+    {
+      "question": "O que o Time de Desenvolvimento faz no Scrum?",
+      "options": [
+        "A) Define os requisitos do produto",
+        "B) Gerencia o orçamento do projeto",
+        "C) Desenvolve e entrega o produto",
+        "D) Facilita o processo Scrum",
+        "E) Prioriza o Product Backlog"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Time de Desenvolvimento é responsável por desenvolver e entregar incrementos potencialmente liberáveis do produto.",
+      "difficulty": "medium",
+      "topic": "Papéis no Scrum",
+      "source": "Time de Desenvolvimento"
+    },
+    {
+      "question": "Qual é o objetivo do princípio de foco no cliente no Scrum?",
+      "options": [
+        "A) Maximizar o lucro da empresa",
+        "B) Entregar valor continuamente",
+        "C) Reduzir custos de desenvolvimento",
+        "D) Aumentar a velocidade de entrega",
+        "E) Minimizar comunicação"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O foco no cliente no Scrum visa entregar valor continuamente, priorizando funcionalidades que agregam valor ao usuário.",
+      "difficulty": "medium",
+      "topic": "Princípios Scrum",
+      "source": "Foco no Cliente"
+    }
+  ]
+}

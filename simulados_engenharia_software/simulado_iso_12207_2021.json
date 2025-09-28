@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - ISO/IEC/IEEE 12207:2021 - Engenharia de Software",
+  "description": "Simulado sobre a norma ISO/IEC/IEEE 12207:2021 para processos do ciclo de vida de software",
+  "subject": "Engenharia de Software - ISO 12207",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é o objetivo principal da norma ISO/IEC/IEEE 12207:2021?",
+      "options": [
+        "A) Definir linguagens de programação padronizadas",
+        "B) Estabelecer uma estrutura comum para processos do ciclo de vida de software",
+        "C) Regular preços de software",
+        "D) Definir métricas de desempenho de hardware",
+        "E) Estabelecer padrões de segurança cibernética"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A ISO/IEC/IEEE 12207:2021 define uma estrutura comum para processos do ciclo de vida de software, abrangendo aquisição, fornecimento, desenvolvimento, operação, manutenção e descarte.",
+      "difficulty": "medium",
+      "topic": "Objetivos da Norma",
+      "source": "ISO/IEC/IEEE 12207:2021"
+    },
+    {
+      "question": "Quantos grupos de processos a ISO/IEC/IEEE 12207:2021 classifica os processos?",
+      "options": [
+        "A) 2 grupos",
+        "B) 3 grupos",
+        "C) 4 grupos",
+        "D) 5 grupos",
+        "E) 6 grupos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A norma ISO/IEC/IEEE 12207:2021 classifica os processos em três grupos: primários, de apoio e organizacionais.",
+      "difficulty": "medium",
+      "topic": "Estrutura de Processos",
+      "source": "Grupos de Processos"
+    },
+    {
+      "question": "Quais são os processos primários definidos na ISO/IEC/IEEE 12207:2021?",
+      "options": [
+        "A) Aquisição, fornecimento, desenvolvimento, operação, manutenção, descarte",
+        "B) Documentação, gestão de configuração, garantia da qualidade",
+        "C) Gestão, infraestrutura, melhoria, treinamento",
+        "D) Verificação, validação, auditoria",
+        "E) Ambiente organizacional"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Os processos primários incluem: aquisição, fornecimento, desenvolvimento, operação, manutenção e descarte de sistemas e produtos de software.",
+      "difficulty": "hard",
+      "topic": "Processos Primários",
+      "source": "Processos Primários"
+    },
+    {
+      "question": "Qual é o foco principal da ISO/IEC/IEEE 12207:2021?",
+      "options": [
+        "A) Desenvolvimento de hardware",
+        "B) Gestão financeira de projetos",
+        "C) Processos do ciclo de vida de software",
+        "D) Marketing de produtos de software",
+        "E) Treinamento de usuários"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A ISO/IEC/IEEE 12207:2021 foca nos processos do ciclo de vida de software, desde a concepção até o descarte.",
+      "difficulty": "easy",
+      "topic": "Foco da Norma",
+      "source": "Ciclo de Vida de Software"
+    },
+    {
+      "question": "Com quais outras normas a ISO/IEC/IEEE 12207:2021 é compatível?",
+      "options": [
+        "A) ISO/IEC 27001",
+        "B) ISO/IEC 15288",
+        "C) ISO/IEC 9001",
+        "D) ISO/IEC 20000",
+        "E) ISO/IEC 22301"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A ISO/IEC/IEEE 12207:2021 é compatível com a ISO/IEC 15288 (sistemas), promovendo integração entre abordagens de software e sistemas.",
+      "difficulty": "hard",
+      "topic": "Compatibilidade",
+      "source": "Compatibilidade com ISO 15288"
+    },
+    {
+      "question": "Qual é o principal benefício da adoção da ISO/IEC/IEEE 12207:2021?",
+      "options": [
+        "A) Redução de custos de hardware",
+        "B) Padronização de práticas e melhoria da qualidade",
+        "C) Aumento da velocidade de processamento",
+        "D) Redução de bugs automaticamente",
+        "E) Eliminação da necessidade de testes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A adoção da ISO/IEC/IEEE 12207:2021 promove padronização de práticas, melhoria da qualidade e gerenciamento de projetos de software.",
+      "difficulty": "medium",
+      "topic": "Benefícios",
+      "source": "Padronização e Qualidade"
+    },
+    {
+      "question": "Em que ano foi publicada a versão 2021 da ISO/IEC/IEEE 12207?",
+      "options": [
+        "A) 2017",
+        "B) 2019",
+        "C) 2021",
+        "D) 2022",
+        "E) 2023"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A versão 2021 da ISO/IEC/IEEE 12207 foi publicada em 2021.",
+      "difficulty": "medium",
+      "topic": "Versão da Norma",
+      "source": "Publicação 2021"
+    },
+    {
+      "question": "Qual processo NÃO faz parte dos processos de apoio na ISO/IEC/IEEE 12207:2021?",
+      "options": [
+        "A) Documentação",
+        "B) Gestão de configuração",
+        "C) Garantia da qualidade",
+        "D) Desenvolvimento",
+        "E) Verificação"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Desenvolvimento é um processo primário, não de apoio. Os processos de apoio incluem documentação, gestão de configuração, garantia da qualidade, verificação, validação e auditoria.",
+      "difficulty": "hard",
+      "topic": "Processos de Apoio",
+      "source": "Processos de Apoio"
+    },
+    {
+      "question": "O que a ISO/IEC/IEEE 12207:2021 busca facilitar entre os stakeholders?",
+      "options": [
+        "A) Competição comercial",
+        "B) Comunicação",
+        "C) Litígios jurídicos",
+        "D) Negociação de preços",
+        "E) Aquisição de hardware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A ISO/IEC/IEEE 12207:2021 busca facilitar a comunicação entre stakeholders por meio de uma estrutura comum de processos.",
+      "difficulty": "medium",
+      "topic": "Facilitação",
+      "source": "Comunicação entre Stakeholders"
+    },
+    {
+      "question": "Qual é o escopo da ISO/IEC/IEEE 12207:2021?",
+      "options": [
+        "A) Apenas desenvolvimento de software",
+        "B) Todo o ciclo de vida do software",
+        "C) Apenas manutenção de software",
+        "D) Apenas teste de software",
+        "E) Apenas documentação de software"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A ISO/IEC/IEEE 12207:2021 abrange todo o ciclo de vida do software, desde a aquisição até o descarte.",
+      "difficulty": "easy",
+      "topic": "Escopo",
+      "source": "Ciclo de Vida Completo"
+    },
+    {
+      "question": "Quantos processos organizacionais a ISO/IEC/IEEE 12207:2021 define?",
+      "options": [
+        "A) 3 processos",
+        "B) 4 processos",
+        "C) 5 processos",
+        "D) 6 processos",
+        "E) 7 processos"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Os processos organizacionais incluem: gestão, infraestrutura, melhoria, treinamento e ambiente organizacional.",
+      "difficulty": "hard",
+      "topic": "Processos Organizacionais",
+      "source": "Processos Organizacionais"
+    },
+    {
+      "question": "Qual é o principal público-alvo da ISO/IEC/IEEE 12207:2021?",
+      "options": [
+        "A) Apenas desenvolvedores individuais",
+        "B) Organizações de todos os portes e setores",
+        "C) Apenas empresas de grande porte",
+        "D) Apenas setor governamental",
+        "E) Apenas setor acadêmico"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A ISO/IEC/IEEE 12207:2021 é adotada por organizações de todos os portes e setores que desenvolvem ou adquirem software.",
+      "difficulty": "medium",
+      "topic": "Público-Alvo",
+      "source": "Organizações de Todos os Portes"
+    },
+    {
+      "question": "O que a ISO/IEC/IEEE 12207:2021 promove em termos de governança?",
+      "options": [
+        "A) Centralização total de decisões",
+        "B) Governança e melhoria contínua",
+        "C) Eliminação de processos",
+        "D) Redução de documentação",
+        "E) Descentralização completa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A ISO/IEC/IEEE 12207:2021 promove governança e melhoria contínua nos processos de software.",
+      "difficulty": "medium",
+      "topic": "Governança",
+      "source": "Governança e Melhoria Contínua"
+    },
+    {
+      "question": "Qual processo de apoio da ISO/IEC/IEEE 12207:2021 trata da validação?",
+      "options": [
+        "A) Verificação",
+        "B) Validação",
+        "C) Auditoria",
+        "D) Gestão de configuração",
+        "E) Garantia da qualidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Validação é um processo de apoio que verifica se o produto atende aos requisitos do usuário.",
+      "difficulty": "medium",
+      "topic": "Processos de Apoio",
+      "source": "Processo de Validação"
+    },
+    {
+      "question": "O que a ISO/IEC/IEEE 12207:2021 busca melhorar nos projetos de software?",
+      "options": [
+        "A) Apenas velocidade de desenvolvimento",
+        "B) Qualidade e gerenciamento de projetos",
+        "C) Apenas redução de custos",
+        "D) Apenas aumento de bugs",
+        "E) Apenas complexidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A ISO/IEC/IEEE 12207:2021 busca melhorar a qualidade e o gerenciamento de projetos de software.",
+      "difficulty": "medium",
+      "topic": "Melhorias",
+      "source": "Qualidade e Gerenciamento"
+    }
+  ]
+}

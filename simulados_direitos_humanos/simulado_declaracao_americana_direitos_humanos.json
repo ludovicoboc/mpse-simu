@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Declaração Americana dos Direitos e Deveres do Homem",
+  "description": "Simulado sobre a Declaração Americana dos Direitos e Deveres do Homem baseado no documento da OEA de 1948",
+  "subject": "Direitos Humanos - Sistema Interamericano",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Em que ano foi aprovada a Declaração Americana dos Direitos e Deveres do Homem?",
+      "options": [
+        "A) 1945",
+        "B) 1946",
+        "C) 1948",
+        "D) 1950",
+        "E) 1952"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Declaração Americana foi aprovada na IX Conferência Internacional Americana, em Bogotá, em 1948.",
+      "difficulty": "easy",
+      "topic": "Histórico e Aprovação",
+      "source": "Aprovação da Declaração Americana"
+    },
+    {
+      "question": "Qual organização aprovou a Declaração Americana dos Direitos e Deveres do Homem?",
+      "options": [
+        "A) ONU",
+        "B) OEA",
+        "C) União Europeia",
+        "D) Mercosul",
+        "E) BRICS"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Declaração Americana foi aprovada pela Organização dos Estados Americanos (OEA) em 1948.",
+      "difficulty": "easy",
+      "topic": "Organização Responsável",
+      "source": "OEA - Organização dos Estados Americanos"
+    },
+    {
+      "question": "Quantos direitos civis, políticos, econômicos, sociais e culturais a Declaração Americana estabelece?",
+      "options": [
+        "A) 20 direitos",
+        "B) 25 direitos",
+        "C) 27 direitos",
+        "D) 30 direitos",
+        "E) 35 direitos"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Declaração Americana estabelece 27 direitos civis, políticos, econômicos, sociais e culturais.",
+      "difficulty": "medium",
+      "topic": "Estrutura da Declaração",
+      "source": "Número de direitos"
+    },
+    {
+      "question": "Qual é a característica única da Declaração Americana em relação às demais declarações de direitos humanos?",
+      "options": [
+        "A) Inclui apenas direitos civis",
+        "B) Estabelece apenas deveres",
+        "C) Inclui tanto direitos quanto deveres",
+        "D) Limita-se a direitos econômicos",
+        "E) Não menciona igualdade"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Declaração Americana é única por incluir tanto direitos quanto deveres, enfatizando a correlação entre eles.",
+      "difficulty": "medium",
+      "topic": "Características Únicas",
+      "source": "Direitos e deveres correlativos"
+    },
+    {
+      "question": "Qual é a relação cronológica entre a Declaração Americana e a Declaração Universal dos Direitos Humanos?",
+      "options": [
+        "A) A Americana é posterior à Universal",
+        "B) Ambas foram aprovadas no mesmo ano",
+        "C) A Americana antecede a Universal",
+        "D) A Americana foi aprovada 10 anos antes",
+        "E) A Americana foi aprovada 5 anos depois"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Declaração Americana antecede a Declaração Universal dos Direitos Humanos, sendo aprovada seis meses antes.",
+      "difficulty": "medium",
+      "topic": "Relação com DUDH",
+      "source": "Cronologia das declarações"
+    },
+    {
+      "question": "Qual artigo da Declaração Americana limita os direitos pelo respeito aos direitos do próximo?",
+      "options": [
+        "A) Artigo 25",
+        "B) Artigo 26",
+        "C) Artigo 27",
+        "D) Artigo 28",
+        "E) Artigo 30"
+      ],
+      "correctAnswer": 3,
+      "explanation": "O Artigo 28 da Declaração Americana limita os direitos pelo respeito aos direitos do próximo, segurança de todos e bem-estar geral.",
+      "difficulty": "hard",
+      "topic": "Limitações aos Direitos",
+      "source": "Artigo 28 da Declaração Americana"
+    },
+    {
+      "question": "Qual princípio a Declaração Americana enfatiza em relação à origem dos direitos humanos?",
+      "options": [
+        "A) Os direitos derivam da nacionalidade",
+        "B) Os direitos derivam da soberania estatal",
+        "C) Os direitos não derivam da nacionalidade, mas dos atributos da pessoa humana",
+        "D) Os direitos derivam exclusivamente da religião",
+        "E) Os direitos derivam apenas da tradição cultural"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Declaração Americana estabelece que os direitos humanos não derivam da nacionalidade, mas dos atributos universais da pessoa humana.",
+      "difficulty": "hard",
+      "topic": "Origem dos Direitos",
+      "source": "Atributos universais da pessoa humana"
+    },
+    {
+      "question": "Qual foi o impacto da Declaração Americana na criação da Comissão Interamericana de Direitos Humanos?",
+      "options": [
+        "A) Não teve influência",
+        "B) Inspirou indiretamente",
+        "C) Foi fundamental para sua criação",
+        "D) Foi rejeitada pela Comissão",
+        "E) Foi substituída pela Comissão"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Declaração Americana consolidou a proteção regional e inspirou a criação da Comissão Interamericana de Direitos Humanos.",
+      "difficulty": "hard",
+      "topic": "Impacto Institucional",
+      "source": "Criação da CIDH"
+    },
+    {
+      "question": "Em qual cidade foi aprovada a Declaração Americana dos Direitos e Deveres do Homem?",
+      "options": [
+        "A) Washington",
+        "B) Nova York",
+        "C) Bogotá",
+        "D) São Paulo",
+        "E) Buenos Aires"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Declaração Americana foi aprovada em Bogotá, Colômbia, durante a IX Conferência Internacional Americana.",
+      "difficulty": "hard",
+      "topic": "Local de Aprovação",
+      "source": "Bogotá, 1948"
+    },
+    {
+      "question": "Qual é o status jurídico da Declaração Americana dos Direitos e Deveres do Homem?",
+      "options": [
+        "A) Tratado vinculante",
+        "B) Declaração não vinculante",
+        "C) Protocolo facultativo",
+        "D) Emenda constitucional",
+        "E) Lei ordinária"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Declaração Americana é uma declaração não vinculante juridicamente, mas serve como parâmetro para decisões da CIDH e Corte IDH.",
+      "difficulty": "hard",
+      "topic": "Natureza Jurídica",
+      "source": "Status da Declaração"
+    },
+    {
+      "question": "Qual princípio a Declaração Americana enfatiza sobre a correlação entre direitos e deveres?",
+      "options": [
+        "A) Os direitos são absolutos",
+        "B) Os deveres são opcionais",
+        "C) Os direitos e deveres são correlativos",
+        "D) Os deveres são mais importantes que os direitos",
+        "E) Os direitos existem sem deveres correspondentes"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Declaração Americana enfatiza que os direitos e deveres são correlativos e que a liberdade individual está vinculada à responsabilidade social.",
+      "difficulty": "medium",
+      "topic": "Correlação Direitos-Deveres",
+      "source": "Direitos e deveres correlativos"
+    },
+    {
+      "question": "Qual foi o papel da Declaração Americana na evolução do sistema brasileiro de proteção dos direitos fundamentais?",
+      "options": [
+        "A) Não teve influência",
+        "B) Inspirou a Constituição de 1988",
+        "C) Foi rejeitada pelo Brasil",
+        "D) Substituiu o sistema nacional",
+        "E) Limitou os direitos constitucionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Declaração Americana influenciou a Constituição de 1988, especialmente nos artigos referentes a direitos e garantias fundamentais.",
+      "difficulty": "medium",
+      "topic": "Impacto no Brasil",
+      "source": "Influência na Constituição brasileira"
+    },
+    {
+      "question": "O que a Declaração Americana representa em termos de pioneirismo na proteção internacional dos direitos humanos?",
+      "options": [
+        "A) Primeiro tratado de direitos humanos",
+        "B) Primeiro instrumento internacional de direitos humanos do mundo",
+        "C) Último documento sobre direitos humanos",
+        "D) Apenas um protocolo regional",
+        "E) Documento sem importância histórica"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Declaração Americana foi o primeiro instrumento internacional de direitos humanos do mundo, antecedendo a Declaração Universal.",
+      "difficulty": "medium",
+      "topic": "Pioneirismo",
+      "source": "Primeiro instrumento internacional"
+    },
+    {
+      "question": "Qual é o contexto histórico que motivou a criação da Declaração Americana?",
+      "options": [
+        "A) Pós-Primeira Guerra Mundial",
+        "B) Pós-Segunda Guerra Mundial",
+        "C) Guerra Fria",
+        "D) Queda do Muro de Berlim",
+        "E) Revolução Industrial"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Declaração Americana foi criada no pós-Segunda Guerra Mundial, como resposta à necessidade de proteger os direitos essenciais do homem.",
+      "difficulty": "medium",
+      "topic": "Contexto Histórico",
+      "source": "Pós-guerra"
+    },
+    {
+      "question": "Qual é a importância da Declaração Americana para o controle de convencionalidade no Brasil?",
+      "options": [
+        "A) Não se aplica ao Brasil",
+        "B) Serve como parâmetro para decisões judiciais",
+        "C) Substitui a Constituição brasileira",
+        "D) Limita a soberania nacional",
+        "E) Não tem força jurídica"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Declaração Americana serve como parâmetro para o controle de convencionalidade, exigindo compatibilidade das leis nacionais com tratados internacionais.",
+      "difficulty": "hard",
+      "topic": "Controle de Convencionalidade",
+      "source": "Parâmetro para decisões"
+    }
+  ]
+}

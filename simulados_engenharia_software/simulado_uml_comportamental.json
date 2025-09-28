@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Diagramas Comportamentais UML 2.5 - Engenharia de Software",
+  "description": "Simulado sobre diagramas comportamentais da UML 2.5 para análise orientada a objetos",
+  "subject": "Engenharia de Software - UML 2.5",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é o foco principal dos diagramas comportamentais da UML 2.5?",
+      "options": [
+        "A) Estrutura estática do sistema",
+        "B) Dinâmica e comportamento do sistema",
+        "C) Componentes de hardware",
+        "D) Interfaces de usuário",
+        "E) Bancos de dados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os diagramas comportamentais focam na dinâmica e comportamento do sistema, mostrando interações e mudanças de estado.",
+      "difficulty": "medium",
+      "topic": "Diagramas Comportamentais",
+      "source": "Comportamento Dinâmico"
+    },
+    {
+      "question": "Qual diagrama UML mostra as interações entre atores e o sistema?",
+      "options": [
+        "A) Diagrama de classes",
+        "B) Diagrama de atividades",
+        "C) Diagrama de casos de uso",
+        "D) Diagrama de sequência",
+        "E) Diagrama de estados"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O diagrama de casos de uso mostra as interações entre atores (usuários ou sistemas externos) e o sistema.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Casos de Uso",
+      "source": "Interações com Atores"
+    },
+    {
+      "question": "O que modela o diagrama de atividades na UML 2.5?",
+      "options": [
+        "A) Estrutura de classes",
+        "B) Fluxos de trabalho e algoritmos",
+        "C) Estados de objetos",
+        "D) Componentes de software",
+        "E) Interfaces de usuário"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de atividades modela fluxos de trabalho, processos de negócio e algoritmos.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Atividades",
+      "source": "Fluxos de Trabalho"
+    },
+    {
+      "question": "O que descreve o diagrama de estados (máquina de estados) na UML 2.5?",
+      "options": [
+        "A) Fluxos de mensagens",
+        "B) Estados possíveis de um objeto",
+        "C) Estrutura de classes",
+        "D) Componentes de software",
+        "E) Interfaces de usuário"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de estados descreve os estados possíveis de um objeto e as transições entre esses estados.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Estados",
+      "source": "Estados e Transições"
+    },
+    {
+      "question": "O que mostra o diagrama de sequência na UML 2.5?",
+      "options": [
+        "A) Estrutura de classes",
+        "B) Ordem temporal das mensagens",
+        "C) Estados de objetos",
+        "D) Componentes de software",
+        "E) Interfaces de usuário"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de sequência mostra a ordem temporal das mensagens trocadas entre objetos.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Sequência",
+      "source": "Ordem Temporal"
+    },
+    {
+      "question": "O que é o diagrama de comunicação na UML 2.5?",
+      "options": [
+        "A) Mostra apenas fluxos de trabalho",
+        "B) Foca nas interações entre objetos",
+        "C) Representa apenas estrutura de classes",
+        "D) Mostra apenas estados",
+        "E) Foca apenas em componentes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de comunicação foca nas interações entre objetos, destacando as ligações e mensagens trocadas.",
+      "difficulty": "hard",
+      "topic": "Diagrama de Comunicação",
+      "source": "Interações entre Objetos"
+    },
+    {
+      "question": "O que é o diagrama de visão geral de interação na UML 2.5?",
+      "options": [
+        "A) Resume múltiplas interações",
+        "B) Mostra apenas uma interação",
+        "C) Foca apenas em estados",
+        "D) Representa apenas estrutura",
+        "E) Mostra apenas componentes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O diagrama de visão geral de interação resume múltiplas interações em um fluxo de controle geral.",
+      "difficulty": "hard",
+      "topic": "Diagrama de Visão Geral",
+      "source": "Múltiplas Interações"
+    },
+    {
+      "question": "O que destaca o diagrama de tempo (timing) na UML 2.5?",
+      "options": [
+        "A) Apenas estrutura de classes",
+        "B) Restrições e variações temporais",
+        "C) Apenas fluxos de trabalho",
+        "D) Apenas componentes",
+        "E) Apenas interfaces"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de tempo destaca restrições e variações temporais nas interações entre objetos.",
+      "difficulty": "hard",
+      "topic": "Diagrama de Tempo",
+      "source": "Restrições Temporais"
+    },
+    {
+      "question": "Qual é a função dos diagramas de interação na UML 2.5?",
+      "options": [
+        "A) Modelar apenas estrutura estática",
+        "B) Descrever como objetos interagem",
+        "C) Representar apenas componentes",
+        "D) Mostrar apenas estados",
+        "E) Focar apenas em interfaces"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os diagramas de interação descrevem como os objetos interagem e trocam mensagens ao longo do tempo.",
+      "difficulty": "medium",
+      "topic": "Diagramas de Interação",
+      "source": "Interações de Objetos"
+    },
+    {
+      "question": "O que o diagrama de casos de uso identifica na UML 2.5?",
+      "options": [
+        "A) Apenas classes do sistema",
+        "B) Requisitos funcionais e expectativas",
+        "C) Apenas componentes de hardware",
+        "D) Apenas algoritmos",
+        "E) Apenas bancos de dados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de casos de uso identifica requisitos funcionais e expectativas dos stakeholders.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Casos de Uso",
+      "source": "Requisitos Funcionais"
+    },
+    {
+      "question": "O que enfatiza o diagrama de atividades na UML 2.5?",
+      "options": [
+        "A) Apenas estrutura de classes",
+        "B) Sequência de atividades e decisões",
+        "C) Apenas estados de objetos",
+        "D) Apenas componentes",
+        "E) Apenas interfaces"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de atividades enfatiza a sequência de atividades, decisões e fluxos paralelos.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Atividades",
+      "source": "Sequência de Atividades"
+    },
+    {
+      "question": "O que é modelado no diagrama de estados da UML 2.5?",
+      "options": [
+        "A) Apenas fluxos de mensagens",
+        "B) Estados e transições de objetos",
+        "C) Apenas estrutura de classes",
+        "D) Apenas componentes",
+        "E) Apenas interfaces"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de estados modela os estados possíveis de um objeto e as transições entre esses estados.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Estados",
+      "source": "Estados e Transições"
+    },
+    {
+      "question": "Qual diagrama UML 2.5 é usado para requisitos funcionais?",
+      "options": [
+        "A) Diagrama de classes",
+        "B) Diagrama de casos de uso",
+        "C) Diagrama de componentes",
+        "D) Diagrama de objetos",
+        "E) Diagrama de pacotes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de casos de uso é usado para identificar e documentar requisitos funcionais do sistema.",
+      "difficulty": "medium",
+      "topic": "Requisitos Funcionais",
+      "source": "Casos de Uso"
+    },
+    {
+      "question": "O que descreve o diagrama de sequência na UML 2.5?",
+      "options": [
+        "A) Apenas estrutura de classes",
+        "B) Ordem temporal das mensagens entre objetos",
+        "C) Apenas estados de objetos",
+        "D) Apenas componentes",
+        "E) Apenas interfaces"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de sequência descreve a ordem temporal das mensagens trocadas entre objetos para realizar uma função.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Sequência",
+      "source": "Mensagens Temporais"
+    },
+    {
+      "question": "Qual é a função do diagrama de comunicação na UML 2.5?",
+      "options": [
+        "A) Mostrar apenas estrutura",
+        "B) Destacar interações e ligações entre objetos",
+        "C) Representar apenas fluxos",
+        "D) Mostrar apenas estados",
+        "E) Focar apenas em componentes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de comunicação destaca as interações e ligações estruturais entre objetos.",
+      "difficulty": "hard",
+      "topic": "Diagrama de Comunicação",
+      "source": "Ligações entre Objetos"
+    }
+  ]
+}

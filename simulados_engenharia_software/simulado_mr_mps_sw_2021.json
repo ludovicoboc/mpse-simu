@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - MR-MPS-SW 2021 - Engenharia de Software",
+  "description": "Simulado sobre o Modelo de Referência para Melhoria de Processos de Software (MR-MPS-SW) 2021",
+  "subject": "Engenharia de Software - MR-MPS-SW",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é o foco principal do MR-MPS-SW 2021?",
+      "options": [
+        "A) Desenvolvimento de hardware",
+        "B) Melhoria incremental de processos de software",
+        "C) Gestão financeira de projetos",
+        "D) Marketing de produtos de software",
+        "E) Treinamento de usuários"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O MR-MPS-SW 2021 foca na melhoria incremental e adaptação de processos de software para organizações brasileiras.",
+      "difficulty": "medium",
+      "topic": "Foco do Modelo",
+      "source": "MR-MPS-SW 2021"
+    },
+    {
+      "question": "Quantos níveis de maturidade o MR-MPS-SW 2021 define?",
+      "options": [
+        "A) 3 níveis",
+        "B) 5 níveis",
+        "C) 7 níveis",
+        "D) 9 níveis",
+        "E) 11 níveis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O MR-MPS-SW 2021 define 7 níveis de maturidade (G, F, E, D, C, B, A), com evolução incremental.",
+      "difficulty": "medium",
+      "topic": "Níveis de Maturidade",
+      "source": "Estrutura de Níveis"
+    },
+    {
+      "question": "Qual é o nível mais alto de maturidade no MR-MPS-SW 2021?",
+      "options": [
+        "A) Nível A - Otimizado",
+        "B) Nível B - Gerenciado",
+        "C) Nível C - Definido",
+        "D) Nível D - Quantitativamente Gerenciado",
+        "E) Nível E - Parcialmente Definido"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O nível A - Otimizado é o nível mais alto, com processos em melhoria contínua e inovação.",
+      "difficulty": "medium",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível A - Otimizado"
+    },
+    {
+      "question": "Com qual norma o MR-MPS-SW 2021 é baseado?",
+      "options": [
+        "A) ISO/IEC/IEEE 12207:2017",
+        "B) ISO/IEC 27001",
+        "C) ISO/IEC 9001",
+        "D) ISO/IEC 20000",
+        "E) ISO/IEC 22301"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O MR-MPS-SW 2021 é baseado na ISO/IEC/IEEE 12207:2017, sendo uma adaptação brasileira.",
+      "difficulty": "hard",
+      "topic": "Base Normativa",
+      "source": "Base ISO/IEC/IEEE 12207"
+    },
+    {
+      "question": "Qual é o nível inicial do MR-MPS-SW 2021?",
+      "options": [
+        "A) Nível G - Gerenciado",
+        "B) Nível F - Definido",
+        "C) Nível E - Parcialmente Definido",
+        "D) Nível D - Largamente Definido",
+        "E) Nível C - Intermediário"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O nível G - Gerenciado é o nível inicial, onde os processos básicos de gerenciamento são implementados.",
+      "difficulty": "medium",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível G - Gerenciado"
+    },
+    {
+      "question": "O que o MR-MPS-SW 2021 promove em termos de processos?",
+      "options": [
+        "A) Rigidez absoluta",
+        "B) Melhoria incremental e adaptação",
+        "C) Eliminação de processos",
+        "D) Centralização total",
+        "E) Descontinuidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O MR-MPS-SW 2021 promove melhoria incremental e adaptação dos processos à realidade brasileira.",
+      "difficulty": "medium",
+      "topic": "Promoção",
+      "source": "Melhoria Incremental"
+    },
+    {
+      "question": "Em que ano foi lançada a versão 2021 do MR-MPS-SW?",
+      "options": [
+        "A) 2018",
+        "B) 2019",
+        "C) 2020",
+        "D) 2021",
+        "E) 2022"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A versão 2021 do MR-MPS-SW foi lançada em 2021.",
+      "difficulty": "medium",
+      "topic": "Lançamento",
+      "source": "Lançamento 2021"
+    },
+    {
+      "question": "Quantos grupos de processos o MR-MPS-SW 2021 define?",
+      "options": [
+        "A) 2 grupos",
+        "B) 3 grupos",
+        "C) 4 grupos",
+        "D) 5 grupos",
+        "E) 6 grupos"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O MR-MPS-SW 2021 define 2 grupos de processos: processos de projeto e processos organizacionais.",
+      "difficulty": "hard",
+      "topic": "Grupos de Processos",
+      "source": "Processos de Projeto e Organizacionais"
+    },
+    {
+      "question": "Com qual modelo internacional o MR-MPS-SW 2021 é compatível?",
+      "options": [
+        "A) Apenas ISO 9001",
+        "B) CMMI-DEV v2.0",
+        "C) Apenas normas de segurança",
+        "D) Apenas ISO/IEC 27001",
+        "E) Apenas normas ambientais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O MR-MPS-SW 2021 é compatível com o CMMI-DEV v2.0, facilitando mapeamento e adoção conjunta.",
+      "difficulty": "hard",
+      "topic": "Compatibilidade",
+      "source": "Compatibilidade com CMMI"
+    },
+    {
+      "question": "Qual é o principal objetivo do MR-MPS-SW 2021?",
+      "options": [
+        "A) Certificação obrigatória para empresas",
+        "B) Melhoria da qualidade de software no Brasil",
+        "C) Eliminação de concorrência",
+        "D) Padronização absoluta",
+        "E) Substituição de equipes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O principal objetivo é promover a melhoria da qualidade de software e processos no contexto brasileiro.",
+      "difficulty": "medium",
+      "topic": "Objetivos",
+      "source": "Melhoria da Qualidade"
+    },
+    {
+      "question": "O que é avaliado nos níveis de maturidade do MR-MPS-SW 2021?",
+      "options": [
+        "A) Apenas produtos de software",
+        "B) Processos e resultados esperados",
+        "C) Apenas habilidades individuais",
+        "D) Apenas ferramentas",
+        "E) Apenas orçamento"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O MR-MPS-SW 2021 avalia processos e resultados esperados conforme a organização evolui nos níveis.",
+      "difficulty": "medium",
+      "topic": "Avaliação",
+      "source": "Processos e Resultados"
+    },
+    {
+      "question": "Qual nível do MR-MPS-SW 2021 foca na medição quantitativa dos processos?",
+      "options": [
+        "A) Nível G - Gerenciado",
+        "B) Nível F - Definido",
+        "C) Nível E - Parcialmente Definido",
+        "D) Nível D - Largamente Definido",
+        "E) Nível C - Intermediário"
+      ],
+      "correctAnswer": 3,
+      "explanation": "O nível D - Largamente Definido foca na medição quantitativa dos processos e produtos.",
+      "difficulty": "hard",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível D - Largamente Definido"
+    },
+    {
+      "question": "O que o MR-MPS-SW 2021 busca promover nas organizações brasileiras?",
+      "options": [
+        "A) Dependência de modelos internacionais",
+        "B) Capacidade de melhoria de processos",
+        "C) Rigidez organizacional",
+        "D) Eliminação de inovação",
+        "E) Centralização de decisões"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O MR-MPS-SW 2021 busca promover a capacidade de melhoria de processos adaptada à realidade brasileira.",
+      "difficulty": "medium",
+      "topic": "Promoção",
+      "source": "Capacidade de Melhoria"
+    },
+    {
+      "question": "Qual é o principal benefício da adoção do MR-MPS-SW 2021?",
+      "options": [
+        "A) Redução imediata de custos",
+        "B) Melhoria incremental adaptada à realidade brasileira",
+        "C) Eliminação de todos os riscos",
+        "D) Aumento automático da qualidade",
+        "E) Substituição de processos existentes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O principal benefício é a melhoria incremental adaptada à realidade e cultura das organizações brasileiras.",
+      "difficulty": "medium",
+      "topic": "Benefícios",
+      "source": "Adaptação à Realidade Brasileira"
+    },
+    {
+      "question": "O que é característico do nível F - Definido no MR-MPS-SW 2021?",
+      "options": [
+        "A) Processos básicos de gerenciamento",
+        "B) Processos definidos organizacionalmente",
+        "C) Processos em melhoria contínua",
+        "D) Processos com medição quantitativa",
+        "E) Processos otimizados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No nível F - Definido, os processos são definidos organizacionalmente e padronizados.",
+      "difficulty": "hard",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível F - Definido"
+    }
+  ]
+}

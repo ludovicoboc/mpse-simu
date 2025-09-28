@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Métricas de Estimativa de Custo - Engenharia de Software",
+  "description": "Simulado sobre métricas e técnicas para estimativa de custo em projetos de software",
+  "subject": "Engenharia de Software - Métricas",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é o principal objetivo da estimativa de custo em projetos de software?",
+      "options": [
+        "A) Definir o prazo exato",
+        "B) Prever o investimento necessário",
+        "C) Contar linhas de código",
+        "D) Medir performance de hardware",
+        "E) Avaliar qualidade do código"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A estimativa de custo visa prever o investimento necessário para desenvolver o software, incluindo recursos humanos, materiais e infraestrutura.",
+      "difficulty": "easy",
+      "topic": "Objetivos da Estimativa",
+      "source": "Previsão de Investimento"
+    },
+    {
+      "question": "Quais são os principais componentes de custo em projetos de software?",
+      "options": [
+        "A) Apenas salários de desenvolvedores",
+        "B) Recursos humanos, infraestrutura, ferramentas, treinamento",
+        "C) Apenas hardware",
+        "D) Apenas licenças de software",
+        "E) Apenas energia elétrica"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os custos incluem recursos humanos, infraestrutura, ferramentas de desenvolvimento, treinamento e outros recursos necessários.",
+      "difficulty": "medium",
+      "topic": "Componentes de Custo",
+      "source": "Recursos Necessários"
+    },
+    {
+      "question": "O que é COCOMO na estimativa de custo?",
+      "options": [
+        "A) Técnica de programação",
+        "B) Modelo matemático para estimativa",
+        "C) Técnica de teste",
+        "D) Técnica de análise",
+        "E) Técnica de deploy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "COCOMO (COnstructive COst MOdel) é um modelo matemático para estimar esforço e custo baseado em linhas de código.",
+      "difficulty": "medium",
+      "topic": "Modelo COCOMO",
+      "source": "COnstructive COst MOdel"
+    },
+    {
+      "question": "O que é estimativa paramétrica de custo?",
+      "options": [
+        "A) Estimativa baseada em parâmetros históricos",
+        "B) Estimativa baseada em opinião de especialistas",
+        "C) Estimativa baseada em algoritmos",
+        "D) Estimativa baseada em testes",
+        "E) Estimativa baseada em deploy"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Estimativa paramétrica usa parâmetros históricos como produtividade, tamanho e complexidade para calcular custos.",
+      "difficulty": "medium",
+      "topic": "Técnicas de Estimativa",
+      "source": "Parâmetros Históricos"
+    },
+    {
+      "question": "O que é custo de oportunidade em projetos de software?",
+      "options": [
+        "A) Custo de hardware",
+        "B) Benefício perdido por não investir em alternativas",
+        "C) Custo de treinamento",
+        "D) Custo de licenças",
+        "E) Custo de energia"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Custo de oportunidade é o benefício que se deixa de obter ao escolher uma alternativa em detrimento de outra.",
+      "difficulty": "hard",
+      "topic": "Custos Indiretos",
+      "source": "Benefício Perdido"
+    },
+    {
+      "question": "O que é ROI em estimativa de custo?",
+      "options": [
+        "A) Return On Investment",
+        "B) Risk Of Implementation",
+        "C) Rate Of Innovation",
+        "D) Return On Innovation",
+        "E) Risk Of Investment"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ROI (Return On Investment) mede o retorno financeiro do investimento em um projeto de software.",
+      "difficulty": "medium",
+      "topic": "Métricas Financeiras",
+      "source": "Retorno do Investimento"
+    },
+    {
+      "question": "O que é TCO em estimativa de custo?",
+      "options": [
+        "A) Total Cost of Ownership",
+        "B) Time to Complete Operations",
+        "C) Total Cost of Operations",
+        "D) Time Cost Optimization",
+        "E) Total Cost Optimization"
+      ],
+      "correctAnswer": 0,
+      "explanation": "TCO (Total Cost of Ownership) considera todos os custos ao longo da vida útil do software, incluindo aquisição, operação e manutenção.",
+      "difficulty": "medium",
+      "topic": "Métricas Financeiras",
+      "source": "Custo Total de Propriedade"
+    },
+    {
+      "question": "O que é estimativa por analogia de custo?",
+      "options": [
+        "A) Estimativa baseada em algoritmos",
+        "B) Estimativa baseada em projetos similares",
+        "C) Estimativa baseada em testes",
+        "D) Estimativa baseada em performance",
+        "E) Estimativa baseada em bugs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Estimativa por analogia compara custos de projetos similares já realizados.",
+      "difficulty": "medium",
+      "topic": "Técnicas de Estimativa",
+      "source": "Projetos Similares"
+    },
+    {
+      "question": "O que é custo direto em projetos de software?",
+      "options": [
+        "A) Custos indiretos de overhead",
+        "B) Custos diretamente atribuíveis ao projeto",
+        "C) Custos de oportunidade",
+        "D) Custos de manutenção futura",
+        "E) Custos de treinamento"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Custos diretos são aqueles diretamente atribuíveis ao projeto, como salários da equipe e licenças específicas.",
+      "difficulty": "medium",
+      "topic": "Tipos de Custo",
+      "source": "Custos Diretamente Atribuíveis"
+    },
+    {
+      "question": "O que é custo indireto em projetos de software?",
+      "options": [
+        "A) Custos diretamente atribuíveis",
+        "B) Custos de overhead e infraestrutura compartilhada",
+        "C) Custos de desenvolvimento",
+        "D) Custos de teste",
+        "E) Custos de deploy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Custos indiretos são de overhead e infraestrutura compartilhada, como energia, aluguel e gestão.",
+      "difficulty": "medium",
+      "topic": "Tipos de Custo",
+      "source": "Custos de Overhead"
+    },
+    {
+      "question": "O que é payback period em análise de investimento?",
+      "options": [
+        "A) Tempo para recuperar o investimento",
+        "B) Tempo de desenvolvimento",
+        "C) Tempo de teste",
+        "D) Tempo de manutenção",
+        "E) Tempo de deploy"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Payback period é o tempo necessário para que o investimento seja recuperado através dos benefícios gerados.",
+      "difficulty": "medium",
+      "topic": "Métricas Financeiras",
+      "source": "Tempo de Retorno"
+    },
+    {
+      "question": "O que é NPV em análise de investimento?",
+      "options": [
+        "A) Net Present Value",
+        "B) New Project Value",
+        "C) Network Performance Value",
+        "D) New Product Value",
+        "E) Network Project Value"
+      ],
+      "correctAnswer": 0,
+      "explanation": "NPV (Net Present Value) calcula o valor presente líquido do investimento, considerando o valor do dinheiro no tempo.",
+      "difficulty": "hard",
+      "topic": "Métricas Financeiras",
+      "source": "Valor Presente Líquido"
+    },
+    {
+      "question": "O que é estimativa de custo bottom-up?",
+      "options": [
+        "A) Estimativa de cima para baixo",
+        "B) Estimativa de baixo para cima",
+        "C) Estimativa média",
+        "D) Estimativa por analogia",
+        "E) Estimativa paramétrica"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Estimativa bottom-up constrói o custo a partir de estimativas detalhadas de cada componente ou tarefa.",
+      "difficulty": "medium",
+      "topic": "Técnicas de Estimativa",
+      "source": "Bottom-up"
+    },
+    {
+      "question": "O que é estimativa de custo top-down?",
+      "options": [
+        "A) Estimativa de baixo para cima",
+        "B) Estimativa de cima para baixo",
+        "C) Estimativa média",
+        "D) Estimativa por analogia",
+        "E) Estimativa paramétrica"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Estimativa top-down divide o projeto em grandes componentes e estima cada um separadamente.",
+      "difficulty": "medium",
+      "topic": "Técnicas de Estimativa",
+      "source": "Top-down"
+    },
+    {
+      "question": "O que é considerado na estimativa de custo de recursos humanos?",
+      "options": [
+        "A) Apenas salários",
+        "B) Salários, benefícios, treinamento e produtividade",
+        "C) Apenas benefícios",
+        "D) Apenas treinamento",
+        "E) Apenas produtividade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Recursos humanos incluem salários, benefícios, treinamento e considera a produtividade da equipe.",
+      "difficulty": "medium",
+      "topic": "Recursos Humanos",
+      "source": "Custos de Pessoal"
+    }
+  ]
+}

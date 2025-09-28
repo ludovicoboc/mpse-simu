@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Testes - Engenharia de Software",
+  "description": "Simulado sobre Testes no ciclo de vida do software",
+  "subject": "Engenharia de Software - Testes",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Qual é o principal objetivo dos testes de software?",
+      "options": [
+        "A) Encontrar e corrigir defeitos",
+        "B) Aumentar a complexidade do código",
+        "C) Reduzir a documentação",
+        "D) Eliminar requisitos",
+        "E) Aumentar o tempo de desenvolvimento"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Os testes visam encontrar e corrigir defeitos para garantir que o software atenda aos requisitos e funcione corretamente.",
+      "difficulty": "easy",
+      "topic": "Objetivos dos Testes",
+      "source": "Detecção de Defeitos"
+    },
+    {
+      "question": "Quais são os principais tipos de testes de software?",
+      "options": [
+        "A) Apenas testes unitários",
+        "B) Testes unitários, integração, sistema, aceitação",
+        "C) Apenas testes de performance",
+        "D) Apenas testes de segurança",
+        "E) Apenas testes manuais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os principais tipos incluem testes unitários, de integração, de sistema e de aceitação.",
+      "difficulty": "medium",
+      "topic": "Tipos de Testes",
+      "source": "Categorias de Testes"
+    },
+    {
+      "question": "O que são testes unitários?",
+      "options": [
+        "A) Testes do sistema completo",
+        "B) Testes de componentes isolados",
+        "C) Testes de interface",
+        "D) Testes de performance",
+        "E) Testes de segurança"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Testes unitários verificam o funcionamento correto de componentes individuais isoladamente.",
+      "difficulty": "easy",
+      "topic": "Testes Unitários",
+      "source": "Componentes Isolados"
+    },
+    {
+      "question": "O que são testes de integração?",
+      "options": [
+        "A) Testes de componentes individuais",
+        "B) Verificação da interação entre módulos",
+        "C) Testes de interface gráfica",
+        "D) Testes de banco de dados",
+        "E) Testes de rede"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Testes de integração verificam se os módulos interagem corretamente entre si.",
+      "difficulty": "medium",
+      "topic": "Testes de Integração",
+      "source": "Interação entre Módulos"
+    },
+    {
+      "question": "O que são testes de sistema?",
+      "options": [
+        "A) Testes de componentes individuais",
+        "B) Testes de integração",
+        "C) Validação do sistema completo",
+        "D) Testes de performance",
+        "E) Testes de segurança"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Testes de sistema validam o funcionamento completo do sistema integrado.",
+      "difficulty": "medium",
+      "topic": "Testes de Sistema",
+      "source": "Sistema Completo"
+    },
+    {
+      "question": "O que são testes de aceitação?",
+      "options": [
+        "A) Testes internos da equipe",
+        "B) Validação pelo cliente ou usuário",
+        "C) Testes de performance",
+        "D) Testes de segurança",
+        "E) Testes de banco de dados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Testes de aceitação são realizados pelo cliente ou usuário para validar se o sistema atende aos requisitos.",
+      "difficulty": "medium",
+      "topic": "Testes de Aceitação",
+      "source": "Validação pelo Cliente"
+    },
+    {
+      "question": "O que é TDD (Test Driven Development)?",
+      "options": [
+        "A) Desenvolvimento guiado por testes",
+        "B) Teste de desempenho",
+        "C) Teste de segurança",
+        "D) Teste de banco de dados",
+        "E) Teste de interface"
+      ],
+      "correctAnswer": 0,
+      "explanation": "TDD é uma prática onde os testes são escritos antes do código de produção.",
+      "difficulty": "medium",
+      "topic": "TDD",
+      "source": "Testes Primeiro"
+    },
+    {
+      "question": "O que é cobertura de testes?",
+      "options": [
+        "A) Número de bugs encontrados",
+        "B) Percentual de código testado",
+        "C) Tempo de execução dos testes",
+        "D) Número de testadores",
+        "E) Custo dos testes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Cobertura de testes é o percentual do código fonte que é executado pelos testes.",
+      "difficulty": "medium",
+      "topic": "Métricas de Teste",
+      "source": "Cobertura de Código"
+    },
+    {
+      "question": "O que são testes automatizados?",
+      "options": [
+        "A) Testes realizados manualmente",
+        "B) Testes executados por ferramentas",
+        "C) Testes apenas visuais",
+        "D) Testes de performance",
+        "E) Testes de segurança"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Testes automatizados são executados por ferramentas e scripts, permitindo execução repetitiva e rápida.",
+      "difficulty": "easy",
+      "topic": "Automação",
+      "source": "Execução Automática"
+    },
+    {
+      "question": "O que é teste de regressão?",
+      "options": [
+        "A) Teste de novos recursos",
+        "B) Verificação se mudanças não quebram funcionalidades existentes",
+        "C) Teste de performance",
+        "D) Teste de segurança",
+        "E) Teste de interface"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Teste de regressão verifica se alterações no código não introduzem defeitos em funcionalidades existentes.",
+      "difficulty": "medium",
+      "topic": "Tipos de Testes",
+      "source": "Não Quebra Funcionalidades"
+    },
+    {
+      "question": "O que é teste de caixa-preta?",
+      "options": [
+        "A) Teste que conhece a implementação interna",
+        "B) Teste que não conhece a implementação interna",
+        "C) Teste de performance",
+        "D) Teste de segurança",
+        "E) Teste de banco de dados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Teste de caixa-preta testa o software sem conhecimento da implementação interna, focando na interface.",
+      "difficulty": "medium",
+      "topic": "Técnicas de Teste",
+      "source": "Sem Conhecimento Interno"
+    },
+    {
+      "question": "O que é teste de caixa-branca?",
+      "options": [
+        "A) Teste sem conhecimento da implementação",
+        "B) Teste com conhecimento da implementação interna",
+        "C) Teste de interface",
+        "D) Teste de performance",
+        "E) Teste de segurança"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Teste de caixa-branca utiliza conhecimento da implementação interna para testar caminhos específicos do código.",
+      "difficulty": "medium",
+      "topic": "Técnicas de Teste",
+      "source": "Com Conhecimento Interno"
+    },
+    {
+      "question": "Qual é a importância dos testes no desenvolvimento de software?",
+      "options": [
+        "A) Aumentar o tempo de desenvolvimento",
+        "B) Garantir qualidade e confiabilidade",
+        "C) Eliminar documentação",
+        "D) Reduzir o número de desenvolvedores",
+        "E) Aumentar a complexidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os testes garantem que o software funcione corretamente e atenda aos requisitos, melhorando qualidade e confiabilidade.",
+      "difficulty": "easy",
+      "topic": "Importância",
+      "source": "Qualidade e Confiabilidade"
+    },
+    {
+      "question": "O que é um plano de testes?",
+      "options": [
+        "A) Documento de requisitos",
+        "B) Documento que define estratégia e casos de teste",
+        "C) Documento de arquitetura",
+        "D) Manual do usuário",
+        "E) Documento de deploy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O plano de testes define a estratégia, escopo, recursos e casos de teste para o projeto.",
+      "difficulty": "medium",
+      "topic": "Documentação",
+      "source": "Estratégia de Teste"
+    },
+    {
+      "question": "O que é teste de stress?",
+      "options": [
+        "A) Teste de funcionalidade básica",
+        "B) Teste sob condições extremas de carga",
+        "C) Teste de interface",
+        "D) Teste de segurança",
+        "E) Teste de banco de dados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Teste de stress submete o sistema a condições extremas de carga para verificar seu comportamento.",
+      "difficulty": "medium",
+      "topic": "Tipos de Testes",
+      "source": "Condições Extremas"
+    }
+  ]
+}

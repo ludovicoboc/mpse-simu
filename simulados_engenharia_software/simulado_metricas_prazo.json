@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Métricas de Estimativa de Prazo - Engenharia de Software",
+  "description": "Simulado sobre métricas e técnicas para estimativa de prazo em projetos de software",
+  "subject": "Engenharia de Software - Métricas",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Qual é o principal objetivo da estimativa de prazo em projetos de software?",
+      "options": [
+        "A) Definir o orçamento exato",
+        "B) Prever quando o projeto será concluído",
+        "C) Contar linhas de código",
+        "D) Medir performance de hardware",
+        "E) Avaliar qualidade do código"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A estimativa de prazo visa prever quando o projeto será concluído, permitindo planejamento e controle adequados.",
+      "difficulty": "easy",
+      "topic": "Objetivos da Estimativa",
+      "source": "Previsão de Conclusão"
+    },
+    {
+      "question": "Quais são técnicas comuns de estimativa de prazo?",
+      "options": [
+        "A) Apenas contagem de linhas de código",
+        "B) Análise de pontos de função, estimativa por analogia, PERT",
+        "C) Apenas medição de performance",
+        "D) Apenas análise de bugs",
+        "E) Apenas contagem de arquivos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Técnicas comuns incluem análise de pontos de função, estimativa por analogia e PERT (Program Evaluation and Review Technique).",
+      "difficulty": "medium",
+      "topic": "Técnicas de Estimativa",
+      "source": "Métodos de Estimativa"
+    },
+    {
+      "question": "O que é PERT na estimativa de projetos?",
+      "options": [
+        "A) Técnica de programação",
+        "B) Técnica de estimativa estatística",
+        "C) Técnica de teste de software",
+        "D) Técnica de análise de performance",
+        "E) Técnica de deploy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "PERT é uma técnica estatística que utiliza três estimativas (otimista, mais provável, pessimista) para calcular prazos.",
+      "difficulty": "medium",
+      "topic": "Técnica PERT",
+      "source": "Program Evaluation and Review Technique"
+    },
+    {
+      "question": "O que é estimativa por analogia?",
+      "options": [
+        "A) Estimar baseado em projetos similares",
+        "B) Estimar baseado em algoritmos",
+        "C) Estimar baseado em performance",
+        "D) Estimar baseado em bugs",
+        "E) Estimar baseado em linhas de código"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Estimativa por analogia compara o projeto atual com projetos similares já realizados.",
+      "difficulty": "medium",
+      "topic": "Estimativa por Analogia",
+      "source": "Comparação com Projetos Similares"
+    },
+    {
+      "question": "O que é considerado na fórmula de PERT para estimativa?",
+      "options": [
+        "A) Apenas tempo otimista",
+        "B) Tempo otimista, mais provável e pessimista",
+        "C) Apenas tempo pessimista",
+        "D) Apenas tempo médio",
+        "E) Apenas tempo real"
+      ],
+      "correctAnswer": 1,
+      "explanation": "PERT utiliza tempo otimista (O), mais provável (M) e pessimista (P) na fórmula: (O + 4M + P) / 6.",
+      "difficulty": "hard",
+      "topic": "Fórmula PERT",
+      "source": "Estimativas Triplas"
+    },
+    {
+      "question": "Qual é o papel da produtividade na estimativa de prazo?",
+      "options": [
+        "A) Medir velocidade de desenvolvimento",
+        "B) Calcular pontos de função",
+        "C) Contar bugs",
+        "D) Medir performance",
+        "E) Avaliar qualidade"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A produtividade mede a velocidade de desenvolvimento, geralmente em pontos de função por hora.",
+      "difficulty": "medium",
+      "topic": "Produtividade",
+      "source": "Velocidade de Desenvolvimento"
+    },
+    {
+      "question": "O que é buffer de tempo em estimativas?",
+      "options": [
+        "A) Tempo exato de desenvolvimento",
+        "B) Margem de segurança para imprevistos",
+        "C) Tempo de teste",
+        "D) Tempo de deploy",
+        "E) Tempo de documentação"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Buffer de tempo é uma margem de segurança adicionada para lidar com imprevistos e riscos.",
+      "difficulty": "medium",
+      "topic": "Buffer de Tempo",
+      "source": "Margem de Segurança"
+    },
+    {
+      "question": "O que é estimativa bottom-up?",
+      "options": [
+        "A) Estimativa de cima para baixo",
+        "B) Estimativa de baixo para cima",
+        "C) Estimativa média",
+        "D) Estimativa por analogia",
+        "E) Estimativa PERT"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Estimativa bottom-up constrói a estimativa a partir de tarefas individuais para o todo.",
+      "difficulty": "medium",
+      "topic": "Tipos de Estimativa",
+      "source": "Bottom-up"
+    },
+    {
+      "question": "O que é estimativa top-down?",
+      "options": [
+        "A) Estimativa de baixo para cima",
+        "B) Estimativa de cima para baixo",
+        "C) Estimativa média",
+        "D) Estimativa por analogia",
+        "E) Estimativa PERT"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Estimativa top-down divide o projeto em grandes blocos e estima cada um.",
+      "difficulty": "medium",
+      "topic": "Tipos de Estimativa",
+      "source": "Top-down"
+    },
+    {
+      "question": "O que é considerado na estimativa de esforço?",
+      "options": [
+        "A) Apenas tempo de programação",
+        "B) Tempo de análise, design, codificação, teste e documentação",
+        "C) Apenas tempo de teste",
+        "D) Apenas tempo de deploy",
+        "E) Apenas tempo de manutenção"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Estimativa de esforço inclui tempo de análise, design, codificação, teste, documentação e outras atividades.",
+      "difficulty": "medium",
+      "topic": "Estimativa de Esforço",
+      "source": "Atividades Completas"
+    },
+    {
+      "question": "O que é velocidade da equipe na estimativa?",
+      "options": [
+        "A) Número de bugs por dia",
+        "B) Capacidade de entrega por sprint",
+        "C) Número de linhas de código por hora",
+        "D) Tempo de compilação",
+        "E) Número de testes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Velocidade da equipe mede a capacidade de entrega por sprint ou período de tempo.",
+      "difficulty": "medium",
+      "topic": "Velocidade da Equipe",
+      "source": "Capacidade de Entrega"
+    },
+    {
+      "question": "O que é backlog em estimativa ágil?",
+      "options": [
+        "A) Lista de bugs",
+        "B) Lista priorizada de funcionalidades",
+        "C) Lista de testes",
+        "D) Lista de documentação",
+        "E) Lista de deploy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Backlog é uma lista priorizada de funcionalidades a serem desenvolvidas em metodologias ágeis.",
+      "difficulty": "easy",
+      "topic": "Backlog",
+      "source": "Funcionalidades Priorizadas"
+    },
+    {
+      "question": "O que é story points na estimativa ágil?",
+      "options": [
+        "A) Pontos de função",
+        "B) Unidades de medida de esforço relativo",
+        "C) Horas de desenvolvimento",
+        "D) Linhas de código",
+        "E) Número de testes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Story points são unidades de medida de esforço relativo para estimar complexidade de user stories.",
+      "difficulty": "medium",
+      "topic": "Story Points",
+      "source": "Esforço Relativo"
+    },
+    {
+      "question": "O que é considerado na estimativa de prazo?",
+      "options": [
+        "A) Apenas esforço de desenvolvimento",
+        "B) Esforço, produtividade e contingências",
+        "C) Apenas produtividade",
+        "D) Apenas contingências",
+        "E) Apenas tempo de teste"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Estimativa de prazo considera esforço, produtividade da equipe e contingências para imprevistos.",
+      "difficulty": "medium",
+      "topic": "Fatores de Estimativa",
+      "source": "Esforço e Contingências"
+    },
+    {
+      "question": "O que é replanejamento em projetos de software?",
+      "options": [
+        "A) Eliminação de funcionalidades",
+        "B) Ajuste do plano baseado no progresso",
+        "C) Parada do projeto",
+        "D) Aumento do orçamento",
+        "E) Redução da equipe"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Replanejamento ajusta o plano baseado no progresso real e lições aprendidas durante o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Replanejamento",
+      "source": "Ajuste de Plano"
+    }
+  ]
+}

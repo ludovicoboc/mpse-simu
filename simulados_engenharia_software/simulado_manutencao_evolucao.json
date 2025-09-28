@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Manutenção e Evolução - Engenharia de Software",
+  "description": "Simulado sobre Manutenção e Evolução no ciclo de vida do software",
+  "subject": "Engenharia de Software - Manutenção e Evolução",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Qual é o principal objetivo da manutenção de software?",
+      "options": [
+        "A) Eliminar o software",
+        "B) Manter o software funcionando corretamente",
+        "C) Reduzir funcionalidades",
+        "D) Aumentar bugs",
+        "E) Parar o desenvolvimento"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A manutenção visa manter o software funcionando corretamente, corrigindo defeitos e adaptando a mudanças.",
+      "difficulty": "easy",
+      "topic": "Objetivos da Manutenção",
+      "source": "Manutenção do Software"
+    },
+    {
+      "question": "Quais são os tipos principais de manutenção de software?",
+      "options": [
+        "A) Apenas corretiva",
+        "B) Corretiva, adaptativa, evolutiva, perfectiva",
+        "C) Apenas evolutiva",
+        "D) Apenas adaptativa",
+        "E) Apenas perfectiva"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os tipos incluem corretiva (correção de bugs), adaptativa (adaptação a novos ambientes), evolutiva (novas funcionalidades) e perfectiva (melhorias).",
+      "difficulty": "medium",
+      "topic": "Tipos de Manutenção",
+      "source": "Categorias de Manutenção"
+    },
+    {
+      "question": "O que é manutenção corretiva?",
+      "options": [
+        "A) Adição de novas funcionalidades",
+        "B) Correção de defeitos e bugs",
+        "C) Adaptação a novos ambientes",
+        "D) Melhoria de performance",
+        "E) Redução de funcionalidades"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Manutenção corretiva corrige defeitos e bugs encontrados no software em produção.",
+      "difficulty": "easy",
+      "topic": "Tipos de Manutenção",
+      "source": "Correção de Defeitos"
+    },
+    {
+      "question": "O que é manutenção adaptativa?",
+      "options": [
+        "A) Correção de bugs",
+        "B) Adaptação a novos ambientes ou plataformas",
+        "C) Adição de funcionalidades",
+        "D) Melhoria de código",
+        "E) Eliminação de funcionalidades"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Manutenção adaptativa adapta o software a novos ambientes, sistemas operacionais ou plataformas.",
+      "difficulty": "medium",
+      "topic": "Tipos de Manutenção",
+      "source": "Adaptação a Mudanças"
+    },
+    {
+      "question": "O que é manutenção evolutiva?",
+      "options": [
+        "A) Correção de bugs",
+        "B) Adaptação a ambientes",
+        "C) Adição de novas funcionalidades",
+        "D) Melhoria de performance",
+        "E) Eliminação de código"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Manutenção evolutiva adiciona novas funcionalidades ou modifica existentes para atender novos requisitos.",
+      "difficulty": "medium",
+      "topic": "Tipos de Manutenção",
+      "source": "Novas Funcionalidades"
+    },
+    {
+      "question": "O que é manutenção perfectiva?",
+      "options": [
+        "A) Correção de bugs",
+        "B) Adaptação a ambientes",
+        "C) Adição de funcionalidades",
+        "D) Melhoria de desempenho e manutenção preventiva",
+        "E) Eliminação de funcionalidades"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Manutenção perfectiva melhora o desempenho, usabilidade e manutenibilidade do software.",
+      "difficulty": "medium",
+      "topic": "Tipos de Manutenção",
+      "source": "Melhoria de Desempenho"
+    },
+    {
+      "question": "Qual é o maior custo no ciclo de vida do software?",
+      "options": [
+        "A) Desenvolvimento inicial",
+        "B) Manutenção",
+        "C) Testes",
+        "D) Análise",
+        "E) Deploy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A manutenção representa o maior custo no ciclo de vida do software, chegando a 70-80% do custo total.",
+      "difficulty": "medium",
+      "topic": "Custos",
+      "source": "Custo de Manutenção"
+    },
+    {
+      "question": "O que é evolução de software?",
+      "options": [
+        "A) Eliminação do software",
+        "B) Processo contínuo de aprimoramento",
+        "C) Parada do desenvolvimento",
+        "D) Redução de funcionalidades",
+        "E) Aumento de bugs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A evolução é o processo contínuo de aprimoramento do software para atender novas demandas e tecnologias.",
+      "difficulty": "medium",
+      "topic": "Evolução",
+      "source": "Aprimoramento Contínuo"
+    },
+    {
+      "question": "O que é refatoração de código?",
+      "options": [
+        "A) Eliminação de código",
+        "B) Reescrita completa do sistema",
+        "C) Melhoria da estrutura interna sem alterar funcionalidade",
+        "D) Adição de bugs",
+        "E) Redução de comentários"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Refatoração melhora a estrutura interna do código sem alterar sua funcionalidade externa.",
+      "difficulty": "medium",
+      "topic": "Técnicas de Manutenção",
+      "source": "Melhoria de Estrutura"
+    },
+    {
+      "question": "O que é dívida técnica?",
+      "options": [
+        "A) Dívida financeira do projeto",
+        "B) Código de baixa qualidade que precisará ser corrigido",
+        "C) Tempo de desenvolvimento",
+        "D) Número de bugs",
+        "E) Custo de hardware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dívida técnica é código de baixa qualidade que precisará ser refatorado no futuro, aumentando custos de manutenção.",
+      "difficulty": "medium",
+      "topic": "Conceitos",
+      "source": "Dívida Técnica"
+    },
+    {
+      "question": "O que é versionamento de software?",
+      "options": [
+        "A) Controle de versões do código",
+        "B) Eliminação de versões antigas",
+        "C) Cópia de código",
+        "D) Teste de versões",
+        "E) Deploy de versões"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Versionamento controla diferentes versões do código fonte, permitindo rastreamento de mudanças.",
+      "difficulty": "easy",
+      "topic": "Controle de Versão",
+      "source": "Git e SVN"
+    },
+    {
+      "question": "O que é CI/CD no contexto de manutenção?",
+      "options": [
+        "A) Continuous Integration/Continuous Deployment",
+        "B) Code Inspection/Code Deployment",
+        "C) Change Integration/Change Deployment",
+        "D) Continuous Improvement/Continuous Delivery",
+        "E) Code Implementation/Code Delivery"
+      ],
+      "correctAnswer": 0,
+      "explanation": "CI/CD (Continuous Integration/Continuous Deployment) automatiza integração e deploy de mudanças.",
+      "difficulty": "medium",
+      "topic": "DevOps",
+      "source": "Integração e Deploy Contínuos"
+    },
+    {
+      "question": "O que é gerenciamento de configuração de software (SCM)?",
+      "options": [
+        "A) Gerenciamento de hardware",
+        "B) Controle de versões e configurações",
+        "C) Gerenciamento de pessoas",
+        "D) Gerenciamento financeiro",
+        "E) Gerenciamento de rede"
+      ],
+      "correctAnswer": 1,
+      "explanation": "SCM gerencia versões, configurações e mudanças no software ao longo de seu ciclo de vida.",
+      "difficulty": "medium",
+      "topic": "SCM",
+      "source": "Controle de Configuração"
+    },
+    {
+      "question": "Qual é o foco da manutenção preventiva?",
+      "options": [
+        "A) Corrigir bugs existentes",
+        "B) Prevenir problemas futuros",
+        "C) Adicionar funcionalidades",
+        "D) Adaptar a novos ambientes",
+        "E) Eliminar funcionalidades"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Manutenção preventiva visa prevenir problemas futuros através de melhorias proativas no código.",
+      "difficulty": "medium",
+      "topic": "Tipos de Manutenção",
+      "source": "Prevenção de Problemas"
+    },
+    {
+      "question": "O que é obsolescência de software?",
+      "options": [
+        "A) Software novo e atual",
+        "B) Software que não atende mais às necessidades",
+        "C) Software com muitos bugs",
+        "D) Software muito rápido",
+        "E) Software muito seguro"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Obsolescência ocorre quando o software não atende mais às necessidades atuais ou tecnologias disponíveis.",
+      "difficulty": "medium",
+      "topic": "Conceitos",
+      "source": "Desatualização"
+    }
+  ]
+}

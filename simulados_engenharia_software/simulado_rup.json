@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - RUP (Rational Unified Process) - Engenharia de Software",
+  "description": "Simulado sobre o Rational Unified Process de desenvolvimento de software",
+  "subject": "Engenharia de Software - Metodologias Tradicionais",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é a característica principal do RUP?",
+      "options": [
+        "A) Abordagem sequencial rígida",
+        "B) Processo iterativo e incremental",
+        "C) Foco apenas em documentação",
+        "D) Eliminação de testes",
+        "E) Desenvolvimento linear"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O RUP é caracterizado por ser um processo iterativo e incremental, permitindo revisões e melhorias contínuas.",
+      "difficulty": "medium",
+      "topic": "Características do RUP",
+      "source": "Processo Iterativo"
+    },
+    {
+      "question": "Quantas fases principais o RUP define?",
+      "options": [
+        "A) 3 fases",
+        "B) 4 fases",
+        "C) 5 fases",
+        "D) 6 fases",
+        "E) 7 fases"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O RUP define 4 fases principais: Concepção, Elaboração, Construção e Transição.",
+      "difficulty": "medium",
+      "topic": "Fases do RUP",
+      "source": "4 Fases Principais"
+    },
+    {
+      "question": "Qual é o foco da fase de Concepção no RUP?",
+      "options": [
+        "A) Desenvolvimento do código",
+        "B) Definição do escopo do projeto",
+        "C) Testes finais",
+        "D) Manutenção do sistema",
+        "E) Entrega ao cliente"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A fase de Concepção no RUP foca na definição do escopo e viabilidade do projeto.",
+      "difficulty": "medium",
+      "topic": "Fases do RUP",
+      "source": "Fase de Concepção"
+    },
+    {
+      "question": "O que o RUP enfatiza em termos de arquitetura?",
+      "options": [
+        "A) Arquitetura é opcional",
+        "B) Atenção constante à arquitetura",
+        "C) Arquitetura apenas no final",
+        "D) Arquitetura delegada ao cliente",
+        "E) Arquitetura não é necessária"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O RUP enfatiza atenção constante à arquitetura do sistema ao longo de todo o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Foco em Arquitetura",
+      "source": "Arquitetura do Sistema"
+    },
+    {
+      "question": "Qual é a principal vantagem do RUP em relação ao Modelo Cascata?",
+      "options": [
+        "A) Menos documentação",
+        "B) Flexibilidade para mudanças",
+        "C) Menos envolvimento do cliente",
+        "D) Processo mais simples",
+        "E) Menos iterações"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O RUP oferece maior flexibilidade para acomodar mudanças nos requisitos durante o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Vantagens",
+      "source": "Flexibilidade"
+    },
+    {
+      "question": "O que o RUP utiliza para documentação e modelagem?",
+      "options": [
+        "A) Apenas diagramas manuais",
+        "B) UML (Unified Modeling Language)",
+        "C) Apenas texto descritivo",
+        "D) Apenas fluxogramas",
+        "E) Apenas código fonte"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O RUP utiliza UML para documentação e modelagem orientada a objetos.",
+      "difficulty": "medium",
+      "topic": "Ferramentas",
+      "source": "Uso de UML"
+    },
+    {
+      "question": "Qual fase do RUP foca no desenvolvimento e testes?",
+      "options": [
+        "A) Concepção",
+        "B) Elaboração",
+        "C) Construção",
+        "D) Transição",
+        "E) Manutenção"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A fase de Construção no RUP foca no desenvolvimento do código e realização de testes.",
+      "difficulty": "medium",
+      "topic": "Fases do RUP",
+      "source": "Fase de Construção"
+    },
+    {
+      "question": "O que é característico do gerenciamento de requisitos no RUP?",
+      "options": [
+        "A) Requisitos definidos apenas no início",
+        "B) Requisitos revisados e ajustados continuamente",
+        "C) Requisitos ignorados durante o desenvolvimento",
+        "D) Requisitos definidos apenas pelo cliente",
+        "E) Requisitos fixos sem possibilidade de mudança"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No RUP, os requisitos são revisados e ajustados ao longo do projeto, permitindo maior flexibilidade.",
+      "difficulty": "medium",
+      "topic": "Gerenciamento de Requisitos",
+      "source": "Revisão Contínua"
+    },
+    {
+      "question": "Qual é a principal desvantagem do RUP?",
+      "options": [
+        "A) Simplicidade excessiva",
+        "B) Complexidade e necessidade de disciplina",
+        "C) Falta de documentação",
+        "D) Excesso de flexibilidade",
+        "E) Pouco envolvimento do cliente"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O RUP é mais complexo e exige maior disciplina e gerenciamento rigoroso das equipes.",
+      "difficulty": "medium",
+      "topic": "Desvantagens",
+      "source": "Complexidade"
+    },
+    {
+      "question": "O que o RUP promove em termos de redução de riscos?",
+      "options": [
+        "A) Identificação de riscos apenas no final",
+        "B) Identificação e mitigação em fases iniciais",
+        "C) Ignorar riscos",
+        "D) Transferir riscos ao cliente",
+        "E) Eliminar todos os riscos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O RUP promove identificação e mitigação de riscos em fases iniciais do desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Redução de Riscos",
+      "source": "Mitigação de Riscos"
+    },
+    {
+      "question": "Qual é o envolvimento do cliente no RUP?",
+      "options": [
+        "A) Cliente participa apenas no início",
+        "B) Cliente participa apenas no final",
+        "C) Cliente tem envolvimento contínuo",
+        "D) Cliente não participa",
+        "E) Cliente gerencia o projeto"
+      ],
+      "correctAnswer": 2,
+      "explanation": "No RUP, o cliente tem envolvimento contínuo, validando incrementos em cada ciclo de desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Envolvimento do Cliente",
+      "source": "Validação Contínua"
+    },
+    {
+      "question": "O que é característico da fase de Transição no RUP?",
+      "options": [
+        "A) Definição de requisitos",
+        "B) Desenvolvimento do código",
+        "C) Entrega e suporte inicial",
+        "D) Planejamento do projeto",
+        "E) Análise de riscos"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A fase de Transição no RUP foca na entrega do produto ao cliente e suporte inicial.",
+      "difficulty": "medium",
+      "topic": "Fases do RUP",
+      "source": "Fase de Transição"
+    },
+    {
+      "question": "Qual é o principal benefício do RUP para projetos complexos?",
+      "options": [
+        "A) Simplicidade de uso",
+        "B) Capacidade de lidar com mudanças",
+        "C) Redução de documentação",
+        "D) Menos recursos necessários",
+        "E) Processo mais rápido"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O RUP é especialmente benéfico para projetos complexos por sua capacidade de lidar com mudanças nos requisitos.",
+      "difficulty": "medium",
+      "topic": "Benefícios",
+      "source": "Projetos Complexos"
+    },
+    {
+      "question": "O que o RUP enfatiza em termos de melhoria contínua?",
+      "options": [
+        "A) Incrementos sucessivos permitem evolução",
+        "B) Processo linear sem revisões",
+        "C) Produto final sem melhorias",
+        "D) Cliente não participa das melhorias",
+        "E) Melhorias apenas no final"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O RUP enfatiza que incrementos sucessivos permitem a evolução contínua do produto.",
+      "difficulty": "medium",
+      "topic": "Melhoria Contínua",
+      "source": "Evolução do Produto"
+    },
+    {
+      "question": "Qual é a abordagem do RUP em relação ao feedback do cliente?",
+      "options": [
+        "A) Feedback apenas no final",
+        "B) Feedback constante durante o processo",
+        "C) Sem feedback do cliente",
+        "D) Feedback apenas na análise",
+        "E) Feedback delegado à equipe"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No RUP, o feedback do cliente é constante durante todo o processo de desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Feedback",
+      "source": "Feedback Contínuo"
+    }
+  ]
+}

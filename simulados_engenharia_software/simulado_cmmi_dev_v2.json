@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - CMMI-DEV v2.0 - Engenharia de Software",
+  "description": "Simulado sobre o modelo CMMI para Desenvolvimento (CMMI-DEV) versão 2.0",
+  "subject": "Engenharia de Software - CMMI-DEV",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é o foco principal do CMMI-DEV v2.0?",
+      "options": [
+        "A) Desenvolvimento de hardware",
+        "B) Melhoria contínua de processos de desenvolvimento",
+        "C) Gestão financeira de projetos",
+        "D) Marketing de produtos de software",
+        "E) Treinamento de usuários finais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O CMMI-DEV v2.0 foca na melhoria contínua e avaliação da capacidade dos processos organizacionais de desenvolvimento de software.",
+      "difficulty": "medium",
+      "topic": "Foco do Modelo",
+      "source": "CMMI-DEV v2.0"
+    },
+    {
+      "question": "Quantos níveis de maturidade o CMMI-DEV v2.0 define?",
+      "options": [
+        "A) 3 níveis",
+        "B) 4 níveis",
+        "C) 5 níveis",
+        "D) 6 níveis",
+        "E) 7 níveis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O CMMI-DEV v2.0 define 5 níveis de maturidade para avaliar a evolução dos processos organizacionais.",
+      "difficulty": "medium",
+      "topic": "Níveis de Maturidade",
+      "source": "Estrutura de Níveis"
+    },
+    {
+      "question": "Qual é o nível mais baixo de maturidade no CMMI-DEV v2.0?",
+      "options": [
+        "A) Nível 0 - Incompleto",
+        "B) Nível 1 - Inicial",
+        "C) Nível 2 - Gerenciado",
+        "D) Nível 3 - Definido",
+        "E) Nível 4 - Quantitativamente Gerenciado"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O nível 1 - Inicial é o nível mais baixo, onde os processos são imprevisíveis e reativos.",
+      "difficulty": "medium",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível 1 - Inicial"
+    },
+    {
+      "question": "O que é avaliado nos níveis de maturidade do CMMI-DEV v2.0?",
+      "options": [
+        "A) Apenas produtos de software",
+        "B) Capacidade dos processos organizacionais",
+        "C) Apenas habilidades individuais",
+        "D) Apenas ferramentas utilizadas",
+        "E) Apenas orçamento do projeto"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O CMMI-DEV v2.0 avalia a capacidade e maturidade dos processos organizacionais de desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Avaliação",
+      "source": "Capacidade dos Processos"
+    },
+    {
+      "question": "Qual nível de maturidade do CMMI-DEV v2.0 indica que os processos são proativos?",
+      "options": [
+        "A) Nível 2 - Gerenciado",
+        "B) Nível 3 - Definido",
+        "C) Nível 4 - Quantitativamente Gerenciado",
+        "D) Nível 5 - Otimizante",
+        "E) Todos os níveis acima"
+      ],
+      "correctAnswer": 3,
+      "explanation": "No nível 5 - Otimizante, os processos são proativos, com melhoria contínua baseada em análise quantitativa.",
+      "difficulty": "hard",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível 5 - Otimizante"
+    },
+    {
+      "question": "Com quais normas o CMMI-DEV v2.0 é compatível?",
+      "options": [
+        "A) Apenas ISO 9001",
+        "B) ISO/IEC/IEEE 12207 e MR-MPS-SW",
+        "C) Apenas ISO/IEC 27001",
+        "D) Apenas ISO/IEC 20000",
+        "E) Apenas normas de segurança"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O CMMI-DEV v2.0 é compatível com a ISO/IEC/IEEE 12207 e o MR-MPS-SW, facilitando adoção conjunta.",
+      "difficulty": "hard",
+      "topic": "Compatibilidade",
+      "source": "Compatibilidade com Normas"
+    },
+    {
+      "question": "O que o CMMI-DEV v2.0 promove em termos de processos?",
+      "options": [
+        "A) Padronização rígida sem flexibilidade",
+        "B) Melhoria contínua e evolução",
+        "C) Eliminação de documentação",
+        "D) Centralização total de decisões",
+        "E) Descontinuidade de processos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O CMMI-DEV v2.0 promove melhoria contínua e avaliação da capacidade dos processos organizacionais.",
+      "difficulty": "medium",
+      "topic": "Promoção",
+      "source": "Melhoria Contínua"
+    },
+    {
+      "question": "Em que ano foi lançado o CMMI-DEV v2.0?",
+      "options": [
+        "A) 2015",
+        "B) 2018",
+        "C) 2020",
+        "D) 2021",
+        "E) 2022"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O CMMI-DEV v2.0 foi lançado em 2018, representando uma evolução significativa do modelo.",
+      "difficulty": "hard",
+      "topic": "Lançamento",
+      "source": "Lançamento 2018"
+    },
+    {
+      "question": "Qual é o nível de maturidade em que os processos são caracterizados como definidos e padronizados?",
+      "options": [
+        "A) Nível 1 - Inicial",
+        "B) Nível 2 - Gerenciado",
+        "C) Nível 3 - Definido",
+        "D) Nível 4 - Quantitativamente Gerenciado",
+        "E) Nível 5 - Otimizante"
+      ],
+      "correctAnswer": 2,
+      "explanation": "No nível 3 - Definido, os processos são caracterizados como definidos, padronizados e integrados à organização.",
+      "difficulty": "medium",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível 3 - Definido"
+    },
+    {
+      "question": "O que é estruturado em áreas de processo no CMMI-DEV v2.0?",
+      "options": [
+        "A) Apenas ferramentas",
+        "B) Apenas pessoas",
+        "C) Processos em áreas de processo",
+        "D) Apenas métricas",
+        "E) Apenas documentação"
+      ],
+      "correctAnswer": 2,
+      "explanation": "No CMMI-DEV v2.0, os processos são estruturados em áreas de processo para melhor organização e compreensão.",
+      "difficulty": "medium",
+      "topic": "Estrutura",
+      "source": "Áreas de Processo"
+    },
+    {
+      "question": "Qual nível do CMMI-DEV v2.0 foca no gerenciamento quantitativo dos processos?",
+      "options": [
+        "A) Nível 2 - Gerenciado",
+        "B) Nível 3 - Definido",
+        "C) Nível 4 - Quantitativamente Gerenciado",
+        "D) Nível 5 - Otimizante",
+        "E) Nível 1 - Inicial"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O nível 4 - Quantitativamente Gerenciado foca no gerenciamento quantitativo dos processos e subprocessos.",
+      "difficulty": "medium",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível 4 - Quantitativamente Gerenciado"
+    },
+    {
+      "question": "O que o CMMI-DEV v2.0 busca avaliar nas organizações?",
+      "options": [
+        "A) Apenas produtos finais",
+        "B) Capacidade dos processos",
+        "C) Apenas orçamento",
+        "D) Apenas número de funcionários",
+        "E) Apenas ferramentas utilizadas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O CMMI-DEV v2.0 busca avaliar a capacidade e maturidade dos processos organizacionais de desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Avaliação",
+      "source": "Capacidade dos Processos"
+    },
+    {
+      "question": "Qual é o principal benefício da adoção do CMMI-DEV v2.0?",
+      "options": [
+        "A) Redução imediata de custos",
+        "B) Melhoria contínua e previsibilidade",
+        "C) Eliminação de todos os riscos",
+        "D) Aumento automático da qualidade",
+        "E) Substituição de equipes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O principal benefício é a melhoria contínua e maior previsibilidade nos processos de desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Benefícios",
+      "source": "Melhoria Contínua"
+    },
+    {
+      "question": "O que é característico do nível 2 - Gerenciado no CMMI-DEV v2.0?",
+      "options": [
+        "A) Processos caóticos e imprevisíveis",
+        "B) Processos proativos e em melhoria contínua",
+        "C) Processos gerenciados por projetos",
+        "D) Processos definidos organizacionalmente",
+        "E) Processos com medição quantitativa"
+      ],
+      "correctAnswer": 2,
+      "explanation": "No nível 2 - Gerenciado, os processos são gerenciados por projetos, com controle básico de requisitos e custos.",
+      "difficulty": "hard",
+      "topic": "Níveis de Maturidade",
+      "source": "Nível 2 - Gerenciado"
+    },
+    {
+      "question": "Qual organização desenvolve e mantém o CMMI-DEV v2.0?",
+      "options": [
+        "A) ISO",
+        "B) IEEE",
+        "C) CMMI Institute",
+        "D) OMG",
+        "E) ANSI"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O CMMI-DEV v2.0 é desenvolvido e mantido pelo CMMI Institute (anteriormente SEI - Software Engineering Institute).",
+      "difficulty": "hard",
+      "topic": "Organização Responsável",
+      "source": "CMMI Institute"
+    }
+  ]
+}

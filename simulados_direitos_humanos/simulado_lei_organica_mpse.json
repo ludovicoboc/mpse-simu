@@ -1,0 +1,129 @@
+{
+  "title": "Simulado - Lei Orgânica do Ministério Público de Sergipe",
+  "description": "Simulado sobre Lei Orgânica do Ministério Público de Sergipe baseado na Lei Orgânica do MP-SE",
+  "subject": "Lei Orgânica do Ministério Público de Sergipe",
+  "difficulty": "medium",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "question": "Qual é o número e ano da Lei Orgânica do Ministério Público de Sergipe?",
+      "options": [
+        "A) Lei Complementar nº 01/89",
+        "B) Lei Complementar nº 02/90",
+        "C) Lei Complementar nº 03/91",
+        "D) Lei Complementar nº 04/92",
+        "E) Lei Complementar nº 05/93"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Lei Orgânica do Ministério Público de Sergipe é a Lei Complementar nº 02, promulgada em 12 de novembro de 1990.",
+      "difficulty": "easy",
+      "topic": "Informações Gerais",
+      "source": "Lei Complementar nº 02/90"
+    },
+    {
+      "question": "Qual é o princípio institucional da unidade no Ministério Público de Sergipe?",
+      "options": [
+        "A) Fragmentação da atuação",
+        "B) Atuação como todo indivisível",
+        "C) Separação de funções",
+        "D) Autonomia entre membros",
+        "E) Divisão administrativa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O princípio da unidade significa que a instituição atua como um todo indivisível, conforme estabelecido na Lei Orgânica.",
+      "difficulty": "medium",
+      "topic": "Princípios Institucionais",
+      "source": "Lei Complementar nº 02/90"
+    },
+    {
+      "question": "Quem é o chefe da instituição do Ministério Público de Sergipe?",
+      "options": [
+        "A) Corregedor-Geral",
+        "B) Procurador-Geral de Justiça",
+        "C) Presidente do Tribunal",
+        "D) Secretário de Estado",
+        "E) Governador do Estado"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Procurador-Geral de Justiça é o chefe da instituição, conforme estabelecido na Lei Orgânica do MP-SE.",
+      "difficulty": "easy",
+      "topic": "Composição e Estrutura",
+      "source": "Lei Complementar nº 02/90"
+    },
+    {
+      "question": "Quantas entrâncias são divididos os Promotores de Justiça em Sergipe?",
+      "options": [
+        "A) Uma entrância",
+        "B) Duas entrâncias",
+        "C) Três entrâncias",
+        "D) Quatro entrâncias",
+        "E) Cinco entrâncias"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os Promotores de Justiça são divididos em duas entrâncias, conforme alteração pela LC nº 159/2008.",
+      "difficulty": "medium",
+      "topic": "Composição e Estrutura",
+      "source": "LC nº 159/2008"
+    },
+    {
+      "question": "Qual das alternativas NÃO é uma atribuição do Ministério Público de Sergipe?",
+      "options": [
+        "A) Zelar pelo respeito aos direitos constitucionais",
+        "B) Promover ação de inconstitucionalidade",
+        "C) Exercer controle externo da atividade policial",
+        "D) Julgar processos criminais",
+        "E) Promover inquérito civil público"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Caber ao Poder Judiciário julgar processos criminais, não ao Ministério Público, que exerce função acusatória.",
+      "difficulty": "medium",
+      "topic": "Principais Atribuições",
+      "source": "Lei Complementar nº 02/90"
+    },
+    {
+      "question": "Qual garantia NÃO é assegurada aos membros do Ministério Público de Sergipe?",
+      "options": [
+        "A) Vitaliciedade",
+        "B) Inamovibilidade",
+        "C) Irredutibilidade de subsídio",
+        "D) Promoção automática",
+        "E) Independência funcional"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A promoção automática não é uma garantia dos membros do MP-SE, que depende de critérios específicos.",
+      "difficulty": "hard",
+      "topic": "Garantias dos Membros",
+      "source": "Lei Complementar nº 02/90"
+    },
+    {
+      "question": "Qual lei complementar alterou o número de entrâncias dos Promotores de Justiça de três para duas?",
+      "options": [
+        "A) LC nº 02/90",
+        "B) LC nº 100/2000",
+        "C) LC nº 159/2008",
+        "D) LC nº 200/2010",
+        "E) LC nº 229/2013"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A LC nº 159/2008 alterou o número de entrâncias dos Promotores de Justiça de três para duas.",
+      "difficulty": "medium",
+      "topic": "Atualizações Relevantes",
+      "source": "LC nº 159/2008"
+    },
+    {
+      "question": "O Ministério Público de Sergipe possui autonomia em qual dos seguintes aspectos?",
+      "options": [
+        "A) Apenas funcional",
+        "B) Apenas administrativa",
+        "C) Apenas financeira",
+        "D) Funcional e administrativa",
+        "E) Funcional, administrativa e financeira"
+      ],
+      "correctAnswer": 4,
+      "explanation": "O MP-SE possui autonomia funcional, administrativa e financeira, conforme estabelecido na Lei Orgânica.",
+      "difficulty": "medium",
+      "topic": "Autonomia",
+      "source": "Lei Complementar nº 02/90"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Gestão de Requisitos - Engenharia de Software",
+  "description": "Simulado sobre Gestão de Requisitos no ciclo de vida do software",
+  "subject": "Engenharia de Software - Gestão de Requisitos",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Qual é o principal objetivo da gestão de requisitos?",
+      "options": [
+        "A) Eliminar todos os requisitos do projeto",
+        "B) Coletar, analisar, documentar e validar necessidades dos stakeholders",
+        "C) Definir apenas requisitos técnicos",
+        "D) Ignorar requisitos funcionais",
+        "E) Limitar requisitos a funcionalidades básicas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A gestão de requisitos visa coletar, analisar, documentar e validar as necessidades dos stakeholders para garantir que o software atenda às expectativas.",
+      "difficulty": "easy",
+      "topic": "Objetivos da Gestão",
+      "source": "Gestão de Requisitos"
+    },
+    {
+      "question": "O que é elicitação de requisitos?",
+      "options": [
+        "A) Eliminação de requisitos desnecessários",
+        "B) Coleta e descoberta de requisitos",
+        "C) Implementação de requisitos",
+        "D) Teste de requisitos",
+        "E) Documentação de requisitos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A elicitação de requisitos é o processo de coleta e descoberta das necessidades e expectativas dos stakeholders.",
+      "difficulty": "easy",
+      "topic": "Elicitação",
+      "source": "Processo de Elicitação"
+    },
+    {
+      "question": "Quais são técnicas comuns de elicitação de requisitos?",
+      "options": [
+        "A) Entrevistas, questionários, análise de processos",
+        "B) Apenas programação",
+        "C) Apenas testes",
+        "D) Apenas documentação",
+        "E) Apenas deploy"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Técnicas comuns incluem entrevistas, questionários, análise de processos de negócio e observação de usuários.",
+      "difficulty": "medium",
+      "topic": "Técnicas de Elicitação",
+      "source": "Técnicas de Coleta"
+    },
+    {
+      "question": "O que é rastreabilidade de requisitos?",
+      "options": [
+        "A) Capacidade de acompanhar requisitos ao longo do ciclo de vida",
+        "B) Eliminação de requisitos desnecessários",
+        "C) Implementação de requisitos",
+        "D) Teste de requisitos",
+        "E) Documentação de requisitos"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A rastreabilidade permite acompanhar cada requisito desde sua origem até sua implementação e validação.",
+      "difficulty": "medium",
+      "topic": "Rastreabilidade",
+      "source": "Acompanhamento de Requisitos"
+    },
+    {
+      "question": "O que é validação de requisitos?",
+      "options": [
+        "A) Verificação se requisitos estão corretamente implementados",
+        "B) Verificação se requisitos atendem às necessidades dos stakeholders",
+        "C) Eliminação de requisitos",
+        "D) Documentação de requisitos",
+        "E) Teste de requisitos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A validação verifica se os requisitos atendem às reais necessidades dos stakeholders e se o sistema proposto resolve o problema.",
+      "difficulty": "medium",
+      "topic": "Validação",
+      "source": "Verificação de Necessidades"
+    },
+    {
+      "question": "Quais são os tipos de requisitos principais?",
+      "options": [
+        "A) Apenas requisitos funcionais",
+        "B) Requisitos funcionais e não funcionais",
+        "C) Apenas requisitos de performance",
+        "D) Apenas requisitos de segurança",
+        "E) Apenas requisitos de usabilidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os requisitos são divididos em funcionais (o que o sistema deve fazer) e não funcionais (qualidade, performance, segurança).",
+      "difficulty": "medium",
+      "topic": "Tipos de Requisitos",
+      "source": "Funcionais e Não Funcionais"
+    },
+    {
+      "question": "O que é especificação de requisitos?",
+      "options": [
+        "A) Eliminação de requisitos",
+        "B) Documentação detalhada e precisa dos requisitos",
+        "C) Implementação de requisitos",
+        "D) Teste de requisitos",
+        "E) Validação de requisitos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A especificação é a documentação detalhada e precisa dos requisitos de forma clara e compreensível.",
+      "difficulty": "medium",
+      "topic": "Especificação",
+      "source": "Documentação de Requisitos"
+    },
+    {
+      "question": "O que é análise de requisitos?",
+      "options": [
+        "A) Verificação da implementação",
+        "B) Estudo detalhado dos requisitos coletados",
+        "C) Eliminação de requisitos",
+        "D) Teste de requisitos",
+        "E) Deploy de requisitos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A análise de requisitos envolve o estudo detalhado dos requisitos coletados para identificar inconsistências e definir o escopo.",
+      "difficulty": "medium",
+      "topic": "Análise",
+      "source": "Estudo de Requisitos"
+    },
+    {
+      "question": "O que é priorização de requisitos?",
+      "options": [
+        "A) Eliminação de requisitos menos importantes",
+        "B) Ordenação por importância e urgência",
+        "C) Implementação aleatória",
+        "D) Documentação de todos os requisitos",
+        "E) Teste de todos os requisitos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A priorização ordena os requisitos por importância, urgência e valor para o negócio.",
+      "difficulty": "easy",
+      "topic": "Priorização",
+      "source": "Ordenação de Requisitos"
+    },
+    {
+      "question": "Qual é a importância da rastreabilidade bidirecional?",
+      "options": [
+        "A) Permite rastrear requisitos apenas de cima para baixo",
+        "B) Permite rastrear requisitos em ambas as direções",
+        "C) Elimina a necessidade de rastreamento",
+        "D) Permite rastrear apenas mudanças",
+        "E) Permite rastrear apenas implementações"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A rastreabilidade bidirecional permite rastrear requisitos desde sua origem até implementação e vice-versa.",
+      "difficulty": "medium",
+      "topic": "Rastreabilidade",
+      "source": "Bidirecional"
+    },
+    {
+      "question": "O que é gerência de mudanças de requisitos?",
+      "options": [
+        "A) Eliminação de mudanças",
+        "B) Controle e avaliação de mudanças propostas",
+        "C) Implementação automática de mudanças",
+        "D) Ignorar mudanças",
+        "E) Documentar apenas mudanças"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A gerência de mudanças controla e avalia propostas de mudança nos requisitos durante o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Gerência de Mudanças",
+      "source": "Controle de Mudanças"
+    },
+    {
+      "question": "O que é verificação de requisitos?",
+      "options": [
+        "A) Verificação se requisitos atendem às necessidades",
+        "B) Verificação se requisitos estão corretamente especificados",
+        "C) Eliminação de requisitos",
+        "D) Teste de requisitos",
+        "E) Validação de requisitos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A verificação verifica se os requisitos estão corretamente especificados e são consistentes entre si.",
+      "difficulty": "medium",
+      "topic": "Verificação",
+      "source": "Consistência de Requisitos"
+    },
+    {
+      "question": "Qual é o principal desafio na gestão de requisitos?",
+      "options": [
+        "A) Excesso de documentação",
+        "B) Mudanças constantes de requisitos",
+        "C) Falta de ferramentas",
+        "D) Equipes pequenas",
+        "E) Orçamentos limitados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Um dos principais desafios é lidar com mudanças constantes nos requisitos durante o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Desafios",
+      "source": "Mudanças Constantes"
+    },
+    {
+      "question": "O que é um documento de especificação de requisitos de software (SRS)?",
+      "options": [
+        "A) Documento de arquitetura do sistema",
+        "B) Documento detalhado dos requisitos",
+        "C) Plano de testes",
+        "D) Manual do usuário",
+        "E) Documento de deploy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O SRS é o documento que descreve detalhadamente todos os requisitos funcionais e não funcionais do sistema.",
+      "difficulty": "easy",
+      "topic": "Documentação",
+      "source": "SRS"
+    },
+    {
+      "question": "Qual é a diferença entre requisitos funcionais e não funcionais?",
+      "options": [
+        "A) Funcionais definem o que o sistema faz, não funcionais como ele faz",
+        "B) Funcionais são opcionais, não funcionais são obrigatórios",
+        "C) Funcionais são técnicos, não funcionais são de negócio",
+        "D) Não há diferença",
+        "E) Funcionais são de qualidade, não funcionais são funcionais"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Requisitos funcionais definem o que o sistema deve fazer, enquanto não funcionais definem como ele deve fazer (qualidade, performance).",
+      "difficulty": "medium",
+      "topic": "Tipos de Requisitos",
+      "source": "Funcional vs Não Funcional"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Convenção Americana sobre Direitos Humanos (Pacto de San José)",
+  "description": "Simulado sobre a Convenção Americana sobre Direitos Humanos baseado no tratado da OEA de 1969",
+  "subject": "Direitos Humanos - Sistema Interamericano",
+  "difficulty": "hard",
+  "timeLimit": 50,
+  "questions": [
+    {
+      "question": "Em que ano foi adotada a Convenção Americana sobre Direitos Humanos (Pacto de San José)?",
+      "options": [
+        "A) 1948",
+        "B) 1969",
+        "C) 1978",
+        "D) 1992",
+        "E) 2002"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Convenção Americana foi adotada em San José da Costa Rica em 22 de novembro de 1969.",
+      "difficulty": "easy",
+      "topic": "Histórico e Adoção",
+      "source": "Adoção da CADH"
+    },
+    {
+      "question": "Em que ano o Brasil ratificou a Convenção Americana sobre Direitos Humanos?",
+      "options": [
+        "A) 1969",
+        "B) 1978",
+        "C) 1992",
+        "D) 1998",
+        "E) 2002"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Brasil ratificou a Convenção em setembro de 1992 pelo Decreto nº 678/1992.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Ratificação brasileira"
+    },
+    {
+      "question": "Qual é a função principal da Corte Interamericana de Direitos Humanos?",
+      "options": [
+        "A) Receber denúncias iniciais",
+        "B) Julgar casos de violações",
+        "C) Monitorar relatórios dos Estados",
+        "D) Elaborar tratados internacionais",
+        "E) Declarar guerras em nome da OEA"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Corte Interamericana julga casos de violações e interpreta a Convenção, podendo condenar Estados e determinar reparações.",
+      "difficulty": "medium",
+      "topic": "Corte Interamericana",
+      "source": "Função da Corte IDH"
+    },
+    {
+      "question": "Quantos artigos possui a Convenção Americana sobre Direitos Humanos?",
+      "options": [
+        "A) 50 artigos",
+        "B) 63 artigos",
+        "C) 81 artigos",
+        "D) 100 artigos",
+        "E) 120 artigos"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Convenção Americana possui 81 artigos que estabelecem direitos fundamentais e mecanismos de proteção.",
+      "difficulty": "hard",
+      "topic": "Estrutura da Convenção",
+      "source": "Número de artigos"
+    },
+    {
+      "question": "Qual artigo da CADH trata do direito à vida?",
+      "options": [
+        "A) Artigo 3º",
+        "B) Artigo 4º",
+        "C) Artigo 5º",
+        "D) Artigo 6º",
+        "E) Artigo 7º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 4º da CADH protege o direito à vida, estabelecendo que toda pessoa tem o direito de que se respeite sua vida.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 4º da CADH"
+    },
+    {
+      "question": "O que permite o Artigo 44 da Convenção Americana?",
+      "options": [
+        "A) Modificar os artigos da Convenção",
+        "B) Apresentar denúncias à Comissão",
+        "C) Excluir países signatários",
+        "D) Suspender obrigações em guerras",
+        "E) Criar novos tratados internacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 44 permite que qualquer pessoa, grupo ou ONG reconhecida apresente denúncias de violações à Comissão Interamericana.",
+      "difficulty": "hard",
+      "topic": "Mecanismos de Denúncia",
+      "source": "Artigo 44 da CADH"
+    },
+    {
+      "question": "Em que ano o Brasil reconheceu a jurisdição da Corte Interamericana de Direitos Humanos?",
+      "options": [
+        "A) 1992",
+        "B) 1998",
+        "C) 2002",
+        "D) 2004",
+        "E) 2010"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Brasil reconheceu a jurisdição da Corte Interamericana em 1998, permitindo que casos envolvendo o país sejam julgados internacionalmente.",
+      "difficulty": "hard",
+      "topic": "Reconhecimento de Jurisdição",
+      "source": "Reconhecimento da Corte"
+    },
+    {
+      "question": "Qual é o status jurídico da Convenção Americana no ordenamento brasileiro?",
+      "options": [
+        "A) Lei ordinária",
+        "B) Status supralegal",
+        "C) Status constitucional",
+        "D) Não tem aplicação no Brasil",
+        "E) Substitui a Constituição"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Convenção Americana tem status supralegal no Brasil, acima das leis ordinárias, mas abaixo da Constituição.",
+      "difficulty": "hard",
+      "topic": "Status Jurídico no Brasil",
+      "source": "Status supralegal"
+    },
+    {
+      "question": "Qual artigo da CADH trata das garantias judiciais?",
+      "options": [
+        "A) Artigo 6º",
+        "B) Artigo 7º",
+        "C) Artigo 8º",
+        "D) Artigo 9º",
+        "E) Artigo 10º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 8º da CADH garante as garantias judiciais, incluindo o direito a um processo devido.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 8º da CADH"
+    },
+    {
+      "question": "Qual protocolo adicional amplia a proteção aos direitos econômicos, sociais e culturais na CADH?",
+      "options": [
+        "A) Protocolo de Cartagena",
+        "B) Protocolo de San Salvador",
+        "C) Protocolo de Brasília",
+        "D) Protocolo de Washington",
+        "E) Protocolo de Buenos Aires"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Protocolo de San Salvador (1988) amplia a proteção aos direitos econômicos, sociais e culturais.",
+      "difficulty": "medium",
+      "topic": "Protocolos Adicionais",
+      "source": "Protocolo de San Salvador"
+    },
+    {
+      "question": "Qual é a função da Comissão Interamericana de Direitos Humanos?",
+      "options": [
+        "A) Julgar casos definitivamente",
+        "B) Receber denúncias e monitorar implementação",
+        "C) Impor sanções militares",
+        "D) Modificar a Convenção",
+        "E) Declarar tratados internacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Comissão Interamericana recebe denúncias, investiga violações e monitora a implementação dos direitos protegidos.",
+      "difficulty": "medium",
+      "topic": "Comissão Interamericana",
+      "source": "Função da CIDH"
+    },
+    {
+      "question": "Qual Emenda Constitucional brasileira permitiu que tratados de direitos humanos tenham status constitucional?",
+      "options": [
+        "A) Emenda 1/1994",
+        "B) Emenda 45/2004",
+        "C) Emenda 67/2010",
+        "D) Emenda 99/2017",
+        "E) Emenda 115/2022"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Emenda Constitucional 45/2004 permitiu que tratados de direitos humanos aprovados em dois turnos tenham status constitucional.",
+      "difficulty": "hard",
+      "topic": "Emenda Constitucional",
+      "source": "EC 45/2004"
+    },
+    {
+      "question": "Qual artigo da CADH trata da proibição da escravidão e servidão?",
+      "options": [
+        "A) Artigo 4º",
+        "B) Artigo 5º",
+        "C) Artigo 6º",
+        "D) Artigo 7º",
+        "E) Artigo 8º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 6º da CADH proíbe a escravidão e a servidão em todas as suas formas.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 6º da CADH"
+    },
+    {
+      "question": "O que é o Pacto de San José da Costa Rica?",
+      "options": [
+        "A) Protocolo adicional à CADH",
+        "B) Nome alternativo da Convenção Americana",
+        "C) Tratado sobre comércio internacional",
+        "D) Convenção sobre meio ambiente",
+        "E) Declaração de princípios"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pacto de San José da Costa Rica é o nome alternativo da Convenção Americana sobre Direitos Humanos.",
+      "difficulty": "easy",
+      "topic": "Nome Alternativo",
+      "source": "Pacto de San José"
+    },
+    {
+      "question": "Qual é o principal tratado do sistema regional de proteção dos direitos humanos nas Américas?",
+      "options": [
+        "A) Declaração Universal dos Direitos Humanos",
+        "B) Pacto Internacional dos Direitos Civis e Políticos",
+        "C) Convenção Americana sobre Direitos Humanos",
+        "D) Convenção sobre os Direitos da Criança",
+        "E) Declaração Americana dos Direitos e Deveres do Homem"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Convenção Americana sobre Direitos Humanos é o principal tratado do sistema regional interamericano.",
+      "difficulty": "medium",
+      "topic": "Importância da CADH",
+      "source": "Principal tratado regional"
+    }
+  ]
+}

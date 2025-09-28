@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Kanban - Engenharia de Software",
+  "description": "Simulado sobre a metodologia ágil Kanban para desenvolvimento de software",
+  "subject": "Engenharia de Software - Metodologias Ágeis",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Qual é o foco principal do Kanban?",
+      "options": [
+        "A) Planejamento detalhado de sprints",
+        "B) Gestão visual do fluxo de trabalho",
+        "C) Definição rigorosa de papéis",
+        "D) Documentação extensa",
+        "E) Controle centralizado de tarefas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Kanban foca na gestão visual do fluxo de trabalho, utilizando quadros visuais para acompanhar o progresso das tarefas.",
+      "difficulty": "easy",
+      "topic": "Foco do Kanban",
+      "source": "Gestão Visual"
+    },
+    {
+      "question": "O que significa WIP no contexto do Kanban?",
+      "options": [
+        "A) Work In Progress - Trabalho em Andamento",
+        "B) Work Is Perfect - Trabalho Perfeito",
+        "C) Work In Planning - Trabalho em Planejamento",
+        "D) Work Is Priority - Trabalho Prioritário",
+        "E) Work In Production - Trabalho em Produção"
+      ],
+      "correctAnswer": 0,
+      "explanation": "WIP significa Work In Progress (Trabalho em Andamento), referindo-se ao limite de tarefas que podem estar em andamento simultaneamente.",
+      "difficulty": "easy",
+      "topic": "Conceitos Kanban",
+      "source": "WIP - Work In Progress"
+    },
+    {
+      "question": "Qual é o princípio fundamental do Kanban?",
+      "options": [
+        "A) Entrega em lotes grandes",
+        "B) Limitação do trabalho em andamento",
+        "C) Planejamento anual de tarefas",
+        "D) Controle centralizado",
+        "E) Documentação extensa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O princípio fundamental do Kanban é a limitação do trabalho em andamento (WIP) para evitar sobrecarga e melhorar o fluxo.",
+      "difficulty": "medium",
+      "topic": "Princípios Kanban",
+      "source": "Limitação de WIP"
+    },
+    {
+      "question": "O que é um quadro Kanban típico composto por?",
+      "options": [
+        "A) Apenas colunas de A Fazer e Concluído",
+        "B) Colunas como A Fazer, Em Andamento, Concluído",
+        "C) Apenas métricas e gráficos",
+        "D) Apenas lista de participantes",
+        "E) Apenas cronogramas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Um quadro Kanban típico é composto por colunas como A Fazer, Em Andamento, Concluído, permitindo visualizar o fluxo das tarefas.",
+      "difficulty": "easy",
+      "topic": "Quadro Kanban",
+      "source": "Estrutura do Quadro"
+    },
+    {
+      "question": "Qual é a principal vantagem do Kanban em relação ao Scrum?",
+      "options": [
+        "A) Maior rigidez estrutural",
+        "B) Alta flexibilidade e adaptação",
+        "C) Menos envolvimento da equipe",
+        "D) Planejamento mais longo",
+        "E) Menos transparência"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Kanban oferece alta flexibilidade e adaptação, permitindo mudanças contínuas no fluxo de trabalho.",
+      "difficulty": "medium",
+      "topic": "Vantagens",
+      "source": "Flexibilidade"
+    },
+    {
+      "question": "O que o Kanban promove em termos de entrega?",
+      "options": [
+        "A) Entrega em datas fixas",
+        "B) Entrega contínua e rápida",
+        "C) Entrega apenas no final do projeto",
+        "D) Entrega em grandes lotes",
+        "E) Entrega sem testes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Kanban promove entrega contínua e rápida, permitindo liberar valor ao cliente de forma frequente.",
+      "difficulty": "medium",
+      "topic": "Entrega",
+      "source": "Entrega Contínua"
+    },
+    {
+      "question": "Qual é o princípio do Kanban que enfatiza a melhoria contínua?",
+      "options": [
+        "A) Entrega rápida",
+        "B) Limitação de WIP",
+        "C) Melhoria contínua",
+        "D) Visualização clara",
+        "E) Controle de qualidade"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Kanban enfatiza a melhoria contínua do processo, incentivando ajustes baseados na observação do fluxo.",
+      "difficulty": "medium",
+      "topic": "Princípios Kanban",
+      "source": "Melhoria Contínua"
+    },
+    {
+      "question": "O que é um gargalo no contexto do Kanban?",
+      "options": [
+        "A) Acúmulo excessivo de tarefas",
+        "B) Ponto onde o fluxo é interrompido",
+        "C) Excesso de velocidade",
+        "D) Falta de documentação",
+        "E) Equipe muito grande"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Um gargalo no Kanban é um ponto onde o fluxo de trabalho é interrompido, causando acúmulo de tarefas.",
+      "difficulty": "medium",
+      "topic": "Conceitos Kanban",
+      "source": "Gargalos"
+    },
+    {
+      "question": "Para quais tipos de trabalho o Kanban é especialmente adequado?",
+      "options": [
+        "A) Projetos com requisitos fixos",
+        "B) Trabalho de suporte e manutenção",
+        "C) Projetos com cronogramas rígidos",
+        "D) Equipes muito pequenas",
+        "E) Projetos sem mudanças"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Kanban é especialmente adequado para trabalho de suporte e manutenção, onde as demandas chegam de forma imprevisível.",
+      "difficulty": "medium",
+      "topic": "Adequação",
+      "source": "Suporte e Manutenção"
+    },
+    {
+      "question": "O que o Kanban busca otimizar no fluxo de trabalho?",
+      "options": [
+        "A) Maximizar o número de tarefas simultâneas",
+        "B) Minimizar o tempo de ciclo",
+        "C) Aumentar a burocracia",
+        "D) Reduzir a transparência",
+        "E) Eliminar métricas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Kanban busca minimizar o tempo de ciclo (tempo desde o início até a conclusão de uma tarefa).",
+      "difficulty": "medium",
+      "topic": "Otimização",
+      "source": "Tempo de Ciclo"
+    },
+    {
+      "question": "Qual é a abordagem do Kanban em relação a mudanças?",
+      "options": [
+        "A) Mudanças são evitadas",
+        "B) Mudanças são bem-vindas",
+        "C) Mudanças são proibidas",
+        "D) Mudanças são adiadas",
+        "E) Mudanças são ignoradas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Kanban acolhe mudanças de forma natural, permitindo ajustes no fluxo conforme necessário.",
+      "difficulty": "medium",
+      "topic": "Mudanças",
+      "source": "Acolhimento de Mudanças"
+    },
+    {
+      "question": "O que é visualizado em um quadro Kanban?",
+      "options": [
+        "A) Apenas métricas financeiras",
+        "B) Status e progresso das tarefas",
+        "C) Apenas organograma da empresa",
+        "D) Apenas cronogramas",
+        "E) Apenas lista de participantes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O quadro Kanban visualiza o status e progresso das tarefas, permitindo identificar gargalos e oportunidades de melhoria.",
+      "difficulty": "easy",
+      "topic": "Visualização",
+      "source": "Status das Tarefas"
+    },
+    {
+      "question": "Qual é a principal diferença entre Kanban e Scrum?",
+      "options": [
+        "A) Kanban não usa sprints",
+        "B) Scrum não usa quadros visuais",
+        "C) Kanban define papéis rígidos",
+        "D) Scrum não permite mudanças",
+        "E) Kanban não foca em melhoria"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A principal diferença é que Kanban não usa sprints, trabalhando com fluxo contínuo de tarefas.",
+      "difficulty": "medium",
+      "topic": "Diferenças",
+      "source": "Sem Sprints"
+    },
+    {
+      "question": "O que o Kanban promove em termos de entrega de valor?",
+      "options": [
+        "A) Entrega em datas fixas",
+        "B) Entrega baseada em valor",
+        "C) Entrega sem priorização",
+        "D) Entrega apenas no final",
+        "E) Entrega sem feedback"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Kanban promove entrega baseada em valor, priorizando tarefas que agregam mais valor ao cliente.",
+      "difficulty": "medium",
+      "topic": "Entrega de Valor",
+      "source": "Valor para o Cliente"
+    },
+    {
+      "question": "Qual princípio do Kanban enfatiza a gestão visual?",
+      "options": [
+        "A) Limitação de WIP",
+        "B) Gestão visual",
+        "C) Entrega contínua",
+        "D) Melhoria contínua",
+        "E) Flexibilidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A gestão visual é um princípio fundamental do Kanban, utilizando quadros visuais para acompanhar o progresso.",
+      "difficulty": "medium",
+      "topic": "Princípios Kanban",
+      "source": "Gestão Visual"
+    }
+  ]
+}

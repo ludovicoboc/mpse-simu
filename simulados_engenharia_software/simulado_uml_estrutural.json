@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Diagramas Estruturais UML 2.5 - Engenharia de Software",
+  "description": "Simulado sobre diagramas estruturais da UML 2.5 para análise orientada a objetos",
+  "subject": "Engenharia de Software - UML 2.5",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é o foco principal dos diagramas estruturais da UML 2.5?",
+      "options": [
+        "A) Comportamento dinâmico do sistema",
+        "B) Estrutura estática do sistema",
+        "C) Fluxos de trabalho",
+        "D) Casos de uso",
+        "E) Interações entre objetos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os diagramas estruturais focam na estrutura estática do sistema, representando classes, componentes e suas relações.",
+      "difficulty": "medium",
+      "topic": "Diagramas Estruturais",
+      "source": "Estrutura Estática"
+    },
+    {
+      "question": "Qual é o diagrama UML mais importante para análise orientada a objetos?",
+      "options": [
+        "A) Diagrama de atividades",
+        "B) Diagrama de classes",
+        "C) Diagrama de sequência",
+        "D) Diagrama de casos de uso",
+        "E) Diagrama de estados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de classes é o principal para modelagem de estrutura em sistemas orientados a objetos.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Classes",
+      "source": "Modelagem OO"
+    },
+    {
+      "question": "O que representa o diagrama de objetos na UML 2.5?",
+      "options": [
+        "A) Classes abstratas",
+        "B) Instâncias das classes em um momento específico",
+        "C) Fluxos de mensagens",
+        "D) Estados de objetos",
+        "E) Componentes de software"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de objetos mostra instâncias específicas das classes em um determinado momento.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Objetos",
+      "source": "Instâncias de Classes"
+    },
+    {
+      "question": "Qual diagrama UML mostra a organização e dependências entre componentes?",
+      "options": [
+        "A) Diagrama de classes",
+        "B) Diagrama de componentes",
+        "C) Diagrama de sequência",
+        "D) Diagrama de atividades",
+        "E) Diagrama de estados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de componentes exibe a organização e dependências entre componentes de software.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Componentes",
+      "source": "Componentes de Software"
+    },
+    {
+      "question": "O que representa o diagrama de implantação (deployment) na UML 2.5?",
+      "options": [
+        "A) Fluxos de trabalho",
+        "B) Distribuição física de artefatos em nós de hardware",
+        "C) Interações entre objetos",
+        "D) Casos de uso",
+        "E) Estados de objetos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de implantação mostra como os artefatos de software são distribuídos em nós de hardware.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Implantação",
+      "source": "Distribuição Física"
+    },
+    {
+      "question": "O que é o diagrama de estrutura composta na UML 2.5?",
+      "options": [
+        "A) Detalhamento de fluxos de trabalho",
+        "B) Estrutura interna de classes e colaborações",
+        "C) Interações temporais",
+        "D) Casos de uso do sistema",
+        "E) Estados de objetos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de estrutura composta detalha a estrutura interna de classes e colaborações entre elementos internos.",
+      "difficulty": "hard",
+      "topic": "Diagrama de Estrutura Composta",
+      "source": "Estrutura Interna"
+    },
+    {
+      "question": "Qual diagrama UML organiza elementos em pacotes?",
+      "options": [
+        "A) Diagrama de classes",
+        "B) Diagrama de pacotes",
+        "C) Diagrama de componentes",
+        "D) Diagrama de objetos",
+        "E) Diagrama de atividades"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de pacotes organiza e agrupa elementos do modelo em pacotes, facilitando a modularização.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Pacotes",
+      "source": "Modularização"
+    },
+    {
+      "question": "O que permite o diagrama de perfis na UML 2.5?",
+      "options": [
+        "A) Definir classes",
+        "B) Estender a UML para domínios específicos",
+        "C) Mostrar fluxos de trabalho",
+        "D) Representar interações",
+        "E) Modelar estados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de perfis permite a extensão da UML para domínios específicos através de estereótipos.",
+      "difficulty": "hard",
+      "topic": "Diagrama de Perfis",
+      "source": "Extensão da UML"
+    },
+    {
+      "question": "Quais elementos são representados no diagrama de classes da UML 2.5?",
+      "options": [
+        "A) Apenas métodos",
+        "B) Classes, atributos, métodos e relacionamentos",
+        "C) Apenas atributos",
+        "D) Apenas relacionamentos",
+        "E) Apenas interfaces"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de classes representa classes, seus atributos, métodos e os relacionamentos entre elas.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Classes",
+      "source": "Elementos de Classe"
+    },
+    {
+      "question": "O que é fundamental na análise orientada a objetos usando UML?",
+      "options": [
+        "A) Diagramas de classes e objetos",
+        "B) Apenas diagramas de atividades",
+        "C) Apenas diagramas de sequência",
+        "D) Apenas diagramas de estados",
+        "E) Apenas diagramas de casos de uso"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Diagramas de classes e objetos são fundamentais para modelar entidades, atributos e relacionamentos em OO.",
+      "difficulty": "medium",
+      "topic": "Análise OO",
+      "source": "Modelagem de Entidades"
+    },
+    {
+      "question": "Qual é o objetivo do diagrama de componentes na UML 2.5?",
+      "options": [
+        "A) Mostrar interações entre objetos",
+        "B) Visualizar sistemas complexos divididos em partes",
+        "C) Representar fluxos de trabalho",
+        "D) Modelar casos de uso",
+        "E) Mostrar estados de objetos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de componentes visualiza sistemas complexos divididos em partes menores e suas dependências.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Componentes",
+      "source": "Sistemas Complexos"
+    },
+    {
+      "question": "O que o diagrama de implantação ajuda a visualizar?",
+      "options": [
+        "A) Fluxos de mensagens",
+        "B) Como o sistema será implementado no ambiente real",
+        "C) Estados de objetos",
+        "D) Casos de uso",
+        "E) Atividades do processo"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de implantação visualiza como o sistema será implementado no ambiente real, com artefatos em nós de hardware.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Implantação",
+      "source": "Implementação Física"
+    },
+    {
+      "question": "Qual é a função dos relacionamentos no diagrama de classes?",
+      "options": [
+        "A) Mostrar apenas herança",
+        "B) Representar associações, dependências e generalizações",
+        "C) Mostrar apenas composições",
+        "D) Representar apenas interfaces",
+        "E) Mostrar apenas multiplicidades"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os relacionamentos representam associações, dependências, generalizações e outras conexões entre classes.",
+      "difficulty": "medium",
+      "topic": "Relacionamentos",
+      "source": "Tipos de Relacionamentos"
+    },
+    {
+      "question": "O que é modelado no diagrama de objetos da UML 2.5?",
+      "options": [
+        "A) Classes abstratas",
+        "B) Estados específicos de instâncias",
+        "C) Fluxos de mensagens",
+        "D) Casos de uso",
+        "E) Atividades do processo"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de objetos modela estados específicos de instâncias das classes em um momento particular.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Objetos",
+      "source": "Estados de Instâncias"
+    },
+    {
+      "question": "Qual diagrama UML 2.5 é usado para modularização?",
+      "options": [
+        "A) Diagrama de classes",
+        "B) Diagrama de pacotes",
+        "C) Diagrama de componentes",
+        "D) Diagrama de objetos",
+        "E) Diagrama de atividades"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de pacotes organiza elementos em pacotes, facilitando a modularização e organização do modelo.",
+      "difficulty": "medium",
+      "topic": "Diagrama de Pacotes",
+      "source": "Modularização"
+    }
+  ]
+}

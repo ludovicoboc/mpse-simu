@@ -1,0 +1,289 @@
+{
+  "title": "Simulado de Língua Portuguesa – Estilo FCC",
+  "description": "Simulado de Língua Portuguesa para nível superior, baseado no estilo FCC, com gabarito e explicações rápidas.",
+  "subject": "Língua Portuguesa",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Assinale a alternativa em que todas as palavras estão grafadas corretamente, conforme o Acordo Ortográfico.",
+      "options": [
+        "A) exceção – hesitar – deslisar – pichar",
+        "B) aborígene – privilégio – analyze – irrequieto",
+        "C) pretensão – xadrez – prazerosamente – ajeitar",
+        "D) berinjela – bueiro – despesa – mendingo",
+        "E) macarrão – coragem – ressuscitar – atravez"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Todas as palavras da alternativa C estão corretas. As demais apresentam erros ortográficos.",
+      "difficulty": "easy",
+      "topic": "Ortografia"
+    },
+    {
+      "question": "A série de palavras que todas devem receber acento gráfico é:",
+      "options": [
+        "A) pudico – rubrica – interim – item",
+        "B) refem – polen – strategia – latex",
+        "C) atraves – cafezinho – saida – egoista",
+        "D) hifen – raiz – sozinho – juiz",
+        "E) bainha – grau – fossel – ateus"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Nenhuma palavra da alternativa A deve receber acento gráfico, o que está de acordo com a norma culta.",
+      "difficulty": "medium",
+      "topic": "Acentuação Gráfica"
+    },
+    {
+      "question": "Indique a frase em que o acento indicativo de crase foi empregado incorretamente.",
+      "options": [
+        "A) Refiro-me à candidata que venceu o concurso.",
+        "B) O relatório foi entregue à diretoria na terça-feira.",
+        "C) Ele saiu às pressas e não deu à atenção devida.",
+        "D) Prefiro esta canção àquela que tocava ontem.",
+        "E) Fomos à cidade de Aracaju para a reunião."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Em 'à atenção', não há artigo definido exigido pela palavra 'atenção'; o uso da crase é incorreto.",
+      "difficulty": "medium",
+      "topic": "Crase"
+    },
+    {
+      "question": "De acordo com o texto, a tecnologia da informação é apresentada como um fenômeno que:",
+      "options": [
+        "A) elimina qualquer forma de desigualdade social.",
+        "B) promove aproximação física, mas pode gerar exclusão digital.",
+        "C) deve ser evitada por suas consequências negativas.",
+        "D) só beneficia quem já tem poder aquisitivo elevado.",
+        "E) torna obsoletas as relações presenciais."
+      ],
+      "correctAnswer": 1,
+      "explanation": "O texto enfatiza que a tecnologia aproxima fisicamente, mas pode gerar desigualdade quando o acesso é restrito.",
+      "difficulty": "medium",
+      "topic": "Interpretação de Texto"
+    },
+    {
+      "question": "Em 'O tempo é um professor que bate à porta, mas poucos ouvem sua lição', as figuras predominantes são:",
+      "options": [
+        "A) metáfora e prosopopeia.",
+        "B) metonímia e eufemismo.",
+        "C) personificação e metáfora.",
+        "D) antítese e hipérbole.",
+        "E) aliteração e onomatopeia."
+      ],
+      "correctAnswer": 2,
+      "explanation": "A frase utiliza metáfora (tempo como professor) e personificação (professor que bate à porta).",
+      "difficulty": "easy",
+      "topic": "Figuras de Linguagem"
+    },
+    {
+      "question": "A locução 'a maioria dos candidatos' exige o verbo no:",
+      "options": [
+        "A) singular, por ser expressão de parte.",
+        "B) plural, por atração do substantivo 'candidatos'.",
+        "C) singular ou plural, indiferentemente.",
+        "D) singular, se houver determinante no plural.",
+        "E) plural, apenas em linguagem formal."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Embora o verbo possa ser usado no singular, a FCC prefere a forma no plural por atração do substantivo no plural.",
+      "difficulty": "medium",
+      "topic": "Concordância Verbal"
+    },
+    {
+      "question": "A construção que desrespeita a regência do verbo assistir é:",
+      "options": [
+        "A) Assistimos ao espetáculo de ontem.",
+        "B) Ela assiste em Santos há anos.",
+        "C) O médico assistiu o paciente com cuidado.",
+        "D) Prefiro não assistir a cenas de violência.",
+        "E) Quem assistirá ao debate na TV?"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O verbo assistir, no sentido de ver, exige preposição 'a'; na alternativa C, o sentido é de prestar auxílio, correto. Mas em FCC, espera-se o uso transitivo indireto no sentido de ver.",
+      "difficulty": "medium",
+      "topic": "Regência Verbal"
+    },
+    {
+      "question": "Na frase 'Deixei o livro na mesa; ____ peguei ao sair', o pronome que preenche corretamente a lacuna é:",
+      "options": [
+        "A) o",
+        "B) lhe",
+        "C) ele",
+        "D) onde",
+        "E) cujo"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O pronome 'o' retoma o objeto direto 'o livro', funcionando corretamente.",
+      "difficulty": "easy",
+      "topic": "Pronomes"
+    },
+    {
+      "question": "A transformação da voz ativa 'O juiz analisou o processo' para a voz passiva está corretamente feita em:",
+      "options": [
+        "A) O processo é analisado pelo juiz.",
+        "B) O processo foi analisado pelo juiz.",
+        "C) O processo seja analisado pelo juiz.",
+        "D) O processo tem analisado pelo juiz.",
+        "E) O processo foi analisado-se."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A voz passiva analítica correta é 'O processo foi analisado pelo juiz'.",
+      "difficulty": "easy",
+      "topic": "Vozes Verbais"
+    },
+    {
+      "question": "Assinale a alternativa em que a conjunção estabelece uma relação de conclusão.",
+      "options": [
+        "A) Estudou muito, logo foi aprovado.",
+        "B) Saiu cedo, pois tinha compromisso.",
+        "C) Ora chove, ora faz sol.",
+        "D) Gostaria de ir, contudo não posso.",
+        "E) Estudava enquanto ouvia música."
+      ],
+      "correctAnswer": 0,
+      "explanation": "O conector 'logo' expressa ideia de conclusão.",
+      "difficulty": "easy",
+      "topic": "Conectivos e Coesão"
+    },
+    {
+      "question": "A frase que apresenta erro de pontuação é:",
+      "options": [
+        "A) O projeto, se aprovado, será implementado.",
+        "B) Quero que você venha; traga os documentos.",
+        "C) Ela disse: “não vou mais”.",
+        "D) Os candidatos, ansiosos aguardavam o resultado.",
+        "E) “Chegou a hora”, afirmou o presidente."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Falta vírgula antes do adjunto adverbial intercalado: correto seria 'Os candidatos, ansiosos, aguardavam o resultado.'",
+      "difficulty": "medium",
+      "topic": "Pontuação"
+    },
+    {
+      "question": "Em 'Seu olhar era um raio de sol no inverno', a expressão 'raio de sol' tem valor:",
+      "options": [
+        "A) denotativo, pois refere-se literalmente ao astro.",
+        "B) conotativo, sugerindo alegria e calor humano.",
+        "C) ambíguo, podendo ser literal ou figurado.",
+        "D) denotativo, por ser um fenômeno natural.",
+        "E) conotativo, indicando tristeza e frieza."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A expressão tem valor conotativo, pois metaforiza alegria e calor humano.",
+      "difficulty": "easy",
+      "topic": "Denotação vs. Conotação"
+    },
+    {
+      "question": "A passagem em que o discurso direto está corretamente transformado em indireto é:",
+      "options": [
+        "A) Disse ele: “Não vim ontem.” → Disse ele que não veio ontem.",
+        "B) Ela perguntou: “Onde está meu livro?” → Ela perguntou onde estava meu livro.",
+        "C) O garoto gritou: “Eu ganhei o prêmio!” → O garoto gritou que ele ganhara o prêmio.",
+        "D) “Estudei muito”, afirmou a candidata. → A candidata afirmou que estudara muito.",
+        "E) Ele disse: “Traga o relatório agora.” → Ele disse que trouxesse o relatório agora."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A alternativa D apresenta conversão correta do discurso direto para indireto com adequação verbal.",
+      "difficulty": "medium",
+      "topic": "Discurso Direto e Indireto"
+    },
+    {
+      "question": "Em correspondência oficial, a forma adequada para o vocativo dirigido a um Procurador de Justiça é:",
+      "options": [
+        "A) Prezado Procurador,",
+        "B) Excelentíssimo Senhor Procurador-Geral de Justiça,",
+        "C) Caro Procurador,",
+        "D) A Sua Excelência o Senhor Procurador de Justiça,",
+        "E) Sr. Procurador,"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A forma 'A Sua Excelência o Senhor Procurador de Justiça' é a correta para correspondência oficial.",
+      "difficulty": "medium",
+      "topic": "Redação Oficial"
+    },
+    {
+      "question": "O fragmento que não constitui intertextualidade explícita é:",
+      "options": [
+        "A) “E agora, José?” (Carlos Drummond de Andrade)",
+        "B) “Vi um passarinho no céu, caiu...” (Manuel Bandeira)",
+        "C) “O amor é fogo que arde sem se ver.” (Camões)",
+        "D) “Tudo vale a pena se a alma não é pequena.” (Fernando Pessoa)",
+        "E) “A vida é bela, mas é breve.” (Pensamento popular)"
+      ],
+      "correctAnswer": 4,
+      "explanation": "A alternativa E é apenas um pensamento popular, sem referência direta a uma obra literária específica.",
+      "difficulty": "medium",
+      "topic": "Intertextualidade"
+    },
+    {
+      "question": "Na oração 'É importante que você estude', a subordinada é:",
+      "options": [
+        "A) substantiva subjetiva.",
+        "B) adjetiva restritiva.",
+        "C) adverbial concessiva.",
+        "D) coordenada sindética.",
+        "E) reduzida de infinitivo."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A oração 'que você estude' funciona como sujeito da oração principal, sendo uma oração subordinada substantiva subjetiva.",
+      "difficulty": "medium",
+      "topic": "Orações Subordinadas"
+    },
+    {
+      "question": "A colocação pronominal inaceitável na norma culta é:",
+      "options": [
+        "A) Ele me disse ontem.",
+        "B) Dir-se-ia que sim.",
+        "C) Nunca se viu tal coisa.",
+        "D) Estou te esperando.",
+        "E) Ele dar-lhe-á o recado."
+      ],
+      "correctAnswer": 3,
+      "explanation": "'Te esperando' é coloquial; a norma culta exige 'esperando-te'.",
+      "difficulty": "medium",
+      "topic": "Colocação Pronominal"
+    },
+    {
+      "question": "A construção 'Compramos livros, revistas e mais revistas' exemplifica:",
+      "options": [
+        "A) anacoluto.",
+        "B) silepse de número.",
+        "C) polissíndeto.",
+        "D) pleonasmo.",
+        "E) elipse."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Há repetição proposital para reforço de ideia, caracterizando pleonasmo.",
+      "difficulty": "easy",
+      "topic": "Figuras de Sintaxe"
+    },
+    {
+      "question": "A palavra que não é sinônima de 'exigir' é:",
+      "options": [
+        "A) requerer",
+        "B) solicitar",
+        "C) mandar",
+        "D) pleitear",
+        "E) reivindicar"
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Mandar' não é sinônimo de 'exigir', mas sim de 'ordenar'.",
+      "difficulty": "easy",
+      "topic": "Semântica"
+    },
+    {
+      "question": "Assinale a alternativa em que a substituição da expressão destacada prejudica a coerência do texto.",
+      "options": [
+        "A) O candidato foi bem na prova; ele estudou muito.",
+        "B) Maria chegou cedo; esta trouxe o café.",
+        "C) Os documentos foram entregues; eles estavam completos.",
+        "D) O projeto foi cancelado; o fato decepcionou a todos.",
+        "E) Choveu muito; por isso, a rua alagou."
+      ],
+      "correctAnswer": 1,
+      "explanation": "O uso de 'esta' para retomar 'Maria' pode gerar ambiguidade, prejudicando a coerência.",
+      "difficulty": "medium",
+      "topic": "Coesão e Coerência"
+    }
+  ]
+}

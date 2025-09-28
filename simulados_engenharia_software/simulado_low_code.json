@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Desenvolvimento Low-code - Engenharia de Software",
+  "description": "Simulado sobre plataformas e desenvolvimento Low-code para criação rápida de aplicações",
+  "subject": "Engenharia de Software - Desenvolvimento Low-code",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "O que significa Low-code no contexto de desenvolvimento de software?",
+      "options": [
+        "A) Desenvolvimento sem código",
+        "B) Desenvolvimento com pouco código",
+        "C) Desenvolvimento com código complexo",
+        "D) Desenvolvimento apenas visual",
+        "E) Desenvolvimento sem ferramentas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Low-code significa desenvolvimento com pouco código, utilizando plataformas visuais para acelerar a criação de aplicações.",
+      "difficulty": "easy",
+      "topic": "Conceito Low-code",
+      "source": "Definição"
+    },
+    {
+      "question": "Qual é o público-alvo principal das plataformas Low-code?",
+      "options": [
+        "A) Apenas programadores experientes",
+        "B) Desenvolvedores e usuários com conhecimento técnico básico",
+        "C) Apenas usuários de negócio",
+        "D) Apenas especialistas em IA",
+        "E) Apenas administradores de sistemas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Plataformas Low-code são destinadas a desenvolvedores e usuários com conhecimento técnico básico, permitindo criação rápida de aplicações.",
+      "difficulty": "medium",
+      "topic": "Público-Alvo",
+      "source": "Usuários Técnicos"
+    },
+    {
+      "question": "Qual é a principal característica das plataformas Low-code?",
+      "options": [
+        "A) Programação visual com drag-and-drop",
+        "B) Código extenso e complexo",
+        "C) Desenvolvimento lento",
+        "D) Dependência de linguagens específicas",
+        "E) Necessidade de compiladores"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Plataformas Low-code utilizam programação visual com recursos de drag-and-drop para facilitar o desenvolvimento.",
+      "difficulty": "easy",
+      "topic": "Características",
+      "source": "Interface Visual"
+    },
+    {
+      "question": "Para quais tipos de aplicações o Low-code é mais adequado?",
+      "options": [
+        "A) Aplicações simples e protótipos",
+        "B) Sistemas complexos de alta performance",
+        "C) Apenas jogos",
+        "D) Apenas sistemas operacionais",
+        "E) Apenas drivers de hardware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Low-code é adequado para sistemas internos, integrações e automações avançadas, incluindo aplicações complexas.",
+      "difficulty": "medium",
+      "topic": "Aplicações",
+      "source": "Sistemas Complexos"
+    },
+    {
+      "question": "Qual é uma vantagem do desenvolvimento Low-code?",
+      "options": [
+        "A) Redução do tempo de desenvolvimento",
+        "B) Aumento da complexidade",
+        "C) Maior dependência de especialistas",
+        "D) Menos flexibilidade",
+        "E) Código mais verboso"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Low-code reduz significativamente o tempo de desenvolvimento, permitindo criar aplicações em dias ou semanas.",
+      "difficulty": "easy",
+      "topic": "Vantagens",
+      "source": "Velocidade"
+    },
+    {
+      "question": "O que permite a flexibilidade do Low-code?",
+      "options": [
+        "A) Customizações e integrações",
+        "B) Limitações rígidas",
+        "C) Dependência de fornecedores",
+        "D) Código fixo",
+        "E) Sem possibilidades de extensão"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Low-code permite customizações e integrações com sistemas existentes, oferecendo alta flexibilidade.",
+      "difficulty": "medium",
+      "topic": "Flexibilidade",
+      "source": "Customização"
+    },
+    {
+      "question": "Qual é uma desvantagem do Low-code?",
+      "options": [
+        "A) Velocidade de desenvolvimento",
+        "B) Riscos de segurança",
+        "C) Facilidade de uso",
+        "D) Redução de custos",
+        "E) Acessibilidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Soluções Low-code criadas sem supervisão técnica podem apresentar vulnerabilidades de segurança.",
+      "difficulty": "medium",
+      "topic": "Desvantagens",
+      "source": "Segurança"
+    },
+    {
+      "question": "O que é citizen developer no contexto Low-code?",
+      "options": [
+        "A) Desenvolvedor profissional",
+        "B) Usuário de negócio que desenvolve aplicações",
+        "C) Especialista em segurança",
+        "D) Analista de sistemas",
+        "E) Arquiteto de software"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Citizen developers são usuários de negócio que criam aplicações usando plataformas Low-code/No-code.",
+      "difficulty": "medium",
+      "topic": "Citizen Developers",
+      "source": "Usuários de Negócio"
+    },
+    {
+      "question": "Qual é uma aplicação típica do Low-code?",
+      "options": [
+        "A) Sistemas operacionais",
+        "B) Jogos complexos",
+        "C) Sistemas de gestão e automação",
+        "D) Compiladores",
+        "E) Drivers de hardware"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Low-code é usado para sistemas de gestão, automação de processos e integrações empresariais.",
+      "difficulty": "medium",
+      "topic": "Aplicações",
+      "source": "Sistemas Empresariais"
+    },
+    {
+      "question": "O que permite a automação em plataformas Low-code?",
+      "options": [
+        "A) Eliminação de processos manuais",
+        "B) Automação de tarefas repetitivas",
+        "C) Redução de produtividade",
+        "D) Aumento de erros",
+        "E) Dependência humana"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Low-code facilita a automação de tarefas repetitivas e processos de negócio.",
+      "difficulty": "medium",
+      "topic": "Automação",
+      "source": "Processos Automatizados"
+    },
+    {
+      "question": "Qual é uma vantagem em termos de custos do Low-code?",
+      "options": [
+        "A) Aumento de custos",
+        "B) Redução de custos de desenvolvimento",
+        "C) Necessidade de mais recursos",
+        "D) Maior investimento em hardware",
+        "E) Equipes maiores"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Low-code reduz custos de desenvolvimento ao permitir equipes menores e desenvolvimento mais rápido.",
+      "difficulty": "easy",
+      "topic": "Vantagens",
+      "source": "Redução de Custos"
+    },
+    {
+      "question": "O que é escalabilidade no contexto Low-code?",
+      "options": [
+        "A) Capacidade de crescer conforme necessidades",
+        "B) Limitação de funcionalidades",
+        "C) Dependência de plataforma",
+        "D) Rigidez de estrutura",
+        "E) Falta de flexibilidade"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Low-code oferece escalabilidade, permitindo que aplicações cresçam conforme as necessidades do negócio.",
+      "difficulty": "medium",
+      "topic": "Escalabilidade",
+      "source": "Crescimento"
+    },
+    {
+      "question": "O que é dependência da plataforma no Low-code?",
+      "options": [
+        "A) Vantagem exclusiva",
+        "B) Risco de migração difícil",
+        "C) Facilita mudanças",
+        "D) Elimina manutenção",
+        "E) Reduz custos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dependência da plataforma é um risco, pois migração pode ser difícil se a plataforma for descontinuada.",
+      "difficulty": "medium",
+      "topic": "Desvantagens",
+      "source": "Dependência"
+    },
+    {
+      "question": "O que é templates em plataformas Low-code?",
+      "options": [
+        "A) Códigos maliciosos",
+        "B) Modelos prontos para aceleração",
+        "C) Bugs do sistema",
+        "D) Documentação desatualizada",
+        "E) Ferramentas obsoletas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Templates são modelos prontos que aceleram o desenvolvimento em plataformas Low-code.",
+      "difficulty": "medium",
+      "topic": "Recursos",
+      "source": "Modelos Prontos"
+    },
+    {
+      "question": "Para quais empresas o Low-code é mais acessível?",
+      "options": [
+        "A) Apenas grandes corporações",
+        "B) Pequenas e médias empresas",
+        "C) Apenas startups",
+        "D) Apenas empresas de tecnologia",
+        "E) Apenas multinacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Low-code é especialmente acessível para pequenas e médias empresas devido à redução de custos e complexidade.",
+      "difficulty": "medium",
+      "topic": "Acessibilidade",
+      "source": "Empresas Menores"
+    }
+  ]
+}

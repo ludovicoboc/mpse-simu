@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - APF (Análise de Pontos de Função) - Engenharia de Software",
+  "description": "Simulado sobre Análise de Pontos de Função para medição do tamanho funcional de software",
+  "subject": "Engenharia de Software - Métricas",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "O que é Análise de Pontos de Função (APF)?",
+      "options": [
+        "A) Técnica para medir velocidade de desenvolvimento",
+        "B) Técnica para medir tamanho funcional de software",
+        "C) Técnica para medir bugs em código",
+        "D) Técnica para medir performance de hardware",
+        "E) Técnica para medir usabilidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "APF é uma técnica para medir o tamanho funcional de software, baseada na perspectiva do usuário e independente da tecnologia.",
+      "difficulty": "medium",
+      "topic": "Conceito APF",
+      "source": "Definição de APF"
+    },
+    {
+      "question": "Qual é a unidade de medida utilizada na APF?",
+      "options": [
+        "A) Linhas de código",
+        "B) Horas de desenvolvimento",
+        "C) Pontos de função (PF)",
+        "D) Megabytes",
+        "E) Ciclos de CPU"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A APF utiliza pontos de função (PF) como unidade de medida para quantificar funcionalidades.",
+      "difficulty": "easy",
+      "topic": "Unidade de Medida",
+      "source": "Pontos de Função"
+    },
+    {
+      "question": "Quais são os principais métodos internacionais de contagem de pontos de função?",
+      "options": [
+        "A) IFPUG, COSMIC, NESMA",
+        "B) ISO, IEEE, ANSI",
+        "C) CMMI, MPS, COBIT",
+        "D) UML, BPMN, ERD",
+        "E) Java, Python, C++"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Os principais métodos são IFPUG, COSMIC e NESMA, cada um com características específicas.",
+      "difficulty": "medium",
+      "topic": "Métodos de Contagem",
+      "source": "Métodos Internacionais"
+    },
+    {
+      "question": "O que foca o método IFPUG?",
+      "options": [
+        "A) Sistemas embarcados",
+        "B) Requisitos funcionais do usuário",
+        "C) Fluxo de dados",
+        "D) Performance de hardware",
+        "E) Análise de algoritmos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "IFPUG foca em requisitos funcionais do usuário, com regras detalhadas para identificar funções.",
+      "difficulty": "medium",
+      "topic": "Método IFPUG",
+      "source": "Requisitos Funcionais"
+    },
+    {
+      "question": "Qual método é adequado para sistemas embarcados e tempo real?",
+      "options": [
+        "A) IFPUG",
+        "B) COSMIC",
+        "C) NESMA",
+        "D) ISO",
+        "E) IEEE"
+      ],
+      "correctAnswer": 1,
+      "explanation": "COSMIC adota abordagem orientada a fluxo de dados, adequada para sistemas embarcados e tempo real.",
+      "difficulty": "medium",
+      "topic": "Método COSMIC",
+      "source": "Sistemas Embarcados"
+    },
+    {
+      "question": "Quais são os tipos de elementos de contagem no IFPUG?",
+      "options": [
+        "A) Apenas arquivos lógicos",
+        "B) Funções de dados e funções de transação",
+        "C) Apenas transações",
+        "D) Apenas interfaces",
+        "E) Apenas algoritmos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No IFPUG, os elementos são divididos em funções de dados (ALI, AIE) e funções de transação (EE, SE, CE).",
+      "difficulty": "medium",
+      "topic": "Elementos de Contagem",
+      "source": "Funções de Dados e Transação"
+    },
+    {
+      "question": "O que são Arquivos Lógicos Internos (ALI) no IFPUG?",
+      "options": [
+        "A) Dados externos ao sistema",
+        "B) Grupos de dados mantidos internamente",
+        "C) Transações de entrada",
+        "D) Interfaces externas",
+        "E) Algoritmos internos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ALI são grupos de dados logicamente relacionados mantidos internamente pelo sistema.",
+      "difficulty": "medium",
+      "topic": "Tipos de Funções",
+      "source": "Arquivos Lógicos Internos"
+    },
+    {
+      "question": "O que são Entradas Externas (EE) no IFPUG?",
+      "options": [
+        "A) Dados de saída",
+        "B) Processos elementares de entrada",
+        "C) Consultas externas",
+        "D) Arquivos internos",
+        "E) Interfaces de saída"
+      ],
+      "correctAnswer": 1,
+      "explanation": "EE são processos elementares que processam dados vindos de fora do limite da aplicação.",
+      "difficulty": "medium",
+      "topic": "Tipos de Funções",
+      "source": "Entradas Externas"
+    },
+    {
+      "question": "Como são classificados os elementos de contagem no IFPUG?",
+      "options": [
+        "A) Apenas baixa complexidade",
+        "B) Simples, média e alta complexidade",
+        "C) Apenas alta complexidade",
+        "D) Apenas média complexidade",
+        "E) Sem classificação"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Cada elemento é classificado como simples, média ou alta complexidade conforme critérios específicos.",
+      "difficulty": "medium",
+      "topic": "Classificação de Complexidade",
+      "source": "Níveis de Complexidade"
+    },
+    {
+      "question": "O que é contagem indicativa no NESMA?",
+      "options": [
+        "A) Contagem final detalhada",
+        "B) Estimativa inicial baseada em ALI e AIE",
+        "C) Contagem de bugs",
+        "D) Contagem de linhas de código",
+        "E) Contagem de tempo de execução"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Contagem indicativa é uma estimativa inicial baseada apenas em ALI e AIE, útil para propostas preliminares.",
+      "difficulty": "medium",
+      "topic": "Tipos de Contagem NESMA",
+      "source": "Contagem Indicativa"
+    },
+    {
+      "question": "O que é contagem detalhada no NESMA?",
+      "options": [
+        "A) Estimativa inicial",
+        "B) Contagem realizada quando todos os requisitos estão definidos",
+        "C) Contagem de bugs",
+        "D) Contagem de performance",
+        "E) Contagem de segurança"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Contagem detalhada é realizada quando todos os requisitos funcionais estão definidos e documentados.",
+      "difficulty": "medium",
+      "topic": "Tipos de Contagem NESMA",
+      "source": "Contagem Detalhada"
+    },
+    {
+      "question": "O que a APF mede diretamente?",
+      "options": [
+        "A) Esforço de desenvolvimento",
+        "B) Tamanho funcional do software",
+        "C) Velocidade de processamento",
+        "D) Número de bugs",
+        "E) Custo de hardware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "APF mede o tamanho funcional do software, não o esforço diretamente.",
+      "difficulty": "medium",
+      "topic": "O que APF Mede",
+      "source": "Tamanho Funcional"
+    },
+    {
+      "question": "O que é produtividade na APF?",
+      "options": [
+        "A) Número de bugs por hora",
+        "B) Pontos de função por hora",
+        "C) Linhas de código por dia",
+        "D) Testes por semana",
+        "E) Deploy por mês"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Produtividade em APF é medida em pontos de função por hora de desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Métricas",
+      "source": "Produtividade"
+    },
+    {
+      "question": "Qual organização mantém repositórios de métricas de APF?",
+      "options": [
+        "A) ISO",
+        "B) ISBSG",
+        "C) IEEE",
+        "D) OMG",
+        "E) ANSI"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ISBSG (International Software Benchmarking Standards Group) mantém repositórios públicos de métricas.",
+      "difficulty": "hard",
+      "topic": "Repositórios",
+      "source": "ISBSG"
+    },
+    {
+      "question": "O que é usado para estimar esforço baseado em APF?",
+      "options": [
+        "A) Dados históricos de produtividade",
+        "B) Número de desenvolvedores",
+        "C) Tamanho do hardware",
+        "D) Complexidade de algoritmos",
+        "E) Número de bugs"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O tamanho funcional (PF) é correlacionado com dados históricos de produtividade para estimar esforço.",
+      "difficulty": "medium",
+      "topic": "Estimativa de Esforço",
+      "source": "Dados Históricos"
+    }
+  ]
+}

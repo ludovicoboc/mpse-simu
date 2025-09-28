@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Desenvolvimento No-code - Engenharia de Software",
+  "description": "Simulado sobre plataformas e desenvolvimento No-code para criação de aplicações sem programação",
+  "subject": "Engenharia de Software - Desenvolvimento No-code",
+  "difficulty": "easy",
+  "timeLimit": 35,
+  "questions": [
+    {
+      "question": "O que significa No-code no contexto de desenvolvimento de software?",
+      "options": [
+        "A) Desenvolvimento com código mínimo",
+        "B) Desenvolvimento sem código",
+        "C) Desenvolvimento com código complexo",
+        "D) Desenvolvimento apenas visual",
+        "E) Desenvolvimento sem ferramentas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No-code significa desenvolvimento sem código, utilizando interfaces visuais para criar aplicações.",
+      "difficulty": "easy",
+      "topic": "Conceito No-code",
+      "source": "Definição"
+    },
+    {
+      "question": "Qual é o público-alvo principal das plataformas No-code?",
+      "options": [
+        "A) Programadores experientes",
+        "B) Usuários de negócio sem conhecimento em programação",
+        "C) Especialistas em IA",
+        "D) Administradores de sistemas",
+        "E) Desenvolvedores de hardware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Plataformas No-code são destinadas a usuários de negócio sem conhecimento em programação.",
+      "difficulty": "medium",
+      "topic": "Público-Alvo",
+      "source": "Usuários de Negócio"
+    },
+    {
+      "question": "Qual é a principal característica das plataformas No-code?",
+      "options": [
+        "A) Necessidade de escrever código extenso",
+        "B) Configuração visual sem programação",
+        "C) Desenvolvimento lento",
+        "D) Dependência de linguagens específicas",
+        "E) Necessidade de compiladores"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Plataformas No-code utilizam configuração visual sem necessidade de programação tradicional.",
+      "difficulty": "easy",
+      "topic": "Características",
+      "source": "Interface Visual"
+    },
+    {
+      "question": "Para quais tipos de aplicações o No-code é mais adequado?",
+      "options": [
+        "A) Sistemas complexos de alta performance",
+        "B) Aplicações simples e protótipos",
+        "C) Sistemas operacionais",
+        "D) Compiladores",
+        "E) Drivers de hardware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No-code é adequado para aplicações simples, protótipos e automações básicas.",
+      "difficulty": "medium",
+      "topic": "Aplicações",
+      "source": "Aplicações Simples"
+    },
+    {
+      "question": "Qual é uma vantagem do desenvolvimento No-code?",
+      "options": [
+        "A) Democratização do desenvolvimento",
+        "B) Aumento da complexidade",
+        "C) Maior dependência de especialistas",
+        "D) Menos flexibilidade",
+        "E) Código mais verboso"
+      ],
+      "correctAnswer": 0,
+      "explanation": "No-code democratiza o desenvolvimento, permitindo que usuários de negócio criem soluções.",
+      "difficulty": "easy",
+      "topic": "Vantagens",
+      "source": "Democratização"
+    },
+    {
+      "question": "O que é citizen developer no contexto No-code?",
+      "options": [
+        "A) Desenvolvedor profissional",
+        "B) Usuário de negócio que desenvolve aplicações",
+        "C) Especialista em segurança",
+        "D) Analista de sistemas",
+        "E) Arquiteto de software"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Citizen developers são usuários de negócio que criam aplicações usando plataformas No-code.",
+      "difficulty": "medium",
+      "topic": "Citizen Developers",
+      "source": "Usuários de Negócio"
+    },
+    {
+      "question": "Qual é uma aplicação típica do No-code?",
+      "options": [
+        "A) Sistemas operacionais",
+        "B) Formulários e automações simples",
+        "C) Compiladores",
+        "D) Drivers de hardware",
+        "E) Sistemas de alta performance"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No-code é usado para formulários, automações simples e protótipos.",
+      "difficulty": "medium",
+      "topic": "Aplicações",
+      "source": "Formulários e Prototipos"
+    },
+    {
+      "question": "Qual é uma desvantagem do No-code?",
+      "options": [
+        "A) Facilidade de uso",
+        "B) Limitações de personalização",
+        "C) Velocidade de desenvolvimento",
+        "D) Redução de custos",
+        "E) Acessibilidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Plataformas No-code têm limitações de personalização e flexibilidade.",
+      "difficulty": "medium",
+      "topic": "Desvantagens",
+      "source": "Limitações"
+    },
+    {
+      "question": "O que permite a programação visual no No-code?",
+      "options": [
+        "A) Escrever código extenso",
+        "B) Configurar aplicações visualmente",
+        "C) Compilar programas",
+        "D) Depurar código",
+        "E) Versionar software"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No-code permite configurar aplicações visualmente sem escrever código.",
+      "difficulty": "easy",
+      "topic": "Programação Visual",
+      "source": "Configuração Visual"
+    },
+    {
+      "question": "Para quais empresas o No-code é mais acessível?",
+      "options": [
+        "A) Apenas grandes corporações",
+        "B) Pequenas e médias empresas",
+        "C) Apenas startups",
+        "D) Apenas empresas de tecnologia",
+        "E) Apenas multinacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No-code é especialmente acessível para pequenas e médias empresas devido à simplicidade e baixo custo.",
+      "difficulty": "medium",
+      "topic": "Acessibilidade",
+      "source": "Empresas Menores"
+    },
+    {
+      "question": "O que é templates em plataformas No-code?",
+      "options": [
+        "A) Códigos maliciosos",
+        "B) Modelos prontos para aceleração",
+        "C) Bugs do sistema",
+        "D) Documentação desatualizada",
+        "E) Ferramentas obsoletas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Templates são modelos prontos que aceleram o desenvolvimento em plataformas No-code.",
+      "difficulty": "medium",
+      "topic": "Recursos",
+      "source": "Modelos Prontos"
+    },
+    {
+      "question": "Qual é uma vantagem em termos de custos do No-code?",
+      "options": [
+        "A) Aumento de custos",
+        "B) Redução de custos de desenvolvimento",
+        "C) Necessidade de mais recursos",
+        "D) Maior investimento em hardware",
+        "E) Equipes maiores"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No-code reduz custos de desenvolvimento ao eliminar necessidade de programadores especializados.",
+      "difficulty": "easy",
+      "topic": "Vantagens",
+      "source": "Redução de Custos"
+    },
+    {
+      "question": "O que é drag-and-drop no contexto No-code?",
+      "options": [
+        "A) Programação textual",
+        "B) Arrastar e soltar elementos visuais",
+        "C) Compilação de código",
+        "D) Depuração de erros",
+        "E) Versionamento de software"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Drag-and-drop permite arrastar e soltar elementos visuais para compor aplicações.",
+      "difficulty": "easy",
+      "topic": "Interface",
+      "source": "Arrastar e Soltar"
+    },
+    {
+      "question": "Para quais usuários o No-code é mais adequado?",
+      "options": [
+        "A) Apenas programadores experientes",
+        "B) Usuários sem conhecimento em programação",
+        "C) Apenas especialistas em IA",
+        "D) Apenas administradores de sistemas",
+        "E) Apenas desenvolvedores de hardware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No-code é adequado para usuários sem conhecimento em programação tradicional.",
+      "difficulty": "medium",
+      "topic": "Adequação",
+      "source": "Usuários Iniciantes"
+    },
+    {
+      "question": "O que é automação em plataformas No-code?",
+      "options": [
+        "A) Eliminação de processos manuais",
+        "B) Automação de tarefas simples",
+        "C) Redução de produtividade",
+        "D) Aumento de erros",
+        "E) Dependência humana"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No-code facilita automação de tarefas simples e repetitivas.",
+      "difficulty": "medium",
+      "topic": "Automação",
+      "source": "Tarefas Simples"
+    }
+  ]
+}

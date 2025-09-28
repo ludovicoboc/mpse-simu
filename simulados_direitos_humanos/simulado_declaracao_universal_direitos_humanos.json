@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Declaração Universal dos Direitos Humanos (DUDH)",
+  "description": "Simulado sobre a Declaração Universal dos Direitos Humanos baseado no documento da ONU de 1948 e seu impacto global",
+  "subject": "Direitos Humanos - Declaração Universal",
+  "difficulty": "medium",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Em que data foi aprovada a Declaração Universal dos Direitos Humanos pela ONU?",
+      "options": [
+        "A) 24 de outubro de 1945",
+        "B) 10 de dezembro de 1948",
+        "C) 26 de junho de 1945",
+        "D) 16 de dezembro de 1948",
+        "E) 14 de julho de 1789"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Declaração Universal dos Direitos Humanos foi aprovada pela Assembleia Geral da ONU em 10 de dezembro de 1948.",
+      "difficulty": "easy",
+      "topic": "Histórico e Aprovação",
+      "source": "DUDH - Aprovação pela ONU"
+    },
+    {
+      "question": "Qual foi o principal evento histórico que motivou a criação da Declaração Universal dos Direitos Humanos?",
+      "options": [
+        "A) Primeira Guerra Mundial",
+        "B) Segunda Guerra Mundial e o Holocausto",
+        "C) Guerra Fria",
+        "D) Queda do Muro de Berlim",
+        "E) Revolução Francesa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A DUDH foi elaborada como resposta aos horrores da Segunda Guerra Mundial, especialmente o Holocausto e outros crimes contra a humanidade.",
+      "difficulty": "easy",
+      "topic": "Histórico e Motivação",
+      "source": "Contexto histórico da DUDH"
+    },
+    {
+      "question": "Quantos artigos compõem a Declaração Universal dos Direitos Humanos?",
+      "options": [
+        "A) 25 artigos",
+        "B) 30 artigos",
+        "C) 35 artigos",
+        "D) 40 artigos",
+        "E) 45 artigos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Declaração Universal dos Direitos Humanos é composta por 30 artigos que estabelecem os direitos e liberdades fundamentais.",
+      "difficulty": "easy",
+      "topic": "Estrutura da DUDH",
+      "source": "Composição da DUDH"
+    },
+    {
+      "question": "Qual é o conteúdo do Artigo 1º da Declaração Universal dos Direitos Humanos?",
+      "options": [
+        "A) Direito à vida, liberdade e segurança",
+        "B) Todos os seres humanos nascem livres e iguais em dignidade e direitos",
+        "C) Proibição da escravidão e do tráfico de pessoas",
+        "D) Liberdade de pensamento, consciência e religião",
+        "E) Direito à educação"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 1º estabelece que todos os seres humanos nascem livres e iguais em dignidade e direitos.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 1º da DUDH"
+    },
+    {
+      "question": "Qual princípio fundamental da DUDH afirma que os direitos se aplicam a todas as pessoas sem distinção?",
+      "options": [
+        "A) Princípio da soberania nacional",
+        "B) Princípio da universalidade",
+        "C) Princípio da relatividade cultural",
+        "D) Princípio da hierarquia de direitos",
+        "E) Princípio da excepcionalidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O princípio da universalidade estabelece que os direitos humanos se aplicam a todas as pessoas, sem distinção de qualquer natureza.",
+      "difficulty": "medium",
+      "topic": "Princípios Fundamentais",
+      "source": "Princípio da universalidade"
+    },
+    {
+      "question": "Quantos votos favoráveis a DUDH recebeu na Assembleia Geral da ONU?",
+      "options": [
+        "A) 40 votos",
+        "B) 45 votos",
+        "C) 48 votos",
+        "D) 50 votos",
+        "E) 52 votos"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A DUDH foi aprovada com 48 votos favoráveis e 8 abstenções na Assembleia Geral da ONU.",
+      "difficulty": "hard",
+      "topic": "Aprovação e Votação",
+      "source": "Votação da DUDH"
+    },
+    {
+      "question": "Qual artigo da DUDH trata da proibição da tortura e tratamentos cruéis?",
+      "options": [
+        "A) Artigo 3º",
+        "B) Artigo 5º",
+        "C) Artigo 7º",
+        "D) Artigo 9º",
+        "E) Artigo 11º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 5º da DUDH proíbe a tortura e os tratamentos ou castigos cruéis, desumanos ou degradantes.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 5º da DUDH"
+    },
+    {
+      "question": "Qual conceito filosófico inspirou os princípios de liberdade, igualdade e fraternidade na DUDH?",
+      "options": [
+        "A) Existencialismo",
+        "B) Utilitarismo",
+        "C) Iluminismo",
+        "D) Marxismo",
+        "E) Pós-modernismo"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Os princípios de liberdade, igualdade e fraternidade foram inspirados nos ideais iluministas do século XVIII.",
+      "difficulty": "medium",
+      "topic": "Influências Filosóficas",
+      "source": "Ideais iluministas na DUDH"
+    },
+    {
+      "question": "Qual é o princípio da indivisibilidade e interdependência na DUDH?",
+      "options": [
+        "A) Alguns direitos são mais importantes que outros",
+        "B) Os direitos são independentes uns dos outros",
+        "C) Direitos civis e políticos são superiores aos sociais",
+        "D) Todos os direitos são igualmente importantes e interligados",
+        "E) Os direitos podem ser suspensos em situações excepcionais"
+      ],
+      "correctAnswer": 3,
+      "explanation": "O princípio da indivisibilidade e interdependência estabelece que todos os direitos humanos são igualmente importantes e interligados.",
+      "difficulty": "medium",
+      "topic": "Princípios Fundamentais",
+      "source": "Indivisibilidade dos direitos"
+    },
+    {
+      "question": "Qual artigo da DUDH garante a liberdade de opinião e expressão?",
+      "options": [
+        "A) Artigo 18º",
+        "B) Artigo 19º",
+        "C) Artigo 20º",
+        "D) Artigo 21º",
+        "E) Artigo 22º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 19º da DUDH garante o direito à liberdade de opinião e expressão, incluindo a liberdade de procurar, receber e difundir informações.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 19º da DUDH"
+    },
+    {
+      "question": "Qual foi o impacto da DUDH na Constituição Federal brasileira de 1988?",
+      "options": [
+        "A) Não teve influência direta",
+        "B) Serviu apenas de referência teórica",
+        "C) Foi incorporada integralmente",
+        "D) Inspirou muitos dos direitos estabelecidos",
+        "E) Foi rejeitada pelo constituinte brasileiro"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A Constituição Federal de 1988, conhecida como 'Constituição Cidadã', reflete muitos dos direitos previstos na DUDH.",
+      "difficulty": "medium",
+      "topic": "Impacto no Brasil",
+      "source": "Influência na Constituição brasileira"
+    },
+    {
+      "question": "Quando começou o processo de redação da Declaração Universal dos Direitos Humanos?",
+      "options": [
+        "A) 1945",
+        "B) 1946",
+        "C) 1947",
+        "D) 1948",
+        "E) 1949"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O processo de redação da DUDH começou em 1946, com um comitê composto por representantes de diferentes países.",
+      "difficulty": "hard",
+      "topic": "Processo de Elaboração",
+      "source": "Início da redação"
+    },
+    {
+      "question": "Qual artigo da DUDH trata do direito à liberdade de pensamento, consciência e religião?",
+      "options": [
+        "A) Artigo 16º",
+        "B) Artigo 17º",
+        "C) Artigo 18º",
+        "D) Artigo 19º",
+        "E) Artigo 20º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 18º da DUDH garante o direito à liberdade de pensamento, consciência e religião.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 18º da DUDH"
+    },
+    {
+      "question": "Qual é o princípio da dignidade humana inerente estabelecido na DUDH?",
+      "options": [
+        "A) A dignidade depende de conquistas sociais",
+        "B) A dignidade é conferida pelo Estado",
+        "C) A dignidade é inerente a todos os seres humanos",
+        "D) A dignidade pode ser perdida por conduta inadequada",
+        "E) A dignidade varia de acordo com a cultura"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A DUDH estabelece que a dignidade é inerente a todos os seres humanos, simplesmente por serem humanos.",
+      "difficulty": "medium",
+      "topic": "Princípios Fundamentais",
+      "source": "Dignidade humana inerente"
+    },
+    {
+      "question": "Qual pacto internacional se originou diretamente da Declaração Universal dos Direitos Humanos?",
+      "options": [
+        "A) Pacto Internacional dos Direitos Civis e Políticos",
+        "B) Pacto Internacional dos Direitos Econômicos, Sociais e Culturais",
+        "C) Ambos os pactos acima",
+        "D) Convenção sobre os Direitos da Criança",
+        "E) Convenção sobre os Direitos da Pessoa com Deficiência"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A DUDH serviu de base para os dois pactos internacionais: o PIDCP e o PIDESC, que têm força legal vinculante.",
+      "difficulty": "hard",
+      "topic": "Derivações Internacionais",
+      "source": "Pactos derivados da DUDH"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW)",
+  "description": "Simulado sobre a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher baseado no tratado da ONU de 1979",
+  "subject": "Direitos Humanos - Discriminação contra a Mulher",
+  "difficulty": "hard",
+  "timeLimit": 50,
+  "questions": [
+    {
+      "question": "Em que ano foi adotada a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher pela ONU?",
+      "options": [
+        "A) 1948",
+        "B) 1967",
+        "C) 1979",
+        "D) 1984",
+        "E) 1994"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CEDAW foi adotada pela Assembleia Geral da ONU em 18 de dezembro de 1979.",
+      "difficulty": "easy",
+      "topic": "Histórico e Adoção",
+      "source": "Adoção da CEDAW pela ONU"
+    },
+    {
+      "question": "Em que ano o Brasil ratificou a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher?",
+      "options": [
+        "A) 1979",
+        "B) 1984",
+        "C) 1994",
+        "D) 1999",
+        "E) 2002"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Brasil ratificou a CEDAW em 1984, inicialmente com reservas que foram retiradas em 1994.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Ratificação brasileira"
+    },
+    {
+      "question": "Qual é a definição de discriminação contra a mulher segundo o Artigo 1º da CEDAW?",
+      "options": [
+        "A) Toda distinção baseada apenas no sexo biológico",
+        "B) Toda distinção, exclusão ou restrição baseada no sexo",
+        "C) Apenas discriminação em questões trabalhistas",
+        "D) Apenas discriminação em questões políticas",
+        "E) Apenas discriminação em questões familiares"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A CEDAW define discriminação contra a mulher como toda distinção, exclusão ou restrição baseada no sexo que prejudique o reconhecimento, gozo ou exercício de direitos.",
+      "difficulty": "medium",
+      "topic": "Definição de Discriminação",
+      "source": "Artigo 1º da CEDAW"
+    },
+    {
+      "question": "Quantos especialistas independentes compõem o Comitê CEDAW?",
+      "options": [
+        "A) 18 especialistas",
+        "B) 23 especialistas",
+        "C) 25 especialistas",
+        "D) 30 especialistas",
+        "E) 35 especialistas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Comitê CEDAW é composto por 23 especialistas independentes de alto prestígio eleitos pelos Estados-partes.",
+      "difficulty": "hard",
+      "topic": "Comitê CEDAW",
+      "source": "Composição do CEDAW"
+    },
+    {
+      "question": "Qual artigo da CEDAW trata especificamente da participação política e pública das mulheres?",
+      "options": [
+        "A) Artigo 5º",
+        "B) Artigo 7º",
+        "C) Artigo 9º",
+        "D) Artigo 11º",
+        "E) Artigo 13º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 7º da CEDAW garante às mulheres o direito de votar, ser eleitas e participar na formulação de políticas governamentais.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 7º da CEDAW"
+    },
+    {
+      "question": "O que permite o Protocolo Facultativo à CEDAW?",
+      "options": [
+        "A) Modificar os artigos da Convenção",
+        "B) Apresentar denúncias individuais ao Comitê CEDAW",
+        "C) Excluir países signatários",
+        "D) Suspender obrigações em emergências",
+        "E) Criar novos tratados internacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Protocolo Facultativo permite que mulheres ou grupos de mulheres apresentem queixas ao Comitê CEDAW após esgotarem os recursos nacionais.",
+      "difficulty": "medium",
+      "topic": "Protocolo Facultativo",
+      "source": "Protocolo Facultativo da CEDAW"
+    },
+    {
+      "question": "Quais artigos da CEDAW o Brasil manteve reservas inicialmente?",
+      "options": [
+        "A) Artigos 15 e 16",
+        "B) Artigos 10 e 11",
+        "C) Artigos 7 e 8",
+        "D) Artigos 2 e 3",
+        "E) Artigos 5 e 6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O Brasil manteve reservas aos artigos 15 (direito de domicílio) e 16 (igualdade nas relações familiares), retiradas em 1994.",
+      "difficulty": "hard",
+      "topic": "Reservas do Brasil",
+      "source": "Reservas brasileiras"
+    },
+    {
+      "question": "Qual artigo da CEDAW garante a igualdade no trabalho?",
+      "options": [
+        "A) Artigo 9º",
+        "B) Artigo 10º",
+        "C) Artigo 11º",
+        "D) Artigo 12º",
+        "E) Artigo 13º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 11º da CEDAW garante o direito ao trabalho em condições de igualdade, incluindo remuneração igual e proteção à maternidade.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 11º da CEDAW"
+    },
+    {
+      "question": "Qual é a obrigação principal dos Estados-partes segundo o Artigo 2º da CEDAW?",
+      "options": [
+        "A) Adotar medidas para eliminar a discriminação",
+        "B) Pagar indenizações às vítimas",
+        "C) Criar quotas obrigatórias",
+        "D) Realizar censos de gênero",
+        "E) Fornecer educação gratuita"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O Artigo 2º obriga os Estados a adotar medidas legislativas e outras para eliminar a discriminação contra a mulher em todas as suas formas.",
+      "difficulty": "medium",
+      "topic": "Obrigações dos Estados",
+      "source": "Artigo 2º da CEDAW"
+    },
+    {
+      "question": "Qual artigo da CEDAW trata do direito à educação sem discriminação?",
+      "options": [
+        "A) Artigo 8º",
+        "B) Artigo 9º",
+        "C) Artigo 10º",
+        "D) Artigo 11º",
+        "E) Artigo 12º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 10º da CEDAW garante o direito à educação sem discriminação, incluindo igualdade de acesso e oportunidades.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 10º da CEDAW"
+    },
+    {
+      "question": "Em que ano o Brasil retirou as reservas à CEDAW?",
+      "options": [
+        "A) 1984",
+        "B) 1988",
+        "C) 1994",
+        "D) 2002",
+        "E) 2010"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Brasil retirou as reservas aos artigos 15 e 16 da CEDAW em 1994, garantindo a plena vigência do tratado.",
+      "difficulty": "hard",
+      "topic": "Retirada de Reservas",
+      "source": "Retirada de reservas"
+    },
+    {
+      "question": "Qual artigo da CEDAW garante a igualdade nas relações familiares e casamento?",
+      "options": [
+        "A) Artigo 14º",
+        "B) Artigo 15º",
+        "C) Artigo 16º",
+        "D) Artigo 17º",
+        "E) Artigo 18º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 16º da CEDAW garante a igualdade nas relações familiares, casamento, divórcio e relações com os filhos.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 16º da CEDAW"
+    },
+    {
+      "question": "Qual é considerado o marco jurídico internacional mais abrangente para os direitos das mulheres?",
+      "options": [
+        "A) Declaração Universal dos Direitos Humanos",
+        "B) Pacto Internacional dos Direitos Civis e Políticos",
+        "C) Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher",
+        "D) Convenção sobre os Direitos da Criança",
+        "E) Convenção sobre os Direitos da Pessoa com Deficiência"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CEDAW é considerada o marco jurídico internacional mais abrangente para a promoção dos direitos das mulheres e da igualdade de gênero.",
+      "difficulty": "medium",
+      "topic": "Importância da CEDAW",
+      "source": "Status da CEDAW"
+    },
+    {
+      "question": "Qual artigo da CEDAW trata especificamente do desenvolvimento e avanço das mulheres?",
+      "options": [
+        "A) Artigo 2º",
+        "B) Artigo 3º",
+        "C) Artigo 4º",
+        "D) Artigo 5º",
+        "E) Artigo 6º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 3º da CEDAW garante às mulheres o direito ao desenvolvimento e avanço em todos os campos da vida humana.",
+      "difficulty": "hard",
+      "topic": "Artigos Principais",
+      "source": "Artigo 3º da CEDAW"
+    },
+    {
+      "question": "O que é a CEDAW considerada em termos de abrangência para os direitos das mulheres?",
+      "options": [
+        "A) Carta Internacional dos Direitos da Mulher",
+        "B) Tratado de segunda geração",
+        "C) Marco jurídico mais abrangente",
+        "D) Declaração de princípios",
+        "E) Protocolo facultativo"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CEDAW é considerada o marco jurídico internacional mais abrangente para a promoção dos direitos das mulheres e da igualdade de gênero.",
+      "difficulty": "medium",
+      "topic": "Importância da CEDAW",
+      "source": "Abrangência da CEDAW"
+    }
+  ]
+}

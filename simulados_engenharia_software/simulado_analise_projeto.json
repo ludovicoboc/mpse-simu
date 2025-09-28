@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Análise e Projeto - Engenharia de Software",
+  "description": "Simulado sobre Análise e Projeto no ciclo de vida do software",
+  "subject": "Engenharia de Software - Análise e Projeto",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é o principal objetivo da fase de análise no desenvolvimento de software?",
+      "options": [
+        "A) Definir a arquitetura técnica",
+        "B) Especificar funcionalmente o sistema",
+        "C) Implementar o código",
+        "D) Realizar testes",
+        "E) Fazer manutenção"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A análise especifica funcionalmente o sistema, definindo o escopo, restrições e alternativas de solução.",
+      "difficulty": "medium",
+      "topic": "Objetivos da Análise",
+      "source": "Especificação Funcional"
+    },
+    {
+      "question": "O que é análise orientada a objetos?",
+      "options": [
+        "A) Análise focada apenas em dados",
+        "B) Modelagem de entidades, relacionamentos e comportamentos",
+        "C) Análise de performance",
+        "D) Análise de custos",
+        "E) Análise de segurança"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A análise orientada a objetos modela entidades, relacionamentos e comportamentos do sistema.",
+      "difficulty": "medium",
+      "topic": "Análise Orientada a Objetos",
+      "source": "Modelagem OO"
+    },
+    {
+      "question": "Qual é o foco da fase de projeto no desenvolvimento de software?",
+      "options": [
+        "A) Definir requisitos do usuário",
+        "B) Definir arquitetura e estruturas do sistema",
+        "C) Coletar necessidades dos stakeholders",
+        "D) Realizar testes de integração",
+        "E) Fazer deploy da aplicação"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O projeto define a arquitetura do sistema, escolha de padrões, estruturas de dados e interfaces.",
+      "difficulty": "medium",
+      "topic": "Foco do Projeto",
+      "source": "Arquitetura do Sistema"
+    },
+    {
+      "question": "O que é projeto orientado a objetos?",
+      "options": [
+        "A) Projeto focado apenas em procedimentos",
+        "B) Detalhamento de classes, métodos e interações",
+        "C) Projeto de banco de dados",
+        "D) Projeto de interface",
+        "E) Projeto de rede"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O projeto orientado a objetos detalha classes, métodos, atributos e interações entre objetos.",
+      "difficulty": "medium",
+      "topic": "Projeto Orientado a Objetos",
+      "source": "Detalhamento OO"
+    },
+    {
+      "question": "Quais são os principais artefatos da análise de sistemas?",
+      "options": [
+        "A) Diagramas de classe",
+        "B) Casos de uso e diagramas de atividades",
+        "C) Código fonte",
+        "D) Planos de teste",
+        "E) Documentação de deploy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os principais artefatos da análise incluem casos de uso, diagramas de atividades e especificações funcionais.",
+      "difficulty": "medium",
+      "topic": "Artefatos de Análise",
+      "source": "Casos de Uso"
+    },
+    {
+      "question": "O que é arquitetura de software?",
+      "options": [
+        "A) Apenas a estrutura física do hardware",
+        "B) Organização estrutural do sistema",
+        "C) Apenas algoritmos do sistema",
+        "D) Apenas interface do usuário",
+        "E) Apenas banco de dados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A arquitetura de software é a organização estrutural de alto nível do sistema, definindo componentes e relacionamentos.",
+      "difficulty": "medium",
+      "topic": "Arquitetura",
+      "source": "Organização Estrutural"
+    },
+    {
+      "question": "Quais são padrões de arquitetura comuns?",
+      "options": [
+        "A) Apenas MVC",
+        "B) Camadas, cliente-servidor, microsserviços",
+        "C) Apenas monolítico",
+        "D) Apenas P2P",
+        "E) Apenas mainframe"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Padrões comuns incluem arquitetura em camadas, cliente-servidor e microsserviços.",
+      "difficulty": "medium",
+      "topic": "Padrões de Arquitetura",
+      "source": "Padrões Arquiteturais"
+    },
+    {
+      "question": "O que é modelagem de dados na análise?",
+      "options": [
+        "A) Definição da interface gráfica",
+        "B) Identificação de entidades e relacionamentos",
+        "C) Implementação de algoritmos",
+        "D) Teste de performance",
+        "E) Deploy da aplicação"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A modelagem de dados identifica entidades, atributos e relacionamentos que compõem o sistema.",
+      "difficulty": "medium",
+      "topic": "Modelagem de Dados",
+      "source": "Entidades e Relacionamentos"
+    },
+    {
+      "question": "O que é especificação funcional?",
+      "options": [
+        "A) Descrição técnica da implementação",
+        "B) Descrição do que o sistema deve fazer",
+        "C) Plano de testes",
+        "D) Documentação de manutenção",
+        "E) Manual do usuário"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A especificação funcional descreve o que o sistema deve fazer do ponto de vista do usuário.",
+      "difficulty": "medium",
+      "topic": "Especificação",
+      "source": "Funcionalidades do Sistema"
+    },
+    {
+      "question": "Qual é o objetivo da análise de viabilidade?",
+      "options": [
+        "A) Verificar se o sistema pode ser implementado",
+        "B) Definir a arquitetura técnica",
+        "C) Realizar testes",
+        "D) Fazer manutenção",
+        "E) Documentar requisitos"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A análise de viabilidade verifica se o sistema pode ser implementado considerando restrições técnicas, econômicas e operacionais.",
+      "difficulty": "medium",
+      "topic": "Análise de Viabilidade",
+      "source": "Viabilidade do Sistema"
+    },
+    {
+      "question": "O que é diagrama de casos de uso?",
+      "options": [
+        "A) Diagrama de estrutura de dados",
+        "B) Representação das funcionalidades do sistema",
+        "C) Diagrama de fluxo de rede",
+        "D) Diagrama de implementação",
+        "E) Diagrama de teste"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O diagrama de casos de uso representa as funcionalidades do sistema e interações com atores externos.",
+      "difficulty": "easy",
+      "topic": "Diagramas",
+      "source": "Casos de Uso"
+    },
+    {
+      "question": "O que é projeto de interface?",
+      "options": [
+        "A) Definição da arquitetura de hardware",
+        "B) Definição de como o usuário interage com o sistema",
+        "C) Implementação de banco de dados",
+        "D) Teste de performance",
+        "E) Manutenção do sistema"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O projeto de interface define como o usuário interage com o sistema, incluindo telas, menus e fluxos de navegação.",
+      "difficulty": "medium",
+      "topic": "Projeto de Interface",
+      "source": "Interação com o Usuário"
+    },
+    {
+      "question": "Qual é a diferença entre análise e projeto?",
+      "options": [
+        "A) Análise define o que, projeto define como",
+        "B) Análise é técnica, projeto é funcional",
+        "C) Não há diferença",
+        "D) Análise é mais detalhada",
+        "E) Projeto é mais abstrato"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A análise define o que o sistema deve fazer (especificação funcional), enquanto o projeto define como implementar (arquitetura e design).",
+      "difficulty": "hard",
+      "topic": "Diferença",
+      "source": "O que vs Como"
+    },
+    {
+      "question": "O que é modelagem de processos de negócio?",
+      "options": [
+        "A) Modelagem de código fonte",
+        "B) Representação gráfica dos processos organizacionais",
+        "C) Modelagem de banco de dados",
+        "D) Modelagem de rede",
+        "E) Modelagem de hardware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A modelagem de processos de negócio representa graficamente como os processos organizacionais funcionam.",
+      "difficulty": "medium",
+      "topic": "Modelagem",
+      "source": "Processos de Negócio"
+    },
+    {
+      "question": "O que é especificação de requisitos não funcionais?",
+      "options": [
+        "A) Definição do que o sistema faz",
+        "B) Definição de qualidade e restrições",
+        "C) Implementação de código",
+        "D) Teste de funcionalidades",
+        "E) Manutenção do sistema"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A especificação não funcional define atributos de qualidade como performance, segurança, usabilidade e confiabilidade.",
+      "difficulty": "medium",
+      "topic": "Requisitos Não Funcionais",
+      "source": "Qualidade e Restrições"
+    }
+  ]
+}

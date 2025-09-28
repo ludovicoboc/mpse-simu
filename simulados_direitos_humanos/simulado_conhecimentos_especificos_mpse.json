@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Conhecimentos Específicos para Analista do MPSE - Tecnologia da Informação",
+  "description": "Simulado sobre conhecimentos específicos para o cargo de Analista do Ministério Público - Tecnologia da Informação baseado no conteúdo programático",
+  "subject": "Conhecimentos Específicos - TI",
+  "difficulty": "hard",
+  "timeLimit": 60,
+  "questions": [
+    {
+      "question": "Qual é a norma ISO/IEC/IEEE utilizada como referência para Engenharia de Software?",
+      "options": [
+        "A) ISO/IEC/IEEE 12207:2017",
+        "B) ISO/IEC/IEEE 12207:2021",
+        "C) ISO/IEC/IEEE 12207:2019",
+        "D) ISO/IEC/IEEE 12207:2020",
+        "E) ISO/IEC/IEEE 12207:2022"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A norma ISO/IEC/IEEE 12207:2021 é utilizada como referência para processos de ciclo de vida de software em Engenharia de Software.",
+      "difficulty": "easy",
+      "topic": "Engenharia de Software e Metodologias",
+      "source": "ISO/IEC/IEEE 12207:2021"
+    },
+    {
+      "question": "Qual metodologia ágil NÃO é mencionada como processo de desenvolvimento ágil?",
+      "options": [
+        "A) Scrum",
+        "B) Kanban",
+        "C) XP (Extreme Programming)",
+        "D) RUP",
+        "E) Cascata"
+      ],
+      "correctAnswer": 3,
+      "explanation": "RUP é uma metodologia tradicional/preditiva, não ágil. As metodologias ágeis mencionadas são Scrum, Kanban e XP.",
+      "difficulty": "medium",
+      "topic": "Engenharia de Software e Metodologias",
+      "source": "Processos de desenvolvimento ágil"
+    },
+    {
+      "question": "Qual linguagem de programação NÃO está listada entre as principais para o cargo?",
+      "options": [
+        "A) C#",
+        "B) JavaScript",
+        "C) TypeScript",
+        "D) Python",
+        "E) Java"
+      ],
+      "correctAnswer": 4,
+      "explanation": "As linguagens mencionadas são C#, JavaScript e TypeScript. Python está listado apenas na seção de IA, não como linguagem principal.",
+      "difficulty": "medium",
+      "topic": "Programação, Frameworks e Ferramentas",
+      "source": "Linguagens de programação"
+    },
+    {
+      "question": "Qual framework frontend NÃO é mencionado no conteúdo programático?",
+      "options": [
+        "A) Angular",
+        "B) React",
+        "C) Vue.js",
+        "D) Angular Material",
+        "E) Bootstrap"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Vue.js não é mencionado no conteúdo programático. Os frameworks listados são Angular, React, Angular Material e Bootstrap.",
+      "difficulty": "medium",
+      "topic": "Programação, Frameworks e Ferramentas",
+      "source": "Frameworks frontend"
+    },
+    {
+      "question": "Qual princípio de arquitetura de software NÃO é mencionado?",
+      "options": [
+        "A) SOLID",
+        "B) DRY",
+        "C) KISS",
+        "D) YAGNI",
+        "E) GRASP"
+      ],
+      "correctAnswer": 4,
+      "explanation": "YAGNI (You Aren't Gonna Need It) não é mencionado. Os princípios listados são SOLID, DRY e KISS.",
+      "difficulty": "hard",
+      "topic": "Arquitetura de Software",
+      "source": "Princípios de arquitetura"
+    },
+    {
+      "question": "Qual ferramenta de CI/CD NÃO é mencionada no conteúdo?",
+      "options": [
+        "A) GitLab",
+        "B) GitHub Actions",
+        "C) Jenkins",
+        "D) Azure DevOps",
+        "E) Travis CI"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Jenkins não é mencionado. As ferramentas de CI/CD listadas são GitLab e GitHub Actions.",
+      "difficulty": "medium",
+      "topic": "DevOps, CI/CD e Infraestrutura",
+      "source": "Ferramentas de CI/CD"
+    },
+    {
+      "question": "Qual stack de monitoramento NÃO é mencionado?",
+      "options": [
+        "A) Prometheus",
+        "B) Grafana",
+        "C) ELK Stack",
+        "D) Zabbix",
+        "E) Nagios"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Zabbix não é mencionado. As stacks de monitoramento listadas são Prometheus, Grafana e ELK Stack.",
+      "difficulty": "medium",
+      "topic": "DevOps, CI/CD e Infraestrutura",
+      "source": "Ferramentas de monitoramento"
+    },
+    {
+      "question": "Qual aspecto da LGPD NÃO é mencionado no conteúdo de Segurança da Informação?",
+      "options": [
+        "A) Lei Geral de Proteção de Dados",
+        "B) OWASP Top 10",
+        "C) Desenvolvimento seguro",
+        "D) GDPR",
+        "E) Criptografia"
+      ],
+      "correctAnswer": 3,
+      "explanation": "GDPR não é mencionado. Os aspectos listados são LGPD, OWASP Top 10, desenvolvimento seguro e criptografia.",
+      "difficulty": "medium",
+      "topic": "Segurança da Informação e LGPD",
+      "source": "Segurança da Informação"
+    },
+    {
+      "question": "Qual SGBD NÃO é mencionado para banco de dados?",
+      "options": [
+        "A) PostgreSQL 11+",
+        "B) SQL Server 2019+",
+        "C) MySQL",
+        "D) Oracle",
+        "E) MongoDB"
+      ],
+      "correctAnswer": 2,
+      "explanation": "MySQL não é mencionado. Os SGBDs listados são PostgreSQL 11+ e SQL Server 2019+.",
+      "difficulty": "easy",
+      "topic": "Banco de Dados e Armazenamento",
+      "source": "SGBDs"
+    },
+    {
+      "question": "Qual modelo de nuvem NÃO é mencionado?",
+      "options": [
+        "A) IaaS",
+        "B) PaaS",
+        "C) SaaS",
+        "D) FaaS",
+        "E) Serverless"
+      ],
+      "correctAnswer": 3,
+      "explanation": "FaaS não é mencionado. Os modelos listados são IaaS, PaaS e SaaS.",
+      "difficulty": "medium",
+      "topic": "Computação em Nuvem",
+      "source": "Modelos de nuvem"
+    },
+    {
+      "question": "Qual biblioteca de Machine Learning NÃO é mencionada na seção de IA?",
+      "options": [
+        "A) scikit-learn",
+        "B) TensorFlow",
+        "C) Keras",
+        "D) PyTorch",
+        "E) pandas"
+      ],
+      "correctAnswer": 4,
+      "explanation": "pandas não é mencionado. As bibliotecas de ML listadas são scikit-learn, TensorFlow, Keras e PyTorch.",
+      "difficulty": "hard",
+      "topic": "Inteligência Artificial e Ciência de Dados",
+      "source": "Bibliotecas de IA"
+    },
+    {
+      "question": "Qual framework de governança de TI NÃO é mencionado?",
+      "options": [
+        "A) ITIL v4",
+        "B) COBIT 2019",
+        "C) PMBOK 7ª edição",
+        "D) ISO 27001",
+        "E) TOGAF"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ISO 27001 não é mencionado. Os frameworks listados são ITIL v4, COBIT 2019 e PMBOK 7ª edição.",
+      "difficulty": "medium",
+      "topic": "Governança e Gestão de TI",
+      "source": "Frameworks de governança"
+    },
+    {
+      "question": "Qual versão do WCAG é mencionada para acessibilidade digital?",
+      "options": [
+        "A) WCAG 1.0",
+        "B) WCAG 2.0",
+        "C) WCAG 2.1",
+        "D) WCAG 3.0",
+        "E) WCAG 2.2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A versão mencionada é WCAG 2.1 para padrões de acessibilidade digital.",
+      "difficulty": "easy",
+      "topic": "Acessibilidade Digital",
+      "source": "Padrões de acessibilidade"
+    },
+    {
+      "question": "Qual tecnologia NÃO é mencionada na arquitetura de software?",
+      "options": [
+        "A) API RESTful",
+        "B) JSON",
+        "C) JWT",
+        "D) GraphQL",
+        "E) API Gateway"
+      ],
+      "correctAnswer": 3,
+      "explanation": "GraphQL não é mencionado. As tecnologias listadas são API RESTful, JSON, JWT e API Gateway.",
+      "difficulty": "medium",
+      "topic": "Arquitetura de Software",
+      "source": "Tecnologias de arquitetura"
+    },
+    {
+      "question": "Qual é a principal função do Entity Framework Core?",
+      "options": [
+        "A) Framework para desenvolvimento mobile",
+        "B) ORM para .NET",
+        "C) Framework para desenvolvimento web",
+        "D) Biblioteca de testes unitários",
+        "E) Ferramenta de monitoramento"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Entity Framework Core é um ORM (Object-Relational Mapping) para .NET, usado para trabalhar com bancos de dados.",
+      "difficulty": "medium",
+      "topic": "Programação, Frameworks e Ferramentas",
+      "source": "Entity Framework Core"
+    }
+  ]
+}

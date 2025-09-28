@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - BPMN (Business Process Model and Notation) - Engenharia de Software",
+  "description": "Simulado sobre BPMN para modelagem de processos de negócio",
+  "subject": "Engenharia de Software - Modelagem de Processos",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "O que significa BPMN?",
+      "options": [
+        "A) Business Process Management Notation",
+        "B) Business Process Model and Notation",
+        "C) Business Process Modeling Network",
+        "D) Business Performance Model Notation",
+        "E) Business Process Management Network"
+      ],
+      "correctAnswer": 1,
+      "explanation": "BPMN significa Business Process Model and Notation, uma notação gráfica padronizada para modelagem de processos de negócio.",
+      "difficulty": "easy",
+      "topic": "Definição BPMN",
+      "source": "Significado da Sigla"
+    },
+    {
+      "question": "Qual é o principal objetivo do BPMN?",
+      "options": [
+        "A) Programar aplicações",
+        "B) Modelar processos de negócio graficamente",
+        "C) Gerenciar bancos de dados",
+        "D) Desenvolver interfaces",
+        "E) Testar software"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O BPMN visa modelar processos de negócio de forma gráfica e compreensível para análise e otimização.",
+      "difficulty": "easy",
+      "topic": "Objetivos BPMN",
+      "source": "Modelagem de Processos"
+    },
+    {
+      "question": "Como são representados os eventos no BPMN?",
+      "options": [
+        "A) Retângulos",
+        "B) Losangos",
+        "C) Círculos",
+        "D) Setas",
+        "E) Quadrados"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Os eventos no BPMN são representados por círculos e indicam gatilhos que iniciam, alteram ou finalizam um processo.",
+      "difficulty": "easy",
+      "topic": "Elementos BPMN",
+      "source": "Eventos"
+    },
+    {
+      "question": "Como são representadas as atividades no BPMN?",
+      "options": [
+        "A) Círculos",
+        "B) Losangos",
+        "C) Retângulos com cantos arredondados",
+        "D) Setas",
+        "E) Quadrados"
+      ],
+      "correctAnswer": 2,
+      "explanation": "As atividades no BPMN são representadas por retângulos com cantos arredondados e indicam tarefas ou ações executadas.",
+      "difficulty": "easy",
+      "topic": "Elementos BPMN",
+      "source": "Atividades"
+    },
+    {
+      "question": "Como são representados os gateways no BPMN?",
+      "options": [
+        "A) Círculos",
+        "B) Retângulos",
+        "C) Losangos",
+        "D) Setas",
+        "E) Quadrados"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Os gateways no BPMN são representados por losangos e indicam pontos de decisão ou ramificação no fluxo.",
+      "difficulty": "easy",
+      "topic": "Elementos BPMN",
+      "source": "Gateways"
+    },
+    {
+      "question": "O que representam as setas no BPMN?",
+      "options": [
+        "A) Elementos",
+        "B) Fluxos de sequência",
+        "C) Eventos",
+        "D) Atividades",
+        "E) Gateways"
+      ],
+      "correctAnswer": 1,
+      "explanation": "As setas no BPMN representam os fluxos de sequência que conectam eventos, atividades e gateways.",
+      "difficulty": "easy",
+      "topic": "Elementos BPMN",
+      "source": "Fluxos"
+    },
+    {
+      "question": "Quais são os tipos de eventos no BPMN?",
+      "options": [
+        "A) Apenas eventos de início",
+        "B) Eventos de início, intermediários e fim",
+        "C) Apenas eventos intermediários",
+        "D) Apenas eventos de erro",
+        "E) Apenas eventos de tempo"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os eventos no BPMN incluem eventos de início (iniciam o processo), intermediários (ocorrem durante) e fim (finalizam o processo).",
+      "difficulty": "medium",
+      "topic": "Tipos de Eventos",
+      "source": "Eventos BPMN"
+    },
+    {
+      "question": "O que é um diagrama BPD no BPMN?",
+      "options": [
+        "A) Business Process Diagram",
+        "B) Business Process Design",
+        "C) Business Process Development",
+        "D) Business Process Deployment",
+        "E) Business Process Documentation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "BPD significa Business Process Diagram, que é o diagrama de processos de negócio criado com a notação BPMN.",
+      "difficulty": "medium",
+      "topic": "Diagramas BPMN",
+      "source": "BPD"
+    },
+    {
+      "question": "Qual organização mantém e padroniza o BPMN?",
+      "options": [
+        "A) ISO",
+        "B) IEEE",
+        "C) OMG (Object Management Group)",
+        "D) W3C",
+        "E) ANSI"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O BPMN é mantido pela Object Management Group (OMG) e reconhecido como padrão internacional ISO/IEC 19510.",
+      "difficulty": "medium",
+      "topic": "Organização Responsável",
+      "source": "OMG"
+    },
+    {
+      "question": "Para que serve a análise de processos de negócio com BPMN?",
+      "options": [
+        "A) Programar aplicações",
+        "B) Identificar gargalos e oportunidades de automação",
+        "C) Desenvolver hardware",
+        "D) Gerenciar bancos de dados",
+        "E) Testar software"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A análise com BPMN identifica gargalos, redundâncias e oportunidades de automação nos processos de negócio.",
+      "difficulty": "medium",
+      "topic": "Análise de Processos",
+      "source": "Identificação de Problemas"
+    },
+    {
+      "question": "O que é um evento de início no BPMN?",
+      "options": [
+        "A) Evento que finaliza o processo",
+        "B) Evento que inicia o processo",
+        "C) Evento que ocorre durante o processo",
+        "D) Evento de erro",
+        "E) Evento de tempo"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O evento de início é representado por um círculo fino e indica o gatilho que inicia o processo de negócio.",
+      "difficulty": "medium",
+      "topic": "Eventos BPMN",
+      "source": "Evento Inicial"
+    },
+    {
+      "question": "O que é um evento final no BPMN?",
+      "options": [
+        "A) Evento que inicia o processo",
+        "B) Evento que ocorre durante o processo",
+        "C) Evento que finaliza o processo",
+        "D) Evento de mensagem",
+        "E) Evento de tempo"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O evento final é representado por um círculo grosso e indica o término do processo de negócio.",
+      "difficulty": "medium",
+      "topic": "Eventos BPMN",
+      "source": "Evento Final"
+    },
+    {
+      "question": "O que são atividades no BPMN?",
+      "options": [
+        "A) Elementos que conectam fluxos",
+        "B) Tarefas ou ações executadas",
+        "C) Pontos de decisão",
+        "D) Gatilhos do processo",
+        "E) Fim do processo"
+      ],
+      "correctAnswer": 1,
+      "explanation": "As atividades representam tarefas ou ações que são executadas durante o processo de negócio.",
+      "difficulty": "easy",
+      "topic": "Elementos BPMN",
+      "source": "Atividades"
+    },
+    {
+      "question": "O que são gateways no BPMN?",
+      "options": [
+        "A) Elementos que iniciam processos",
+        "B) Pontos de decisão e ramificação",
+        "C) Elementos que conectam atividades",
+        "D) Elementos que finalizam processos",
+        "E) Elementos que representam dados"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os gateways indicam pontos de decisão, ramificação ou junção no fluxo do processo de negócio.",
+      "difficulty": "medium",
+      "topic": "Elementos BPMN",
+      "source": "Gateways"
+    },
+    {
+      "question": "Qual é a importância da comunicação facilitada pelo BPMN?",
+      "options": [
+        "A) Permite comunicação apenas entre técnicos",
+        "B) Facilita comunicação entre analistas, gestores e desenvolvedores",
+        "C) Elimina necessidade de documentação",
+        "D) Limita a comunicação",
+        "E) Complica a comunicação"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O BPMN facilita a comunicação entre analistas, gestores e desenvolvedores através de uma linguagem visual comum.",
+      "difficulty": "medium",
+      "topic": "Comunicação",
+      "source": "Linguagem Comum"
+    }
+  ]
+}

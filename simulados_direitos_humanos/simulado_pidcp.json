@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Pacto Internacional dos Direitos Civis e Políticos (PIDCP)",
+  "description": "Simulado sobre o Pacto Internacional dos Direitos Civis e Políticos baseado no tratado da ONU de 1966 e sua implementação",
+  "subject": "Direitos Humanos - PIDCP",
+  "difficulty": "hard",
+  "timeLimit": 50,
+  "questions": [
+    {
+      "question": "Em que ano foi adotado o Pacto Internacional dos Direitos Civis e Políticos pela ONU?",
+      "options": [
+        "A) 1948",
+        "B) 1966",
+        "C) 1976",
+        "D) 1992",
+        "E) 2009"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O PIDCP foi adotado pela Assembleia Geral da ONU em 16 de dezembro de 1966.",
+      "difficulty": "easy",
+      "topic": "Histórico e Adoção",
+      "source": "Adoção do PIDCP pela ONU"
+    },
+    {
+      "question": "Em que ano o Brasil ratificou o Pacto Internacional dos Direitos Civis e Políticos?",
+      "options": [
+        "A) 1966",
+        "B) 1976",
+        "C) 1992",
+        "D) 2009",
+        "E) 2010"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Brasil ratificou o PIDCP em 24 de janeiro de 1992, por meio do Decreto Legislativo nº 226/1991.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Ratificação brasileira"
+    },
+    {
+      "question": "Qual artigo do PIDCP trata do direito à vida?",
+      "options": [
+        "A) Artigo 3º",
+        "B) Artigo 6º",
+        "C) Artigo 9º",
+        "D) Artigo 12º",
+        "E) Artigo 15º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 6º do PIDCP reconhece o direito inerente à vida e estabelece que ninguém será arbitrariamente privado de sua vida.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 6º do PIDCP"
+    },
+    {
+      "question": "Qual é a função principal do Comitê de Direitos Humanos da ONU em relação ao PIDCP?",
+      "options": [
+        "A) Julgar Estados soberanos",
+        "B) Monitorar a implementação do tratado",
+        "C) Impor sanções econômicas",
+        "D) Modificar os artigos do Pacto",
+        "E) Declarar guerras em nome da ONU"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Comitê de Direitos Humanos monitora a implementação do PIDCP, analisa relatórios dos Estados e examina denúncias.",
+      "difficulty": "medium",
+      "topic": "Comitê de Direitos Humanos",
+      "source": "Função do Comitê"
+    },
+    {
+      "question": "Qual direito NÃO é protegido pelo Pacto Internacional dos Direitos Civis e Políticos?",
+      "options": [
+        "A) Liberdade de expressão",
+        "B) Direito à educação",
+        "C) Liberdade de religião",
+        "D) Direito à vida",
+        "E) Proibição da tortura"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O direito à educação é protegido pelo Pacto Internacional dos Direitos Econômicos, Sociais e Culturais, não pelo PIDCP.",
+      "difficulty": "hard",
+      "topic": "Direitos Protegidos",
+      "source": "Diferença entre pactos"
+    },
+    {
+      "question": "O que permite o Primeiro Protocolo Facultativo ao PIDCP?",
+      "options": [
+        "A) Modificar os artigos do Pacto",
+        "B) Apresentar denúncias individuais ao Comitê",
+        "C) Excluir países signatários",
+        "D) Suspender obrigações em emergências",
+        "E) Criar novos tratados internacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Primeiro Protocolo Facultativo permite que indivíduos apresentem denúncias ao Comitê de Direitos Humanos quando esgotados os recursos internos.",
+      "difficulty": "medium",
+      "topic": "Protocolo Facultativo",
+      "source": "Primeiro Protocolo Facultativo"
+    },
+    {
+      "question": "Quantos especialistas independentes compõem o Comitê de Direitos Humanos da ONU?",
+      "options": [
+        "A) 10 especialistas",
+        "B) 15 especialistas",
+        "C) 18 especialistas",
+        "D) 23 especialistas",
+        "E) 25 especialistas"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Comitê de Direitos Humanos é composto por 18 especialistas independentes eleitos pelos Estados-partes.",
+      "difficulty": "hard",
+      "topic": "Comitê de Direitos Humanos",
+      "source": "Composição do Comitê"
+    },
+    {
+      "question": "Qual artigo do PIDCP trata da proibição da tortura e tratamentos cruéis?",
+      "options": [
+        "A) Artigo 5º",
+        "B) Artigo 7º",
+        "C) Artigo 9º",
+        "D) Artigo 11º",
+        "E) Artigo 13º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 7º do PIDCP proíbe a tortura e os tratamentos ou penas cruéis, desumanos ou degradantes.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 7º do PIDCP"
+    },
+    {
+      "question": "O que são os direitos de primeira geração protegidos pelo PIDCP?",
+      "options": [
+        "A) Direitos sociais e econômicos",
+        "B) Liberdades individuais e garantias procedimentais",
+        "C) Direitos coletivos e ambientais",
+        "D) Direitos trabalhistas",
+        "E) Direitos culturais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os direitos de primeira geração são as liberdades individuais e garantias procedimentais de acesso à justiça e participação política.",
+      "difficulty": "medium",
+      "topic": "Gerações de Direitos",
+      "source": "Direitos de primeira geração"
+    },
+    {
+      "question": "Qual mecanismo de implementação do PIDCP envolve a apresentação de relatórios periódicos pelos Estados?",
+      "options": [
+        "A) Artigo 28",
+        "B) Artigo 35",
+        "C) Artigo 40",
+        "D) Artigo 45",
+        "E) Artigo 50"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 40 estabelece a obrigação dos Estados-partes de apresentarem relatórios periódicos sobre as medidas adotadas para implementar o Pacto.",
+      "difficulty": "hard",
+      "topic": "Mecanismos de Implementação",
+      "source": "Artigo 40 do PIDCP"
+    },
+    {
+      "question": "Em que ano entrou em vigor internacionalmente o Pacto Internacional dos Direitos Civis e Políticos?",
+      "options": [
+        "A) 1966",
+        "B) 1968",
+        "C) 1976",
+        "D) 1980",
+        "E) 1990"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O PIDCP entrou em vigor internacionalmente em 23 de março de 1976, após ser ratificado por 35 Estados.",
+      "difficulty": "hard",
+      "topic": "Entrada em Vigor",
+      "source": "Entrada em vigor do PIDCP"
+    },
+    {
+      "question": "Qual artigo do PIDCP garante a liberdade de pensamento, consciência e religião?",
+      "options": [
+        "A) Artigo 16º",
+        "B) Artigo 18º",
+        "C) Artigo 20º",
+        "D) Artigo 22º",
+        "E) Artigo 24º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 18º do PIDCP protege a liberdade de pensamento, consciência e religião.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 18º do PIDCP"
+    },
+    {
+      "question": "O que estabelece o Artigo 1º do Pacto Internacional dos Direitos Civis e Políticos?",
+      "options": [
+        "A) Igualdade perante a lei",
+        "B) Direito à autodeterminação dos povos",
+        "C) Liberdade de expressão",
+        "D) Proibição da discriminação",
+        "E) Direito à vida"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 1º reconhece o direito dos povos à autodeterminação, incluindo o direito de determinar livremente seu estatuto político.",
+      "difficulty": "hard",
+      "topic": "Artigos Principais",
+      "source": "Artigo 1º do PIDCP"
+    },
+    {
+      "question": "Qual é a Carta Internacional dos Direitos Humanos?",
+      "options": [
+        "A) Apenas a Declaração Universal dos Direitos Humanos",
+        "B) Apenas o PIDCP e o PIDESC",
+        "C) DUDH, PIDCP e PIDESC",
+        "D) Todos os tratados de direitos humanos da ONU",
+        "E) Apenas as convenções americanas de direitos humanos"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Carta Internacional dos Direitos Humanos é composta pela DUDH, PIDCP e PIDESC.",
+      "difficulty": "medium",
+      "topic": "Carta Internacional",
+      "source": "Composição da Carta Internacional"
+    },
+    {
+      "question": "Em que ano o Brasil ratificou o Primeiro Protocolo Facultativo ao PIDCP?",
+      "options": [
+        "A) 1992",
+        "B) 2009",
+        "C) 2010",
+        "D) 2015",
+        "E) 2020"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Brasil ratificou o Primeiro Protocolo Facultativo ao PIDCP em 2009, permitindo denúncias individuais ao Comitê.",
+      "difficulty": "hard",
+      "topic": "Protocolo Facultativo",
+      "source": "Ratificação do Protocolo pelo Brasil"
+    }
+  ]
+}

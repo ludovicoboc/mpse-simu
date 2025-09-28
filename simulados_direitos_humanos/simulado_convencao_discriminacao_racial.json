@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial (CERD)",
+  "description": "Simulado sobre a Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial baseado no tratado da ONU de 1965",
+  "subject": "Direitos Humanos - Discriminação Racial",
+  "difficulty": "hard",
+  "timeLimit": 50,
+  "questions": [
+    {
+      "question": "Em que ano foi adotada a Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial pela ONU?",
+      "options": [
+        "A) 1948",
+        "B) 1963",
+        "C) 1965",
+        "D) 1968",
+        "E) 1970"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CERD foi adotada pela Assembleia Geral da ONU em 21 de dezembro de 1965.",
+      "difficulty": "easy",
+      "topic": "Histórico e Adoção",
+      "source": "Adoção da CERD pela ONU"
+    },
+    {
+      "question": "Em que ano o Brasil ratificou a Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial?",
+      "options": [
+        "A) 1965",
+        "B) 1966",
+        "C) 1968",
+        "D) 1970",
+        "E) 1975"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Brasil depositou o instrumento de ratificação em 27 de março de 1968.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Ratificação brasileira"
+    },
+    {
+      "question": "Qual é a definição de discriminação racial segundo o Artigo 1º da CERD?",
+      "options": [
+        "A) Qualquer distinção baseada apenas na cor da pele",
+        "B) Qualquer distinção fundada na raça, cor, descendência ou origem nacional ou étnica",
+        "C) Qualquer tratamento desigual em questões econômicas",
+        "D) Apenas ações violentas contra grupos raciais",
+        "E) Apenas discriminação em processos seletivos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A CERD define discriminação racial como qualquer distinção, exclusão, restrição ou preferência fundada na raça, cor, descendência ou origem nacional ou étnica.",
+      "difficulty": "medium",
+      "topic": "Definição de Discriminação Racial",
+      "source": "Artigo 1º da CERD"
+    },
+    {
+      "question": "Qual é a função principal do Comitê para a Eliminação da Discriminação Racial (CERD)?",
+      "options": [
+        "A) Julgar Estados soberanos",
+        "B) Monitorar a implementação da Convenção",
+        "C) Impor sanções econômicas",
+        "D) Modificar os artigos da Convenção",
+        "E) Declarar guerras contra países discriminadores"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Comitê CERD monitora a implementação da Convenção, analisando relatórios dos Estados e emitindo recomendações.",
+      "difficulty": "medium",
+      "topic": "Comitê CERD",
+      "source": "Função do CERD"
+    },
+    {
+      "question": "Qual artigo da CERD condena especificamente o apartheid e a segregação racial?",
+      "options": [
+        "A) Artigo 2º",
+        "B) Artigo 3º",
+        "C) Artigo 4º",
+        "D) Artigo 5º",
+        "E) Artigo 6º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 3º da CERD condena especificamente o apartheid e a segregação racial em todos os países e territórios.",
+      "difficulty": "hard",
+      "topic": "Artigos Principais",
+      "source": "Artigo 3º da CERD"
+    },
+    {
+      "question": "O que estabelece o Artigo 4º da Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial?",
+      "options": [
+        "A) Proibição de propaganda racista",
+        "B) Obrigações dos Estados para eliminar a discriminação",
+        "C) Garantia de igualdade de direitos",
+        "D) Medidas educativas contra o preconceito",
+        "E) Proteção judicial para vítimas"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O Artigo 4º obriga os Estados a proibir e eliminar a discriminação racial por lei, incluindo propaganda e organizações racistas.",
+      "difficulty": "hard",
+      "topic": "Artigos Principais",
+      "source": "Artigo 4º da CERD"
+    },
+    {
+      "question": "Quantos especialistas independentes compõem o Comitê CERD?",
+      "options": [
+        "A) 10 especialistas",
+        "B) 15 especialistas",
+        "C) 18 especialistas",
+        "D) 20 especialistas",
+        "E) 25 especialistas"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Comitê CERD é composto por 18 especialistas independentes eleitos pelos Estados-partes para mandatos de 4 anos.",
+      "difficulty": "hard",
+      "topic": "Comitê CERD",
+      "source": "Composição do CERD"
+    },
+    {
+      "question": "Qual artigo da CERD garante a igualdade de direitos civis, políticos, econômicos, sociais e culturais?",
+      "options": [
+        "A) Artigo 3º",
+        "B) Artigo 4º",
+        "C) Artigo 5º",
+        "D) Artigo 6º",
+        "E) Artigo 7º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 5º garante a igualdade no gozo dos direitos civis, políticos, econômicos, sociais e culturais.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 5º da CERD"
+    },
+    {
+      "question": "O que permite o Artigo 14 da CERD?",
+      "options": [
+        "A) Modificar os artigos da Convenção",
+        "B) Apresentar denúncias individuais ao CERD",
+        "C) Excluir países signatários",
+        "D) Suspender obrigações em guerras",
+        "E) Criar novos tratados internacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 14 permite que Estados reconheçam a competência do CERD para receber queixas individuais sobre violações.",
+      "difficulty": "hard",
+      "topic": "Mecanismos de Denúncia",
+      "source": "Artigo 14 da CERD"
+    },
+    {
+      "question": "Qual é a obrigação principal dos Estados-partes segundo o Artigo 2º da CERD?",
+      "options": [
+        "A) Pagar indenizações às vítimas",
+        "B) Condenar a discriminação racial e adotar políticas para eliminá-la",
+        "C) Criar quotas raciais em todos os setores",
+        "D) Realizar censos raciais anualmente",
+        "E) Fornecer educação gratuita para todos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 2º obriga os Estados a condenar a discriminação racial e adotar políticas imediatas e efetivas para eliminá-la.",
+      "difficulty": "medium",
+      "topic": "Obrigações dos Estados",
+      "source": "Artigo 2º da CERD"
+    },
+    {
+      "question": "Qual artigo da CERD trata da proteção judicial e recursos efetivos para vítimas de discriminação?",
+      "options": [
+        "A) Artigo 4º",
+        "B) Artigo 5º",
+        "C) Artigo 6º",
+        "D) Artigo 7º",
+        "E) Artigo 8º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 6º garante o direito à proteção judicial e a recursos efetivos para vítimas de discriminação racial.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 6º da CERD"
+    },
+    {
+      "question": "Em que data o Brasil assinou a Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial?",
+      "options": [
+        "A) 21 de dezembro de 1965",
+        "B) 7 de março de 1966",
+        "C) 27 de março de 1968",
+        "D) 24 de janeiro de 1992",
+        "E) 10 de dezembro de 1948"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Brasil assinou a CERD em 7 de março de 1966, durante a cerimônia de abertura para assinatura.",
+      "difficulty": "hard",
+      "topic": "Assinatura pelo Brasil",
+      "source": "Assinatura brasileira"
+    },
+    {
+      "question": "Qual artigo da CERD trata especificamente da educação e promoção da tolerância?",
+      "options": [
+        "A) Artigo 5º",
+        "B) Artigo 6º",
+        "C) Artigo 7º",
+        "D) Artigo 8º",
+        "E) Artigo 9º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 7º obriga os Estados a promover o ensino, a educação e a informação para combater preconceitos e promover a compreensão e a tolerância.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 7º da CERD"
+    },
+    {
+      "question": "O que é considerado discriminação racial segundo a CERD?",
+      "options": [
+        "A) Apenas ações violentas",
+        "B) Apenas discriminação em emprego",
+        "C) Qualquer distinção que comprometa direitos humanos",
+        "D) Apenas discriminação religiosa",
+        "E) Apenas discriminação em educação"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CERD define discriminação racial como qualquer distinção que tenha por fim ou efeito comprometer o reconhecimento, gozo ou exercício de direitos humanos.",
+      "difficulty": "medium",
+      "topic": "Definição de Discriminação Racial",
+      "source": "Conceito amplo de discriminação"
+    },
+    {
+      "question": "Qual é o status do Brasil em relação ao reconhecimento da competência do CERD para queixas individuais?",
+      "options": [
+        "A) Reconheceu a competência",
+        "B) Não reconheceu a competência",
+        "C) Reconheceu apenas para casos específicos",
+        "D) Está em processo de reconhecimento",
+        "E) Não se aplica ao Brasil"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Brasil não reconheceu a competência do CERD para receber queixas individuais conforme o Artigo 14.",
+      "difficulty": "hard",
+      "topic": "Queixas Individuais",
+      "source": "Competência do CERD"
+    }
+  ]
+}

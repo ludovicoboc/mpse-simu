@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Modelo Cascata (Waterfall) - Engenharia de Software",
+  "description": "Simulado sobre o Modelo Cascata de desenvolvimento de software",
+  "subject": "Engenharia de Software - Metodologias Tradicionais",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Qual é a característica principal do Modelo Cascata?",
+      "options": [
+        "A) Desenvolvimento iterativo",
+        "B) Abordagem sequencial e rígida",
+        "C) Foco em prototipagem rápida",
+        "D) Ênfase em testes contínuos",
+        "E) Desenvolvimento colaborativo"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Modelo Cascata é caracterizado por sua abordagem sequencial e rígida, onde cada fase só começa após a anterior ser concluída.",
+      "difficulty": "easy",
+      "topic": "Características do Modelo",
+      "source": "Abordagem Sequencial"
+    },
+    {
+      "question": "Em quantas fases principais o Modelo Cascata divide o desenvolvimento de software?",
+      "options": [
+        "A) 3 fases",
+        "B) 5 fases",
+        "C) 7 fases",
+        "D) 9 fases",
+        "E) 11 fases"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Modelo Cascata divide o desenvolvimento em 7 fases principais: concepção, iniciação, análise, design, codificação, teste e implementação.",
+      "difficulty": "medium",
+      "topic": "Fases do Modelo",
+      "source": "Fases Principais"
+    },
+    {
+      "question": "Qual é a principal desvantagem do Modelo Cascata?",
+      "options": [
+        "A) Excesso de documentação",
+        "B) Dificuldade em lidar com mudanças nos requisitos",
+        "C) Alto custo de desenvolvimento",
+        "D) Complexidade de implementação",
+        "E) Necessidade de muitos recursos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A principal desvantagem do Modelo Cascata é a dificuldade em lidar com mudanças nos requisitos durante o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Desvantagens",
+      "source": "Mudanças nos Requisitos"
+    },
+    {
+      "question": "Para quais tipos de projetos o Modelo Cascata é mais adequado?",
+      "options": [
+        "A) Projetos com requisitos em constante mudança",
+        "B) Projetos com requisitos bem definidos e estáveis",
+        "C) Projetos de pesquisa e desenvolvimento",
+        "D) Projetos com equipes pequenas",
+        "E) Projetos com orçamento limitado"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Modelo Cascata é mais adequado para projetos com requisitos bem definidos e pouco sujeitos a mudanças.",
+      "difficulty": "medium",
+      "topic": "Adequação",
+      "source": "Requisitos Estáveis"
+    },
+    {
+      "question": "Qual é a ordem típica das fases no Modelo Cascata?",
+      "options": [
+        "A) Análise, Design, Codificação, Teste",
+        "B) Design, Análise, Codificação, Teste",
+        "C) Codificação, Análise, Design, Teste",
+        "D) Teste, Análise, Design, Codificação",
+        "E) Análise, Codificação, Design, Teste"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A ordem típica no Modelo Cascata é: Análise, Design, Codificação, Teste, seguindo uma sequência linear.",
+      "difficulty": "medium",
+      "topic": "Sequência de Fases",
+      "source": "Ordem das Fases"
+    },
+    {
+      "question": "O que acontece se um erro for detectado na fase de teste no Modelo Cascata?",
+      "options": [
+        "A) É corrigido imediatamente",
+        "B) Pode exigir reinício do projeto",
+        "C) É ignorado até a próxima versão",
+        "D) É corrigido apenas se for crítico",
+        "E) É documentado para correção futura"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No Modelo Cascata, erros detectados na fase de teste podem exigir reinício do projeto devido à abordagem sequencial.",
+      "difficulty": "medium",
+      "topic": "Correção de Erros",
+      "source": "Impacto de Erros"
+    },
+    {
+      "question": "Qual é a principal vantagem do Modelo Cascata em termos de gerenciamento?",
+      "options": [
+        "A) Facilita mudanças constantes",
+        "B) Permite estimativas precisas",
+        "C) Reduz documentação",
+        "D) Elimina necessidade de testes",
+        "E) Simplifica o controle de versão"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Modelo Cascata facilita estimativas de prazos e custos com maior precisão devido ao planejamento detalhado.",
+      "difficulty": "medium",
+      "topic": "Vantagens",
+      "source": "Estimativas Precisas"
+    },
+    {
+      "question": "Em qual fase do Modelo Cascata os requisitos são definidos?",
+      "options": [
+        "A) Fase de Design",
+        "B) Fase de Codificação",
+        "C) Fase de Análise",
+        "D) Fase de Teste",
+        "E) Fase de Manutenção"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Os requisitos são definidos na fase de Análise do Modelo Cascata, antes do início do desenvolvimento.",
+      "difficulty": "easy",
+      "topic": "Fases do Modelo",
+      "source": "Fase de Análise"
+    },
+    {
+      "question": "Qual é a abordagem do Modelo Cascata em relação ao envolvimento do cliente?",
+      "options": [
+        "A) Envolvimento contínuo durante todo o projeto",
+        "B) Cliente define requisitos no início e participa pouco depois",
+        "C) Cliente participa apenas na fase final",
+        "D) Cliente não participa do desenvolvimento",
+        "E) Cliente gerencia o projeto"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No Modelo Cascata, o cliente define requisitos no início e participa pouco durante o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Envolvimento do Cliente",
+      "source": "Participação Limitada"
+    },
+    {
+      "question": "Por que o Modelo Cascata é considerado uma metodologia tradicional?",
+      "options": [
+        "A) Foi criado recentemente",
+        "B) É baseado em metodologias ágeis",
+        "C) Tem origem nos anos 1970",
+        "D) É usado apenas em projetos modernos",
+        "E) Foi substituído por metodologias ágeis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Modelo Cascata é considerado tradicional por ter origem nos anos 1970, sendo uma das primeiras metodologias formais de desenvolvimento.",
+      "difficulty": "hard",
+      "topic": "Histórico",
+      "source": "Origem nos Anos 1970"
+    },
+    {
+      "question": "Qual é o foco principal do Modelo Cascata em termos de documentação?",
+      "options": [
+        "A) Documentação mínima",
+        "B) Documentação extensa e detalhada",
+        "C) Documentação opcional",
+        "D) Documentação apenas no final",
+        "E) Sem documentação"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Modelo Cascata enfatiza documentação detalhada em todas as etapas do desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Documentação",
+      "source": "Ênfase na Documentação"
+    },
+    {
+      "question": "O que torna o Modelo Cascata inadequado para projetos com requisitos instáveis?",
+      "options": [
+        "A) Excesso de documentação",
+        "B) Abordagem sequencial rígida",
+        "C) Alto custo de desenvolvimento",
+        "D) Necessidade de muitos recursos",
+        "E) Complexidade de manutenção"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A abordagem sequencial rígida do Modelo Cascata torna difícil acomodar mudanças nos requisitos durante o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Inadequação",
+      "source": "Requisitos Instáveis"
+    },
+    {
+      "question": "Qual fase do Modelo Cascata envolve a criação do código fonte?",
+      "options": [
+        "A) Análise",
+        "B) Design",
+        "C) Codificação",
+        "D) Teste",
+        "E) Implementação"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A fase de Codificação é onde o código fonte é criado baseado no design especificado.",
+      "difficulty": "easy",
+      "topic": "Fases do Modelo",
+      "source": "Fase de Codificação"
+    },
+    {
+      "question": "Por que o Modelo Cascata facilita o controle e gerenciamento de projetos?",
+      "options": [
+        "A) Por ser iterativo",
+        "B) Por permitir mudanças constantes",
+        "C) Por ter processo bem definido",
+        "D) Por eliminar documentação",
+        "E) Por ser colaborativo"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Modelo Cascata facilita o controle por ter um processo bem definido e estruturado, fácil de gerenciar.",
+      "difficulty": "medium",
+      "topic": "Vantagens",
+      "source": "Controle e Gerenciamento"
+    },
+    {
+      "question": "O que é característico da fase de testes no Modelo Cascata?",
+      "options": [
+        "A) Testes são realizados ao longo de todo o desenvolvimento",
+        "B) Testes são realizados apenas no final",
+        "C) Testes são opcionais",
+        "D) Testes são realizados apenas na análise",
+        "E) Testes são realizados apenas no design"
+      ],
+      "correctAnswer": 1,
+      "explanation": "No Modelo Cascata, os testes são realizados apenas após a conclusão da fase de codificação.",
+      "difficulty": "medium",
+      "topic": "Fases do Modelo",
+      "source": "Testes no Final"
+    }
+  ]
+}

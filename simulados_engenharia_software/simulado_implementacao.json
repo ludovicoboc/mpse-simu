@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Implementação - Engenharia de Software",
+  "description": "Simulado sobre Implementação (Codificação) no ciclo de vida do software",
+  "subject": "Engenharia de Software - Implementação",
+  "difficulty": "medium",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Qual é o principal objetivo da fase de implementação?",
+      "options": [
+        "A) Definir requisitos",
+        "B) Transformar modelos em código executável",
+        "C) Realizar testes",
+        "D) Fazer manutenção",
+        "E) Documentar o sistema"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A implementação transforma os modelos e especificações de design em código executável.",
+      "difficulty": "easy",
+      "topic": "Objetivos da Implementação",
+      "source": "Codificação"
+    },
+    {
+      "question": "O que é programação orientada a objetos?",
+      "options": [
+        "A) Programação focada apenas em procedimentos",
+        "B) Programação baseada em objetos, classes e herança",
+        "C) Programação funcional",
+        "D) Programação procedural",
+        "E) Programação assembly"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A programação orientada a objetos é baseada em objetos que encapsulam dados e comportamentos.",
+      "difficulty": "easy",
+      "topic": "Paradigmas",
+      "source": "POO"
+    },
+    {
+      "question": "Quais são princípios da programação orientada a objetos?",
+      "options": [
+        "A) Apenas herança",
+        "B) Encapsulamento, herança, polimorfismo",
+        "C) Apenas polimorfismo",
+        "D) Apenas abstração",
+        "E) Apenas modularidade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os princípios da POO incluem encapsulamento, herança e polimorfismo.",
+      "difficulty": "medium",
+      "topic": "Princípios POO",
+      "source": "Encapsulamento, Herança, Polimorfismo"
+    },
+    {
+      "question": "O que é encapsulamento na programação orientada a objetos?",
+      "options": [
+        "A) Ocultar a implementação interna",
+        "B) Compartilhar código entre classes",
+        "C) Executar código em paralelo",
+        "D) Documentar o código",
+        "E) Testar o código"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O encapsulamento oculta a implementação interna dos objetos, expondo apenas interfaces públicas.",
+      "difficulty": "medium",
+      "topic": "Conceitos POO",
+      "source": "Ocultação de Implementação"
+    },
+    {
+      "question": "O que é herança na programação orientada a objetos?",
+      "options": [
+        "A) Capacidade de uma classe herdar características de outra",
+        "B) Execução de código em paralelo",
+        "C) Documentação automática",
+        "D) Teste automatizado",
+        "E) Deploy automático"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A herança permite que uma classe herde atributos e métodos de outra classe, promovendo reutilização.",
+      "difficulty": "medium",
+      "topic": "Conceitos POO",
+      "source": "Reutilização de Código"
+    },
+    {
+      "question": "O que é polimorfismo na programação orientada a objetos?",
+      "options": [
+        "A) Capacidade de objetos de diferentes classes responderem à mesma mensagem",
+        "B) Execução sequencial de código",
+        "C) Documentação de código",
+        "D) Teste de performance",
+        "E) Deploy de aplicação"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O polimorfismo permite que objetos de diferentes classes respondam à mesma mensagem de formas diferentes.",
+      "difficulty": "medium",
+      "topic": "Conceitos POO",
+      "source": "Múltiplas Formas"
+    },
+    {
+      "question": "Quais são linguagens de programação orientadas a objetos mencionadas no conteúdo programático?",
+      "options": [
+        "A) C#, JavaScript, TypeScript",
+        "B) Apenas C",
+        "C) Apenas Assembly",
+        "D) Apenas COBOL",
+        "E) Apenas Fortran"
+      ],
+      "correctAnswer": 0,
+      "explanation": "As linguagens mencionadas são C#, JavaScript e TypeScript, que suportam programação orientada a objetos.",
+      "difficulty": "medium",
+      "topic": "Linguagens",
+      "source": "Linguagens OO"
+    },
+    {
+      "question": "O que é desenvolvimento web mencionado no conteúdo?",
+      "options": [
+        "A) Desenvolvimento de hardware",
+        "B) Desenvolvimento com HTML5, CSS3, JS, Node.js",
+        "C) Desenvolvimento de banco de dados",
+        "D) Desenvolvimento de rede",
+        "E) Desenvolvimento de sistemas operacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O desenvolvimento web utiliza HTML5, CSS3, JavaScript e Node.js para criar aplicações web.",
+      "difficulty": "medium",
+      "topic": "Desenvolvimento Web",
+      "source": "Tecnologias Web"
+    },
+    {
+      "question": "O que são frameworks mencionados para desenvolvimento?",
+      "options": [
+        "A) Apenas .NET",
+        "B) ASP.NET Core, .NET Framework, Entity Framework Core",
+        "C) Apenas Angular",
+        "D) Apenas React",
+        "E) Apenas jQuery"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os frameworks mencionados incluem ASP.NET Core, .NET Framework e Entity Framework Core.",
+      "difficulty": "medium",
+      "topic": "Frameworks",
+      "source": ".NET Frameworks"
+    },
+    {
+      "question": "O que são frameworks frontend mencionados?",
+      "options": [
+        "A) Angular, React, Angular Material, Bootstrap, jQuery",
+        "B) Apenas Angular",
+        "C) Apenas React",
+        "D) Apenas Bootstrap",
+        "E) Apenas jQuery"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Os frameworks frontend incluem Angular, React, Angular Material, Bootstrap e jQuery.",
+      "difficulty": "medium",
+      "topic": "Frameworks Frontend",
+      "source": "Frontend Frameworks"
+    },
+    {
+      "question": "O que é documentação de APIs?",
+      "options": [
+        "A) Documentação de hardware",
+        "B) Documentação de interfaces de programação",
+        "C) Documentação de banco de dados",
+        "D) Documentação de rede",
+        "E) Documentação de sistemas operacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A documentação de APIs descreve interfaces de programação para integração entre sistemas.",
+      "difficulty": "medium",
+      "topic": "Documentação",
+      "source": "APIs"
+    },
+    {
+      "question": "O que é Swagger / OpenAPI?",
+      "options": [
+        "A) Framework para testes",
+        "B) Ferramenta para documentação de APIs",
+        "C) IDE para desenvolvimento",
+        "D) Banco de dados",
+        "E) Sistema operacional"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Swagger/OpenAPI é uma ferramenta para documentar APIs RESTful de forma padronizada.",
+      "difficulty": "medium",
+      "topic": "Ferramentas",
+      "source": "Swagger/OpenAPI"
+    },
+    {
+      "question": "O que são IDEs mencionadas?",
+      "options": [
+        "A) VS Code",
+        "B) Apenas Visual Studio",
+        "C) Apenas Eclipse",
+        "D) Apenas IntelliJ",
+        "E) Apenas Vim"
+      ],
+      "correctAnswer": 0,
+      "explanation": "VS Code é a IDE mencionada para desenvolvimento de software.",
+      "difficulty": "easy",
+      "topic": "Ferramentas de Desenvolvimento",
+      "source": "VS Code"
+    },
+    {
+      "question": "Qual é o foco da implementação no ciclo de vida do software?",
+      "options": [
+        "A) Definir requisitos",
+        "B) Criar código executável",
+        "C) Realizar análise",
+        "D) Fazer testes",
+        "E) Documentar manutenção"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A implementação foca na criação de código executável baseado nos modelos e especificações de design.",
+      "difficulty": "easy",
+      "topic": "Foco da Implementação",
+      "source": "Codificação"
+    },
+    {
+      "question": "O que é importante na implementação seguindo padrões de qualidade?",
+      "options": [
+        "A) Seguir convenções de codificação",
+        "B) Implementar funcionalidades rapidamente",
+        "C) Ignorar comentários",
+        "D) Usar apenas uma linguagem",
+        "E) Não documentar código"
+      ],
+      "correctAnswer": 0,
+      "explanation": "É importante seguir convenções de codificação e padrões de qualidade para manter o código legível e manutenível.",
+      "difficulty": "medium",
+      "topic": "Qualidade",
+      "source": "Convenções de Codificação"
+    }
+  ]
+}

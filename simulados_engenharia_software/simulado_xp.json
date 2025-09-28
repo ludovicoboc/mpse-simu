@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - XP (Extreme Programming) - Engenharia de Software",
+  "description": "Simulado sobre a metodologia ágil Extreme Programming para desenvolvimento de software",
+  "subject": "Engenharia de Software - Metodologias Ágeis",
+  "difficulty": "hard",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Qual é o foco principal do XP (Extreme Programming)?",
+      "options": [
+        "A) Gestão de projetos",
+        "B) Práticas técnicas e qualidade de software",
+        "C) Documentação extensa",
+        "D) Planejamento estratégico",
+        "E) Controle financeiro"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O XP foca em práticas técnicas e engenharia de software para garantir alta qualidade e responsividade às mudanças.",
+      "difficulty": "medium",
+      "topic": "Foco do XP",
+      "source": "Práticas Técnicas"
+    },
+    {
+      "question": "Quantos valores principais o XP define?",
+      "options": [
+        "A) 3 valores",
+        "B) 4 valores",
+        "C) 5 valores",
+        "D) 6 valores",
+        "E) 7 valores"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O XP define 5 valores principais: comunicação, simplicidade, feedback, coragem e respeito.",
+      "difficulty": "medium",
+      "topic": "Valores XP",
+      "source": "5 Valores"
+    },
+    {
+      "question": "O que significa TDD no contexto do XP?",
+      "options": [
+        "A) Test Driven Development",
+        "B) Technical Design Document",
+        "C) Team Development Dynamics",
+        "D) Time Dependent Delivery",
+        "E) Technical Debt Definition"
+      ],
+      "correctAnswer": 0,
+      "explanation": "TDD significa Test Driven Development, uma prática do XP onde os testes são escritos antes do código.",
+      "difficulty": "easy",
+      "topic": "Práticas XP",
+      "source": "TDD"
+    },
+    {
+      "question": "Qual é a prática do XP que envolve programação colaborativa?",
+      "options": [
+        "A) Refatoração",
+        "B) Programação em pares",
+        "C) Integração contínua",
+        "D) Propriedade coletiva do código",
+        "E) Releases curtos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A programação em pares é uma prática do XP onde dois programadores trabalham juntos no mesmo código.",
+      "difficulty": "medium",
+      "topic": "Práticas XP",
+      "source": "Programação em Pares"
+    },
+    {
+      "question": "Qual valor do XP enfatiza a simplicidade?",
+      "options": [
+        "A) Comunicação",
+        "B) Feedback",
+        "C) Coragem",
+        "D) Respeito",
+        "E) Simplicidade"
+      ],
+      "correctAnswer": 4,
+      "explanation": "O valor da simplicidade no XP enfatiza fazer apenas o que é necessário, evitando complexidade desnecessária.",
+      "difficulty": "medium",
+      "topic": "Valores XP",
+      "source": "Simplicidade"
+    },
+    {
+      "question": "O que é a prática de refatoração no XP?",
+      "options": [
+        "A) Reescrever todo o código",
+        "B) Melhorar o código sem alterar sua funcionalidade",
+        "C) Adicionar funcionalidades novas",
+        "D) Remover código desnecessário",
+        "E) Documentar o código"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A refatoração no XP é a melhoria contínua do código interno sem alterar sua funcionalidade externa.",
+      "difficulty": "medium",
+      "topic": "Práticas XP",
+      "source": "Refatoração"
+    },
+    {
+      "question": "Qual é o princípio do XP que enfatiza feedback contínuo?",
+      "options": [
+        "A) Simplicidade",
+        "B) Comunicação",
+        "C) Feedback",
+        "D) Coragem",
+        "E) Respeito"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O princípio do feedback no XP enfatiza obter feedback rápido e contínuo para ajustar o desenvolvimento.",
+      "difficulty": "medium",
+      "topic": "Princípios XP",
+      "source": "Feedback Contínuo"
+    },
+    {
+      "question": "O que é característico da propriedade coletiva do código no XP?",
+      "options": [
+        "A) Cada desenvolvedor é dono de módulos específicos",
+        "B) Todo o código pertence a toda a equipe",
+        "C) O código é propriedade do cliente",
+        "D) O código é gerenciado apenas pelo líder técnico",
+        "E) O código não pode ser modificado"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A propriedade coletiva do código no XP significa que todo o código pertence a toda a equipe, podendo ser modificado por qualquer membro.",
+      "difficulty": "medium",
+      "topic": "Práticas XP",
+      "source": "Propriedade Coletiva"
+    },
+    {
+      "question": "Qual é a abordagem do XP em relação aos releases?",
+      "options": [
+        "A) Releases longos e infrequentes",
+        "B) Releases curtos e frequentes",
+        "C) Sem releases definidos",
+        "D) Releases apenas no final",
+        "E) Releases anuais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O XP enfatiza releases curtos e frequentes para obter feedback rápido e entregar valor continuamente.",
+      "difficulty": "medium",
+      "topic": "Entrega",
+      "source": "Releases Frequentes"
+    },
+    {
+      "question": "O que o valor da coragem no XP incentiva?",
+      "options": [
+        "A) Evitar riscos",
+        "B) Fazer mudanças necessárias mesmo sendo difíceis",
+        "C) Manter o status quo",
+        "D) Adiar decisões",
+        "E) Seguir sempre o plano original"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O valor da coragem no XP incentiva a equipe a fazer mudanças necessárias, mesmo que sejam difíceis ou arriscadas.",
+      "difficulty": "medium",
+      "topic": "Valores XP",
+      "source": "Coragem"
+    },
+    {
+      "question": "O que é o planejamento curto no XP?",
+      "options": [
+        "A) Planejamento de todo o projeto de uma vez",
+        "B) Planejamento apenas do próximo release",
+        "C) Planejamento detalhado de meses",
+        "D) Planejamento sem envolvimento da equipe",
+        "E) Planejamento anual"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O planejamento curto no XP foca apenas no próximo release, permitindo adaptação baseada no aprendizado.",
+      "difficulty": "medium",
+      "topic": "Planejamento",
+      "source": "Planejamento Curto"
+    },
+    {
+      "question": "Qual é a principal diferença entre XP e outras metodologias ágeis?",
+      "options": [
+        "A) Foco em gestão de projetos",
+        "B) Ênfase em práticas técnicas",
+        "C) Menos comunicação",
+        "D) Planejamento mais longo",
+        "E) Menos testes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A principal diferença do XP é sua forte ênfase em práticas técnicas de engenharia de software.",
+      "difficulty": "medium",
+      "topic": "Diferenças",
+      "source": "Ênfase em Técnicas"
+    },
+    {
+      "question": "O que o XP promove em termos de qualidade técnica?",
+      "options": [
+        "A) Qualidade pode ser sacrificada por velocidade",
+        "B) Alta qualidade técnica é prioridade",
+        "C) Qualidade é responsabilidade apenas do testador",
+        "D) Qualidade é verificada apenas no final",
+        "E) Qualidade não é importante"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O XP promove alta qualidade técnica como prioridade, com práticas como TDD e refatoração contínua.",
+      "difficulty": "medium",
+      "topic": "Qualidade",
+      "source": "Alta Qualidade Técnica"
+    },
+    {
+      "question": "Qual valor do XP enfatiza o respeito mútuo?",
+      "options": [
+        "A) Comunicação",
+        "B) Simplicidade",
+        "C) Feedback",
+        "D) Coragem",
+        "E) Respeito"
+      ],
+      "correctAnswer": 4,
+      "explanation": "O valor do respeito no XP enfatiza o respeito mútuo entre os membros da equipe e com o cliente.",
+      "difficulty": "medium",
+      "topic": "Valores XP",
+      "source": "Respeito"
+    },
+    {
+      "question": "O que é característico da integração contínua no XP?",
+      "options": [
+        "A) Integração apenas no final do projeto",
+        "B) Integração diária do código",
+        "C) Integração semanal",
+        "D) Integração mensal",
+        "E) Integração anual"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A integração contínua no XP significa integrar o código ao repositório principal várias vezes ao dia.",
+      "difficulty": "medium",
+      "topic": "Práticas XP",
+      "source": "Integração Contínua"
+    }
+  ]
+}

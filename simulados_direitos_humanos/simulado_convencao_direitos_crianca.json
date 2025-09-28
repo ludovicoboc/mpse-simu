@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Convenção sobre os Direitos da Criança (CDC)",
+  "description": "Simulado sobre a Convenção sobre os Direitos da Criança baseado no tratado da ONU de 1989",
+  "subject": "Direitos Humanos - Direitos da Criança",
+  "difficulty": "hard",
+  "timeLimit": 50,
+  "questions": [
+    {
+      "question": "Em que ano foi aprovada a Convenção sobre os Direitos da Criança pela ONU?",
+      "options": [
+        "A) 1948",
+        "B) 1979",
+        "C) 1989",
+        "D) 1990",
+        "E) 1992"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Convenção sobre os Direitos da Criança foi aprovada pela Assembleia Geral da ONU em 20 de novembro de 1989.",
+      "difficulty": "easy",
+      "topic": "Histórico e Aprovação",
+      "source": "Aprovação da CDC pela ONU"
+    },
+    {
+      "question": "Em que ano o Brasil ratificou a Convenção sobre os Direitos da Criança?",
+      "options": [
+        "A) 1989",
+        "B) 1990",
+        "C) 1992",
+        "D) 1994",
+        "E) 1996"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Brasil ratificou a Convenção em 1990, incorporando-a ao ordenamento jurídico pelo Decreto nº 9.710/1990.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Ratificação brasileira"
+    },
+    {
+      "question": "Como a Convenção define 'criança' em seu Artigo 1º?",
+      "options": [
+        "A) Toda pessoa menor de 16 anos",
+        "B) Toda pessoa menor de 18 anos",
+        "C) Toda pessoa menor de 21 anos",
+        "D) Toda pessoa menor de 14 anos",
+        "E) Toda pessoa menor de 12 anos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Convenção define criança como toda pessoa menor de 18 anos, salvo se a maioridade for atingida antes.",
+      "difficulty": "easy",
+      "topic": "Definição de Criança",
+      "source": "Artigo 1º da CDC"
+    },
+    {
+      "question": "Qual é o princípio fundamental que deve orientar todas as ações relativas à criança?",
+      "options": [
+        "A) Princípio da autoridade parental",
+        "B) Princípio do interesse superior da criança",
+        "C) Princípio da responsabilidade estatal",
+        "D) Princípio da maioridade precoce",
+        "E) Princípio da autonomia familiar"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O interesse superior da criança deve ser uma consideração primordial em todas as ações relativas à criança.",
+      "difficulty": "medium",
+      "topic": "Princípios Fundamentais",
+      "source": "Artigo 3º da CDC"
+    },
+    {
+      "question": "Qual direito da criança está previsto no Artigo 12 da Convenção?",
+      "options": [
+        "A) Direito à educação",
+        "B) Direito à saúde",
+        "C) Direito de ser ouvido",
+        "D) Direito à alimentação",
+        "E) Direito ao lazer"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 12 garante o direito da criança de expressar suas opiniões livremente e de ser ouvida em todos os assuntos que lhe dizem respeito.",
+      "difficulty": "medium",
+      "topic": "Direitos Específicos",
+      "source": "Artigo 12 da CDC"
+    },
+    {
+      "question": "Qual é a função principal do Comitê dos Direitos da Criança?",
+      "options": [
+        "A) Julgar crianças infratoras",
+        "B) Monitorar a implementação da Convenção",
+        "C) Impor sanções aos pais",
+        "D) Modificar os artigos da Convenção",
+        "E) Declarar tratados internacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Comitê dos Direitos da Criança monitora a implementação da Convenção, analisando relatórios dos Estados e emitindo recomendações.",
+      "difficulty": "medium",
+      "topic": "Comitê dos Direitos da Criança",
+      "source": "Função do Comitê"
+    },
+    {
+      "question": "Quantos protocolos facultativos possui a Convenção sobre os Direitos da Criança?",
+      "options": [
+        "A) 1 protocolo",
+        "B) 2 protocolos",
+        "C) 3 protocolos",
+        "D) 4 protocolos",
+        "E) 5 protocolos"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Convenção possui 3 protocolos facultativos: sobre conflitos armados, venda de crianças e prostituição infantil, e procedimento de comunicação.",
+      "difficulty": "hard",
+      "topic": "Protocolos Facultativos",
+      "source": "Protocolos da CDC"
+    },
+    {
+      "question": "Qual protocolo facultativo permite denúncias individuais ao Comitê dos Direitos da Criança?",
+      "options": [
+        "A) Protocolo sobre conflitos armados",
+        "B) Protocolo sobre venda de crianças",
+        "C) Protocolo sobre procedimento de comunicação",
+        "D) Protocolo sobre trabalho infantil",
+        "E) Protocolo sobre educação"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Protocolo sobre um procedimento de comunicação permite que crianças ou seus representantes apresentem denúncias diretamente ao Comitê.",
+      "difficulty": "hard",
+      "topic": "Protocolos Facultativos",
+      "source": "Protocolo de comunicação"
+    },
+    {
+      "question": "Qual lei brasileira foi diretamente inspirada na Convenção sobre os Direitos da Criança?",
+      "options": [
+        "A) Código Penal",
+        "B) Estatuto da Criança e do Adolescente (ECA)",
+        "C) Lei de Diretrizes e Bases da Educação",
+        "D) Código Civil",
+        "E) Lei do Trabalho"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Convenção inspirou diretamente a criação do Estatuto da Criança e do Adolescente (ECA), que detalha direitos e garantias.",
+      "difficulty": "medium",
+      "topic": "Impacto no Brasil",
+      "source": "Influência no ECA"
+    },
+    {
+      "question": "Qual princípio da Convenção estabelece que os direitos são interdependentes e indivisíveis?",
+      "options": [
+        "A) Princípio da proteção integral",
+        "B) Princípio da indivisibilidade dos direitos",
+        "C) Princípio da prioridade absoluta",
+        "D) Princípio da responsabilidade parental",
+        "E) Princípio da autonomia estatal"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O princípio da indivisibilidade estabelece que os direitos são interdependentes e indivisíveis, sendo que a falta de um afeta os demais.",
+      "difficulty": "hard",
+      "topic": "Princípios Fundamentais",
+      "source": "Indivisibilidade dos direitos"
+    },
+    {
+      "question": "Qual artigo da Convenção trata da proteção contra todas as formas de violência?",
+      "options": [
+        "A) Artigos 15 a 18",
+        "B) Artigos 19 a 22",
+        "C) Artigos 23 a 26",
+        "D) Artigos 27 a 30",
+        "E) Artigos 31 a 34"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Os Artigos 19 a 39 tratam da proteção contra todas as formas de violência, exploração e abuso contra a criança.",
+      "difficulty": "hard",
+      "topic": "Proteção contra Violência",
+      "source": "Artigos 19 a 39 da CDC"
+    },
+    {
+      "question": "O que é considerado o marco global na defesa dos direitos da criança?",
+      "options": [
+        "A) Declaração Universal dos Direitos Humanos",
+        "B) Pacto Internacional dos Direitos Civis e Políticos",
+        "C) Convenção sobre os Direitos da Criança",
+        "D) Estatuto da Criança e do Adolescente",
+        "E) Convenção sobre os Direitos da Pessoa com Deficiência"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Convenção sobre os Direitos da Criança é considerada o marco global na defesa dos direitos da criança e do adolescente.",
+      "difficulty": "medium",
+      "topic": "Importância da CDC",
+      "source": "Status da CDC"
+    },
+    {
+      "question": "Qual é o princípio da proteção integral previsto na Convenção?",
+      "options": [
+        "A) As crianças são objetos de proteção especial",
+        "B) As crianças são sujeitos de direitos com proteção integral",
+        "C) As crianças são responsabilidade exclusiva dos pais",
+        "D) As crianças são responsabilidade exclusiva do Estado",
+        "E) As crianças são responsabilidade exclusiva da sociedade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O princípio da proteção integral reconhece as crianças como sujeitos de direitos, titulares de proteção integral, não apenas objetos de proteção especial.",
+      "difficulty": "medium",
+      "topic": "Princípios Fundamentais",
+      "source": "Proteção integral"
+    },
+    {
+      "question": "Qual protocolo facultativo trata especificamente da venda de crianças, prostituição infantil e pornografia infantil?",
+      "options": [
+        "A) Primeiro Protocolo Facultativo",
+        "B) Segundo Protocolo Facultativo",
+        "C) Terceiro Protocolo Facultativo",
+        "D) Protocolo sobre conflitos armados",
+        "E) Protocolo sobre trabalho infantil"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Segundo Protocolo Facultativo trata da venda de crianças, prostituição infantil e utilização de crianças em pornografia.",
+      "difficulty": "hard",
+      "topic": "Protocolos Facultativos",
+      "source": "Protocolo sobre exploração"
+    },
+    {
+      "question": "Qual direito da criança no ambiente digital foi reconhecido pelo Comentário Geral N.25?",
+      "options": [
+        "A) Direito à privacidade e proteção de dados",
+        "B) Direito ao anonimato absoluto",
+        "C) Direito à exposição irrestrita",
+        "D) Direito à censura de conteúdo",
+        "E) Direito à liberdade sem limites"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O Comentário Geral N.25 reconhece o direito da criança à privacidade e à proteção de dados, inclusive no ambiente digital.",
+      "difficulty": "hard",
+      "topic": "Direitos no Ambiente Digital",
+      "source": "Comentário Geral N.25"
+    }
+  ]
+}

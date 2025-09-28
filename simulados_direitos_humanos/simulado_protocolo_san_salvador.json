@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Protocolo de San Salvador",
+  "description": "Simulado sobre o Protocolo Adicional à Convenção Americana sobre Direitos Humanos em Matéria de Direitos Econômicos, Sociais e Culturais",
+  "subject": "Direitos Humanos - Sistema Interamericano",
+  "difficulty": "hard",
+  "timeLimit": 50,
+  "questions": [
+    {
+      "question": "Em que ano foi adotado o Protocolo de San Salvador?",
+      "options": [
+        "A) 1969",
+        "B) 1978",
+        "C) 1988",
+        "D) 1999",
+        "E) 2002"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Protocolo de San Salvador foi adotado em 17 de novembro de 1988, em San Salvador, El Salvador.",
+      "difficulty": "easy",
+      "topic": "Histórico e Adoção",
+      "source": "Adoção do Protocolo de San Salvador"
+    },
+    {
+      "question": "Em que ano o Protocolo de San Salvador entrou em vigor internacionalmente?",
+      "options": [
+        "A) 1988",
+        "B) 1992",
+        "C) 1999",
+        "D) 2002",
+        "E) 2010"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Protocolo de San Salvador entrou em vigor em 16 de novembro de 1999.",
+      "difficulty": "medium",
+      "topic": "Entrada em Vigor",
+      "source": "Entrada em vigor"
+    },
+    {
+      "question": "Em que ano o Brasil ratificou o Protocolo de San Salvador?",
+      "options": [
+        "A) 1988",
+        "B) 1992",
+        "C) 1999",
+        "D) 2002",
+        "E) 2010"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Brasil ratificou o Protocolo de San Salvador em 30 de dezembro de 1999, pelo Decreto nº 3.321.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Ratificação brasileira"
+    },
+    {
+      "question": "Qual é a obrigação principal dos Estados-partes segundo o Artigo 1º do Protocolo de San Salvador?",
+      "options": [
+        "A) Realizar imediatamente todos os direitos",
+        "B) Adotar medidas para a implementação efetiva dos direitos",
+        "C) Suspender direitos em situações de crise",
+        "D) Delegar obrigações a organizações internacionais",
+        "E) Limitar direitos a cidadãos nacionais"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 1º determina a obrigação de adotar medidas reais para a implementação efetiva dos direitos sociais, econômicos e culturais.",
+      "difficulty": "medium",
+      "topic": "Obrigações dos Estados",
+      "source": "Artigo 1º do Protocolo de San Salvador"
+    },
+    {
+      "question": "Qual princípio rege as obrigações dos Estados no Protocolo de San Salvador?",
+      "options": [
+        "A) Princípio da imediatez",
+        "B) Princípio da progressividade",
+        "C) Princípio da retroatividade",
+        "D) Princípio da excepcionalidade",
+        "E) Princípio da discricionariedade"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Protocolo de San Salvador estabelece o princípio da progressividade, onde os direitos devem ser implementados gradualmente conforme recursos disponíveis.",
+      "difficulty": "medium",
+      "topic": "Princípios Fundamentais",
+      "source": "Princípio da progressividade"
+    },
+    {
+      "question": "Qual direito NÃO é especificamente protegido pelo Protocolo de San Salvador?",
+      "options": [
+        "A) Direito ao trabalho",
+        "B) Direito à saúde",
+        "C) Liberdade de expressão",
+        "D) Direito à educação",
+        "E) Direito à seguridade social"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A liberdade de expressão é protegida pela Convenção Americana sobre Direitos Humanos, não pelo Protocolo de San Salvador que foca em DESC.",
+      "difficulty": "hard",
+      "topic": "Direitos Protegidos",
+      "source": "Diferença entre CADH e Protocolo"
+    },
+    {
+      "question": "Qual artigo do Protocolo de San Salvador trata do direito ao trabalho?",
+      "options": [
+        "A) Artigo 6º",
+        "B) Artigo 7º",
+        "C) Artigo 8º",
+        "D) Artigo 9º",
+        "E) Artigo 10º"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O Artigo 6º do Protocolo de San Salvador garante o direito ao trabalho, incluindo o direito de trabalhar livremente e condições justas.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 6º do Protocolo de San Salvador"
+    },
+    {
+      "question": "Qual artigo do Protocolo de San Salvador trata do direito à saúde?",
+      "options": [
+        "A) Artigo 8º",
+        "B) Artigo 9º",
+        "C) Artigo 10º",
+        "D) Artigo 11º",
+        "E) Artigo 12º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 10º do Protocolo de San Salvador garante o direito à saúde, incluindo serviços de saúde preventivos, curativos e de reabilitação.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 10º do Protocolo de San Salvador"
+    },
+    {
+      "question": "Qual artigo do Protocolo de San Salvador trata dos direitos sindicais?",
+      "options": [
+        "A) Artigo 6º",
+        "B) Artigo 7º",
+        "C) Artigo 8º",
+        "D) Artigo 9º",
+        "E) Artigo 10º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 8º do Protocolo de San Salvador protege os direitos sindicais, incluindo o direito de organização e negociação coletiva.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 8º do Protocolo de San Salvador"
+    },
+    {
+      "question": "Qual artigo do Protocolo de San Salvador garante o direito à educação?",
+      "options": [
+        "A) Artigo 11º",
+        "B) Artigo 12º",
+        "C) Artigo 13º",
+        "D) Artigo 14º",
+        "E) Artigo 15º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 13º do Protocolo de San Salvador garante o direito à educação, incluindo o ensino fundamental obrigatório e gratuito.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 13º do Protocolo de San Salvador"
+    },
+    {
+      "question": "O que significa a proibição de retrocesso no Protocolo de San Salvador?",
+      "options": [
+        "A) Os Estados podem reduzir direitos já conquistados",
+        "B) Os Estados não podem retroceder nas conquistas já alcançadas",
+        "C) Os Estados podem eliminar direitos em situações de emergência",
+        "D) Os Estados podem delegar obrigações a outros países",
+        "E) Os Estados podem suspender obrigações por tempo indeterminado"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A proibição de retrocesso significa que os Estados não podem reduzir ou eliminar direitos já conquistados, devendo avançar continuamente.",
+      "difficulty": "hard",
+      "topic": "Princípios Fundamentais",
+      "source": "Proibição de retrocesso"
+    },
+    {
+      "question": "Qual artigo do Protocolo de San Salvador trata do direito aos benefícios da cultura?",
+      "options": [
+        "A) Artigo 12º",
+        "B) Artigo 13º",
+        "C) Artigo 14º",
+        "D) Artigo 15º",
+        "E) Artigo 16º"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 14º do Protocolo de San Salvador garante o direito aos benefícios da cultura e ao progresso científico e tecnológico.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 14º do Protocolo de San Salvador"
+    },
+    {
+      "question": "Qual é o principal mecanismo de monitoramento do Protocolo de San Salvador?",
+      "options": [
+        "A) Relatórios periódicos dos Estados",
+        "B) Denúncias individuais à Corte IDH",
+        "C) Sanções econômicas automáticas",
+        "D) Intervenção militar da OEA",
+        "E) Modificação unilateral do Protocolo"
+      ],
+      "correctAnswer": 0,
+      "explanation": "O principal mecanismo é a apresentação de relatórios periódicos dos Estados à OEA sobre as medidas adotadas.",
+      "difficulty": "medium",
+      "topic": "Mecanismos de Monitoramento",
+      "source": "Relatórios periódicos"
+    },
+    {
+      "question": "Qual artigo do Protocolo de San Salvador trata do direito a um meio ambiente sadio?",
+      "options": [
+        "A) Artigo 10º",
+        "B) Artigo 11º",
+        "C) Artigo 12º",
+        "D) Artigo 13º",
+        "E) Artigo 14º"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 11º do Protocolo de San Salvador garante o direito a um meio ambiente sadio e ao desenvolvimento sustentável.",
+      "difficulty": "medium",
+      "topic": "Artigos Principais",
+      "source": "Artigo 11º do Protocolo de San Salvador"
+    },
+    {
+      "question": "O que é o Protocolo de San Salvador em relação à Convenção Americana sobre Direitos Humanos?",
+      "options": [
+        "A) Substituto da Convenção Americana",
+        "B) Protocolo adicional à Convenção Americana",
+        "C) Tratado independente",
+        "D) Declaração de princípios",
+        "E) Emenda à Carta da OEA"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Protocolo de San Salvador é um protocolo adicional à Convenção Americana sobre Direitos Humanos em Matéria de Direitos Econômicos, Sociais e Culturais.",
+      "difficulty": "easy",
+      "topic": "Relação com CADH",
+      "source": "Protocolo Adicional à CADH"
+    }
+  ]
+}

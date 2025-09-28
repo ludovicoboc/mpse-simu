@@ -1,0 +1,234 @@
+{
+  "title": "Simulado - Convenção sobre os Direitos da Pessoa com Deficiência (CDPD)",
+  "description": "Simulado sobre a Convenção sobre os Direitos da Pessoa com Deficiência baseado no tratado internacional da ONU e sua implementação no Brasil",
+  "subject": "Direitos Humanos - Pessoas com Deficiência",
+  "difficulty": "medium",
+  "timeLimit": 45,
+  "questions": [
+    {
+      "question": "Em que ano foi aprovada a Convenção sobre os Direitos da Pessoa com Deficiência pela ONU?",
+      "options": [
+        "A) 2004",
+        "B) 2005",
+        "C) 2006",
+        "D) 2007",
+        "E) 2008"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Convenção sobre os Direitos da Pessoa com Deficiência (CDPD) foi aprovada pela ONU em 2006.",
+      "difficulty": "easy",
+      "topic": "Histórico e Aprovação",
+      "source": "CDPD - Aprovação pela ONU"
+    },
+    {
+      "question": "Quando o Brasil assinou a Convenção sobre os Direitos da Pessoa com Deficiência?",
+      "options": [
+        "A) Janeiro de 2007",
+        "B) Março de 2007",
+        "C) Julho de 2007",
+        "D) Dezembro de 2007",
+        "E) Março de 2008"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Brasil assinou a Convenção em março de 2007 durante cerimônia na sede da ONU em Nova York.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Decreto nº 6.949/2009"
+    },
+    {
+      "question": "Qual foi o status constitucional conferido à CDPD no Brasil após sua ratificação?",
+      "options": [
+        "A) Lei ordinária",
+        "B) Lei complementar",
+        "C) Emenda constitucional",
+        "D) Decreto legislativo",
+        "E) Medida provisória"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CDPD foi ratificada com status de emenda constitucional, conferindo-lhe força equivalente à Constituição Federal brasileira.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Decreto nº 6.949/2009"
+    },
+    {
+      "question": "O que permite o Protocolo Facultativo da Convenção sobre os Direitos da Pessoa com Deficiência?",
+      "options": [
+        "A) Apresentar denúncias diretamente à Corte Interamericana de Direitos Humanos",
+        "B) Apresentar denúncias diretamente ao Comitê sobre os Direitos das Pessoas com Deficiência da ONU",
+        "C) Solicitar intervenção militar da ONU",
+        "D) Modificar artigos da Convenção",
+        "E) Excluir países signatários"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Protocolo Facultativo permite que indivíduos ou grupos apresentem denúncias de violações diretamente ao Comitê da ONU, após esgotados os recursos internos.",
+      "difficulty": "hard",
+      "topic": "Protocolo Facultativo",
+      "source": "Protocolo Facultativo da CDPD"
+    },
+    {
+      "question": "Qual é o principal objetivo da Convenção sobre os Direitos da Pessoa com Deficiência?",
+      "options": [
+        "A) Promover a cura de pessoas com deficiência",
+        "B) Promover, proteger e assegurar o pleno e igual gozo de todos os direitos humanos",
+        "C) Criar instituições especializadas para pessoas com deficiência",
+        "D) Estabelecer cotas de emprego apenas para pessoas com deficiência",
+        "E) Fornecer benefícios financeiros exclusivamente para pessoas com deficiência"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O principal objetivo é promover, proteger e assegurar o pleno e igual gozo de todos os direitos humanos e liberdades fundamentais por todas as pessoas com deficiência.",
+      "difficulty": "easy",
+      "topic": "Objetivos da CDPD",
+      "source": "Artigo 1 da CDPD"
+    },
+    {
+      "question": "Qual princípio NÃO está estabelecido no Artigo 3 da CDPD?",
+      "options": [
+        "A) Respeito à dignidade inerente",
+        "B) Autonomia individual",
+        "C) Não discriminação",
+        "D) Igualdade de oportunidades",
+        "E) Caridade como base das políticas públicas"
+      ],
+      "correctAnswer": 4,
+      "explanation": "O Artigo 3 estabelece princípios como respeito à dignidade, autonomia, não discriminação, participação e igualdade de oportunidades, mas não a caridade como base das políticas.",
+      "difficulty": "medium",
+      "topic": "Princípios Fundamentais",
+      "source": "Artigo 3 da CDPD"
+    },
+    {
+      "question": "O que o Artigo 12 da CDPD reconhece em relação às pessoas com deficiência?",
+      "options": [
+        "A) Necessidade de curatela permanente",
+        "B) Incapacidade legal absoluta",
+        "C) Capacidade legal em igualdade de condições",
+        "D) Exclusão do direito ao voto",
+        "E) Obrigação de internação institucional"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O Artigo 12 reconhece a capacidade legal das pessoas com deficiência em igualdade de condições com as demais pessoas em todos os aspectos da vida.",
+      "difficulty": "medium",
+      "topic": "Capacidade Legal",
+      "source": "Artigo 12 da CDPD"
+    },
+    {
+      "question": "Qual artigo da CDPD trata especificamente do direito à acessibilidade?",
+      "options": [
+        "A) Artigo 5",
+        "B) Artigo 9",
+        "C) Artigo 15",
+        "D) Artigo 20",
+        "E) Artigo 25"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 9 da CDPD trata da acessibilidade em ambientes físicos, transporte, informação e comunicação.",
+      "difficulty": "easy",
+      "topic": "Direitos Específicos",
+      "source": "Artigo 9 da CDPD"
+    },
+    {
+      "question": "Qual mudança paradigmática a CDPD representou no conceito de deficiência?",
+      "options": [
+        "A) De modelo médico para modelo religioso",
+        "B) De modelo social para modelo clínico",
+        "C) De modelo clínico para modelo social",
+        "D) De modelo individual para modelo coletivo",
+        "E) De modelo econômico para modelo político"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CDPD representou a mudança de um modelo clínico (focado na condição médica) para um modelo social (reconhecendo barreiras sociais como limitadoras da participação).",
+      "difficulty": "hard",
+      "topic": "Mudança de Paradigma",
+      "source": "Modelo de deficiência na CDPD"
+    },
+    {
+      "question": "Qual lei brasileira foi influenciada pela Convenção sobre os Direitos da Pessoa com Deficiência?",
+      "options": [
+        "A) Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente)",
+        "B) Lei nº 10.741/2003 (Estatuto do Idoso)",
+        "C) Lei nº 13.146/2015 (Lei Brasileira de Inclusão)",
+        "D) Lei nº 9.455/1997 (Lei de Tortura)",
+        "E) Lei nº 11.340/2006 (Lei Maria da Penha)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A Lei Brasileira de Inclusão (Lei nº 13.146/2015) foi diretamente influenciada pela CDPD e implementa muitos de seus princípios no ordenamento jurídico brasileiro.",
+      "difficulty": "medium",
+      "topic": "Implementação no Brasil",
+      "source": "Lei Brasileira de Inclusão"
+    },
+    {
+      "question": "O que é considerado discriminação segundo a Convenção sobre os Direitos da Pessoa com Deficiência?",
+      "options": [
+        "A) Apenas a recusa de tratamento médico",
+        "B) Apenas a falta de adaptações arquitetônicas",
+        "C) O descumprimento das normas da Convenção",
+        "D) Apenas a negativa de benefícios sociais",
+        "E) Apenas o preconceito verbal contra pessoas com deficiência"
+      ],
+      "correctAnswer": 2,
+      "explanation": "O descumprimento das normas da Convenção é considerado discriminação, incluindo falta de acessibilidade ao trabalho, transporte e informação.",
+      "difficulty": "medium",
+      "topic": "Discriminação",
+      "source": "Conceito de discriminação na CDPD"
+    },
+    {
+      "question": "Qual foi o primeiro tratado internacional de direitos humanos a receber status de emenda constitucional no Brasil?",
+      "options": [
+        "A) Convenção sobre os Direitos da Criança",
+        "B) Pacto Internacional dos Direitos Civis e Políticos",
+        "C) Convenção sobre os Direitos da Pessoa com Deficiência",
+        "D) Convenção contra a Tortura",
+        "E) Pacto Internacional dos Direitos Econômicos, Sociais e Culturais"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CDPD foi o primeiro tratado internacional de direitos humanos a receber status de emenda constitucional no Brasil.",
+      "difficulty": "hard",
+      "topic": "Inovação Jurídica no Brasil",
+      "source": "Status constitucional da CDPD no Brasil"
+    },
+    {
+      "question": "Qual direito específico é garantido pelo Artigo 24 da CDPD?",
+      "options": [
+        "A) Direito à saúde",
+        "B) Direito à educação inclusiva",
+        "C) Direito à moradia",
+        "D) Direito à alimentação",
+        "E) Direito ao lazer"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Artigo 24 da CDPD garante o direito à educação inclusiva em todos os níveis de ensino.",
+      "difficulty": "easy",
+      "topic": "Direitos Específicos",
+      "source": "Artigo 24 da CDPD"
+    },
+    {
+      "question": "O que a CDPD promove em relação à cidadania das pessoas com deficiência?",
+      "options": [
+        "A) Cidadania limitada com restrições",
+        "B) Cidadania segregada em instituições especializadas",
+        "C) Cidadania plena e respeito aos direitos",
+        "D) Cidadania condicional à cura da deficiência",
+        "E) Cidadania baseada em benefícios assistenciais"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A CDPD promove a cidadania plena e o respeito aos direitos das pessoas com deficiência, representando uma mudança paradigmática.",
+      "difficulty": "medium",
+      "topic": "Impacto e Cidadania",
+      "source": "Mudança paradigmática da CDPD"
+    },
+    {
+      "question": "Em que ano o Brasil ratificou a Convenção com o Protocolo Facultativo?",
+      "options": [
+        "A) 2007",
+        "B) 2008",
+        "C) 2009",
+        "D) 2010",
+        "E) 2011"
+      ],
+      "correctAnswer": 1,
+      "explanation": "O Brasil ratificou a Convenção com o Protocolo Facultativo em 2008, promulgando-a por meio do Decreto nº 6.949/2009.",
+      "difficulty": "medium",
+      "topic": "Ratificação pelo Brasil",
+      "source": "Decreto nº 6.949/2009"
+    }
+  ]
+}
